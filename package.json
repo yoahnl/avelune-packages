@@ -6,7 +6,8 @@
     "test": "node --test scripts/catalogue-groups.test.mjs",
     "build": "node scripts/build-site.mjs",
     "check": "node scripts/check-site.mjs",
-    "dev": "node scripts/serve-site.mjs"
+    "dev": "node scripts/serve-site.mjs",
+    "vendor:three": "npx --yes esbuild@0.28.1 scripts/vendor-three.entry.js --bundle --minify --format=esm --legal-comments=eof --outfile=site/vendor/three-0.186.1.js"
   },
   "devDependencies": { "three": "0.186.1" }
 }

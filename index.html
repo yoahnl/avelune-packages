@@ -24,9 +24,10 @@
 <body class="landing-page">
   <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu</a>
   <header class="top">
-    <a href="./" aria-label="Avelune, accueil"><img class="logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="174" height="48"></a>
+    <a href="./" data-label="nav.home" aria-label="Avelune, accueil"><img class="logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="174" height="48"></a>
     <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" data-i18n="menu">Menu</button>
-    <nav id="navigation" aria-label="Navigation principale">
+    <nav id="navigation" data-label="nav.main" aria-label="Navigation principale">
+      <a href="#essayer" data-i18n="nav.try">Essayer</a>
       <a href="#jeux" data-i18n="nav.games">Les jeux</a>
       <a href="#studio" data-i18n="nav.studio">Le Studio</a>
       <a href="ressources.html" data-i18n="nav.resources">Ressources</a>
@@ -40,17 +41,78 @@
 
   <main id="contenu">
     <section class="hero" aria-labelledby="titre">
-      <img src="site/media/aow-quartier.webp" data-alt="alt.quartier" alt="Une lycéenne de dos dans une rue japonaise au crépuscule, bordée de lanternes et de maisons éclairées." width="1680" height="996" fetchpriority="high">
+      <img src="site/media/aow-quartier.webp" data-alt="alt.quartier" alt="Une lycéenne, la main sur la bretelle de son sac, dans une rue japonaise au crépuscule bordée de lampadaires et de maisons éclairées." width="1920" height="1080" fetchpriority="high">
+      <canvas aria-hidden="true"></canvas>
       <div class="hero-text">
         <h1 id="titre"><span data-i18n="hero.title1">Dessinez un monde.</span> <span data-i18n="hero.title2">Faites-en un jeu.</span></h1>
         <p data-i18n="hero.text">Avelune Studio est un éditeur visuel pour créer des RPG en 2D et en 3D. Cartes, personnages, histoire, combats : tout se construit et se teste au même endroit.</p>
         <div class="actions">
           <a class="button" href="https://github.com/yoahnl/avelune/releases" data-download="auto" data-i18n="hero.download">Télécharger le Studio</a>
-          <a class="button quiet" href="#jeux" data-i18n="hero.games">Voir les jeux</a>
+          <a class="button quiet" href="#essayer" data-i18n="hero.try">Essayer dans la page</a>
         </div>
         <p class="small"><span data-i18n="hero.systems">macOS, Windows et Linux</span><span data-version hidden></span></p>
       </div>
       <p class="credit" data-i18n="hero.credit">An Other World, image du jeu</p>
+    </section>
+
+    <section class="try" id="essayer" aria-labelledby="essayer-titre">
+      <div class="try-head">
+        <h2 id="essayer-titre" data-i18n="try.title">Cette carte est à vous</h2>
+        <div>
+          <p data-i18n="try.text">Tracez un chemin, posez une maison, faites tomber la nuit, puis entrez dans la carte. C’est l’idée du Studio, en miniature.</p>
+          <ul class="goals"><li data-goal="path" data-i18n="goal.path">Tracer un chemin</li><li data-goal="decor" data-i18n="goal.decor">Poser un décor</li><li data-goal="night" data-i18n="goal.night">Faire tomber la nuit</li><li data-goal="test" data-i18n="goal.test">Tester la carte</li></ul>
+        </div>
+      </div>
+      <div class="try-stage">
+        <div class="try-bar">
+          <strong data-i18n="try.map">Clairière d’essai</strong>
+          <button type="button" data-try="undo" disabled data-i18n="try.undo">Annuler</button>
+          <button type="button" data-try="reset" data-i18n="try.restart">Recommencer</button>
+          <button type="button" data-try="test" aria-pressed="false"><span data-i18n="try.test">Tester la carte</span></button>
+        </div>
+        <div class="try-tools">
+          <p id="try-grounds" data-i18n="try.grounds">Sols</p>
+          <div class="grounds" role="group" aria-labelledby="try-grounds">
+            <button type="button" data-tool="path" aria-pressed="true"><i class="swatch path"></i><span data-i18n="try.path">Chemin</span></button>
+            <button type="button" data-tool="water" aria-pressed="false"><i class="swatch water"></i><span data-i18n="try.water">Eau</span></button>
+            <button type="button" data-tool="erase" aria-pressed="false"><i class="swatch erase"></i><span data-i18n="try.erase">Gomme</span></button>
+          </div>
+          <p id="try-scenery" data-i18n="try.scenery">Décors</p>
+          <div class="scenery" role="group" aria-labelledby="try-scenery">
+            <button type="button" data-tool="house" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/fd030ee2af7eb9d1fbf8c789.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.house">Maison</span></button>
+            <button type="button" data-tool="mill" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/db81eaa781f3b2a9d5a386f5.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.mill">Moulin</span></button>
+            <button type="button" data-tool="maple" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/beb106cd8fe99fdab27cd89f.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.maple">Érable</span></button>
+            <button type="button" data-tool="gold" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/7de788ae30a688aff3fdd7e5.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.gold">Arbre doré</span></button>
+            <button type="button" data-tool="cherry" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/1aa2b23d864b1e60e3bd633c.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.cherry">Cerisier</span></button>
+            <button type="button" data-tool="lamp" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/f0dc2cd67854d1bc6c09dfbd.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.lamp">Lampadaire</span></button>
+            <button type="button" data-tool="fire" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/d519cb287c70f29f3b6c6438.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.fire">Feu de camp</span></button>
+            <button type="button" data-tool="well" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/b93387a46cab7367e509a9d4.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.well">Puits</span></button>
+            <button type="button" data-tool="stall" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/4c6e6854552c547f41d0b5ff.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.stall">Étal</span></button>
+            <button type="button" data-tool="poppies" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/1493c2910f2b801e320fd3f3.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.poppies">Coquelicots</span></button>
+            <button type="button" data-tool="pumpkins" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/327787f0cd78307e533fb6d1.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.pumpkins">Citrouilles</span></button>
+            <button type="button" data-tool="cat" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/5d8cf8a01d8319d22bb6e40f.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.cat">Chat</span></button>
+            <button type="button" data-tool="hen" aria-pressed="false"><img src="packages/contrees-avelune/1.1.0/apercus/9d0a414fd297e041d0d0a01c.png" alt="" width="256" height="224" loading="lazy"><span data-i18n="decor.hen">Poule</span></button>
+          </div>
+        </div>
+        <div class="try-view">
+          <canvas tabindex="0" role="application" data-label="try.canvas" aria-label="Carte à modifier. Flèches pour choisir une case, Entrée pour peindre ou poser. En mode test, les flèches font marcher."></canvas>
+          <div class="try-wait"><p data-i18n="try.loading">Les décors arrivent…</p><progress max="1" value="0" data-label="try.loading" aria-label="Les décors arrivent…"></progress></div>
+          <p class="try-status" role="status"></p>
+          <button type="button" class="try-talk" data-i18n="try.talk" hidden>Parler</button>
+          <div class="try-dialogue" hidden><strong data-i18n="try.elder">L’ancien du village</strong><p aria-live="polite"></p><div class="try-choices"></div></div>
+        </div>
+        <div class="try-mood">
+          <label for="try-hour" data-i18n="try.hour">Heure</label>
+          <input id="try-hour" type="range" min="0" max="24" step="0.5" value="16.5">
+          <output for="try-hour">16:30</output>
+          <div role="group" data-label="try.weather" aria-label="Météo">
+            <button type="button" data-weather="clear" aria-pressed="true" data-i18n="try.clear">Clair</button>
+            <button type="button" data-weather="rain" aria-pressed="false" data-i18n="try.rain">Pluie</button>
+            <button type="button" data-weather="mist" aria-pressed="false" data-i18n="try.mist">Brume</button>
+          </div>
+        </div>
+      </div>
+      <p class="small" data-i18n="try.note">Démo simplifiée, qui tourne dans votre navigateur avec de vrais décors du paquet Contrées d’Avelune. Le Studio, lui, va beaucoup plus loin.</p>
     </section>
 
     <section class="intro" id="jeux" aria-labelledby="jeux-titre">
@@ -65,8 +127,8 @@
         <p class="kind" data-i18n="aow.kind">3D anime · en cours de création</p>
       </div>
       <div class="mosaic">
-        <figure><button type="button" data-zoom><img src="site/media/aow-rue.webp" data-alt="alt.rue" alt="Une rue française bordée d’érables rouges et de lampadaires." width="1680" height="996" loading="lazy"></button><figcaption data-i18n="aow.rue">La rue, à la tombée du jour</figcaption></figure>
-        <figure><button type="button" data-zoom><img src="site/media/aow-place.webp" data-alt="alt.place" alt="Deux personnages sur une placette pavée, sous un grand arbre." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.place">La placette du quartier</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/aow-rue.webp" data-alt="alt.rue" alt="Une lycéenne devant un passage piéton, dans une rue française bordée d’érables rouges et de lampadaires." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.rue">La rue, à la tombée du jour</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/aow-place.webp" data-alt="alt.place" alt="Deux personnages face à face sur une placette pavée, près d’un grand arbre." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.place">La placette du quartier</figcaption></figure>
         <figure><button type="button" data-zoom><img src="site/media/aow-tatami.webp" data-alt="alt.tatami" alt="Une pièce à tatamis avec une table basse et des cloisons coulissantes." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.tatami">La pièce à tatamis</figcaption></figure>
         <figure><button type="button" data-zoom><img src="site/media/aow-lycee.webp" data-alt="alt.lycee" alt="Une salle de classe avec un professeur et des élèves." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.lycee">La salle de classe</figcaption></figure>
       </div>
@@ -132,45 +194,63 @@
     </section>
 
     <section class="features">
-      <article>
+      <article data-explore>
         <div>
           <h3 data-i18n="f.map.title">Construisez la carte</h3>
-          <p data-i18n="f.map.text">Peignez l’herbe, l’eau et les chemins : les bords se raccordent tout seuls. Montez un plateau, tracez une pente ou une clôture, puis posez maisons et habitants.</p>
-          <ul><li data-i18n="f.map.1">2D et 3D dans le même éditeur</li><li data-i18n="f.map.2">Cartes voisines, portes et passages</li><li data-i18n="f.map.3">Vos propres images et modèles 3D</li></ul>
+          <p data-i18n="f.map.text">Peignez l’herbe, l’eau et les chemins : les bords se raccordent tout seuls. Montez un plateau, tracez une pente ou une clôture, puis reliez les cartes voisines. En 2D ou en 3D, avec vos propres images et modèles.</p>
+          <ul><li><button type="button" data-zone="14 30 2.3" aria-pressed="false" data-i18n="f.map.1">Des ressources rangées par famille</button></li><li><button type="button" data-zone="29 13 2.7" aria-pressed="false" data-i18n="f.map.2">Les outils de relief, de pente et d’escalier</button></li><li><button type="button" data-zone="53 56 1.65" aria-pressed="false" data-i18n="f.map.3">Le rendu du jeu, directement dans l’éditeur</button></li></ul><button type="button" class="whole" data-whole hidden data-i18n="whole">Voir tout l’écran</button>
         </div>
-        <figure><button type="button" data-zoom><img src="site/media/studio-carte.webp" data-alt="alt.studio-carte" alt="Le constructeur de cartes 3D du Studio." width="2400" height="1500" loading="lazy"></button></figure>
+        <figure><button type="button" class="lens" data-zoom><img src="site/media/studio-carte.webp" data-alt="alt.studio-carte" alt="Le constructeur de cartes 3D du Studio." width="2400" height="1500" loading="lazy"></button></figure>
       </article>
-      <article>
+      <article data-explore>
         <div>
           <h3 data-i18n="f.mood.title">Réglez l’ambiance</h3>
-          <p data-i18n="f.mood.text">Une grotte toujours sombre, un port sous l’orage, une rue au crépuscule : chaque carte 3D peut garder son heure, sa météo, son ciel, sa caméra et sa musique.</p>
-          <ul><li data-i18n="f.mood.1">Cycle jour et nuit, ou heure fixe</li><li data-i18n="f.mood.2">Pluie, orage, brume et particules</li><li data-i18n="f.mood.3">Vue plongeante ou caméra à l’épaule</li></ul>
+          <p data-i18n="f.mood.text">Une grotte toujours sombre, un port sous l’orage, une rue au crépuscule : chaque carte 3D peut garder son heure, sa météo, son ciel, sa musique et sa caméra, plongeante ou à l’épaule.</p>
+          <ul><li><button type="button" data-zone="14 24 2.4" aria-pressed="false" data-i18n="f.mood.1">Jour et nuit, météo, effets, caméra</button></li><li><button type="button" data-zone="90 33 2.6" aria-pressed="false" data-i18n="f.mood.2">Des ambiances prêtes à reprendre</button></li><li><button type="button" data-zone="90 66 2.2" aria-pressed="false" data-i18n="f.mood.3">Ciel, horizon et nuages à votre goût</button></li></ul><button type="button" class="whole" data-whole hidden data-i18n="whole">Voir tout l’écran</button>
         </div>
-        <figure><button type="button" data-zoom><img src="site/media/studio-ambiance.webp" data-alt="alt.studio-ambiance" alt="Les réglages d’ambiance d’une carte dans le Studio." width="2400" height="1500" loading="lazy"></button></figure>
+        <figure><button type="button" class="lens" data-zoom><img src="site/media/studio-ambiance.webp" data-alt="alt.studio-ambiance" alt="Les réglages d’ambiance d’une carte dans le Studio." width="2400" height="1500" loading="lazy"></button></figure>
       </article>
-      <article>
+      <article class="story">
         <div>
           <h3 data-i18n="f.story.title">Écrivez l’histoire</h3>
           <p data-i18n="f.story.text">Une scène est un graphe : on relie dialogues, choix, déplacements et combats. La trame range le tout en chapitres et alimente le journal du joueur.</p>
           <ul><li data-i18n="f.story.1">Dialogues à choix, en plusieurs langues</li><li data-i18n="f.story.2">Cinématiques et quêtes annexes</li><li data-i18n="f.story.3">Un monde qui se souvient des décisions</li></ul>
         </div>
-        <figure><button type="button" data-zoom><img src="site/media/studio-histoire.webp" data-alt="alt.studio-histoire" alt="Le graphe d’une scène dans le Studio." width="1790" height="800" loading="lazy"></button></figure>
+        <div class="story-demo">
+          <div class="story-screen" data-look="wood">
+            <img src="site/media/relais-pont.webp" data-alt="alt.combat" alt="Un combat au tour par tour de profil, sur un pont de pierre." width="603" height="520" loading="lazy">
+            <div class="story-bars" hidden>
+              <label><span data-i18n="story.foes">Sentinelles</span><meter data-bar="foes" min="0" max="1" low="0.35" optimum="1" value="1"></meter></label>
+              <label><span data-i18n="story.party">Soline et Nils</span><meter data-bar="party" min="0" max="1" low="0.35" optimum="1" value="1"></meter></label>
+            </div>
+            <span class="story-damage" aria-hidden="true"></span>
+            <div class="story-box"><strong class="story-speaker" hidden></strong><p class="story-words" aria-live="polite">Deux sentinelles gardent le pont. À vous de décider de la suite.</p><div class="story-actions"></div></div>
+          </div>
+          <div class="story-side">
+            <div class="story-graph" tabindex="0" role="group" data-label="story.graph" aria-label="Graphe de la scène"><svg viewBox="0 0 1220 350" aria-hidden="true"></svg></div>
+            <div class="story-foot">
+              <div role="group" aria-labelledby="story-style"><span id="story-style" data-i18n="story.style">Style des dialogues</span><button type="button" data-style="wood" aria-pressed="true" data-i18n="style.wood">Bois doré</button><button type="button" data-style="night" aria-pressed="false" data-i18n="style.night">Minuit</button><button type="button" data-style="paper" aria-pressed="false" data-i18n="style.paper">Parchemin</button></div>
+              <p><span data-i18n="story.note">Le graphe est celui de la démo Le Relais des brumes. Répliques et combat sont simplifiés pour cette page.</span></p>
+              <figure><button type="button" data-zoom><img src="site/media/studio-histoire.webp" data-alt="alt.studio-histoire" alt="Le graphe d’une scène dans le Studio." width="1790" height="800" loading="lazy"></button><figcaption data-i18n="story.real">Voir ce graphe dans le Studio</figcaption></figure>
+            </div>
+          </div>
+        </div>
       </article>
-      <article>
+      <article data-explore>
         <div>
           <h3 data-i18n="f.battle.title">Donnez leur style aux combats</h3>
-          <p data-i18n="f.battle.text">Combats au tour par tour, à un contre un ou à deux contre deux. Choisissez la disposition, les couleurs, les menus et les règles, avec l’aperçu à côté.</p>
-          <ul><li data-i18n="f.battle.1">Vue de profil ou vue classique</li><li data-i18n="f.battle.2">Écran titre, menus et dialogues à vos couleurs</li><li data-i18n="f.battle.3">Défis à enchaîner, avec récompenses</li></ul>
+          <p data-i18n="f.battle.text">Combats au tour par tour, à un contre un ou à deux contre deux. Choisissez la disposition, les menus et les règles, puis enchaînez les défis et leurs récompenses.</p>
+          <ul><li><button type="button" data-zone="19 27 2.4" aria-pressed="false" data-i18n="f.battle.1">Des préréglages à adapter</button></li><li><button type="button" data-zone="22 45 2.4" aria-pressed="false" data-i18n="f.battle.2">Chaque couleur se règle</button></li><li><button type="button" data-zone="69 48 1.62" aria-pressed="false" data-i18n="f.battle.3">Un aperçu direct, en paysage ou en portrait</button></li></ul><button type="button" class="whole" data-whole hidden data-i18n="whole">Voir tout l’écran</button>
         </div>
-        <figure><button type="button" data-zoom><img src="site/media/studio-combat.webp" data-alt="alt.studio-combat" alt="La personnalisation de l’écran de combat dans le Studio." width="2400" height="1230" loading="lazy"></button></figure>
+        <figure><button type="button" class="lens" data-zoom><img src="site/media/studio-combat.webp" data-alt="alt.studio-combat" alt="La personnalisation de l’écran de combat dans le Studio." width="2400" height="1230" loading="lazy"></button></figure>
       </article>
-      <article>
+      <article data-explore>
         <div>
           <h3 data-i18n="f.test.title">Testez, puis exportez</h3>
           <p data-i18n="f.test.text">Un bouton, et vous marchez dans la carte que vous venez de dessiner. À l’export, le Studio contrôle le jeu complet avant de créer son paquet.</p>
-          <ul><li data-i18n="f.test.1">Test immédiat depuis la carte ouverte</li><li data-i18n="f.test.2">Vérification des scènes, objets et passages</li><li data-i18n="f.test.3">Paquets de mise à jour pour vos joueurs</li></ul>
+          <ul><li><button type="button" data-zone="42 4 1.9" aria-pressed="false" data-i18n="f.test.1">Nouvelle partie, pause, test enregistré</button></li><li><button type="button" data-zone="74 66 2" aria-pressed="false" data-i18n="f.test.2">Vos personnages, dans vos décors</button></li><li data-i18n="f.test.3">Des paquets de mise à jour pour vos joueurs</li></ul><button type="button" class="whole" data-whole hidden data-i18n="whole">Voir tout l’écran</button>
         </div>
-        <figure><button type="button" data-zoom><img src="site/media/studio-test.webp" data-alt="alt.studio-test" alt="Le test d’une carte lancé depuis le Studio." width="2040" height="1275" loading="lazy"></button></figure>
+        <figure><button type="button" class="lens" data-zoom><img src="site/media/studio-test.webp" data-alt="alt.studio-test" alt="Le test d’une carte lancé depuis le Studio." width="2040" height="1275" loading="lazy"></button></figure>
       </article>
     </section>
 
@@ -208,7 +288,7 @@
   </main>
 
   <footer>
-    <a href="./" aria-label="Avelune, accueil"><img class="logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="136" height="38" loading="lazy"></a>
+    <a href="./" data-label="nav.home" aria-label="Avelune, accueil"><img class="logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="136" height="38" loading="lazy"></a>
     <p data-i18n="footer.text">Projet indépendant. Les images de cette page sont des captures du Studio et de jeux faits avec lui.</p>
     <a href="https://github.com/yoahnl/avelune-packages" data-i18n="footer.source">Code du site</a>
   </footer>

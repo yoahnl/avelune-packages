@@ -1,8 +1,12 @@
 import english from './landing-en.js';
+import './motion.js';
+import './explore.js';
+import './story-demo.js';
 
 const all = selector => [...document.querySelectorAll(selector)];
 const texts = all('[data-i18n]').map(element => [element, element.dataset.i18n, element.textContent]);
 const alts = all('[data-alt]').map(element => [element, element.dataset.alt, element.alt]);
+const labels = all('[data-label]').map(element => [element, element.dataset.label, element.getAttribute('aria-label')]);
 const languages = all('[data-language]');
 const french = { title: document.title, description: document.querySelector('meta[name="description"]').content };
 
@@ -16,12 +20,14 @@ function setLanguage(language) {
   document.documentElement.lang = language;
   for (const [element, key, original] of texts) element.textContent = dictionary[key] ?? original;
   for (const [element, key, original] of alts) element.alt = dictionary[key] ?? original;
+  for (const [element, key, original] of labels) element.setAttribute('aria-label', dictionary[key] ?? original);
   for (const button of languages) button.setAttribute('aria-pressed', String(button.dataset.language === language));
   document.title = language === 'en' ? 'Avelune Studio — Create your own 2D or 3D RPG' : french.title;
   document.querySelector('meta[name="description"]').content = language === 'en'
     ? 'Avelune Studio is a visual editor for creating 2D and 3D RPGs: maps, mood, story, battles, testing and export. For macOS, Windows and Linux.'
     : french.description;
   showSizes();
+  document.dispatchEvent(new Event('avelune:language'));
   const url = new URL(window.location.href);
   if (language === 'en') url.searchParams.set('lang', 'en');
   else url.searchParams.delete('lang');
@@ -53,6 +59,14 @@ for (const button of all('[data-zoom]')) {
 }
 viewer.querySelector('button').addEventListener('click', () => viewer.close());
 viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
+
+const stage = document.querySelector('.try-stage');
+const approach = new IntersectionObserver(([entry]) => {
+  if (!entry.isIntersecting) return;
+  approach.disconnect();
+  import('./try.js');
+}, { rootMargin: '700px' });
+approach.observe(stage);
 
 const platform = navigator.userAgent;
 const system = /iPhone|iPad|Android/.test(platform) ? null : /Mac/.test(platform) ? 'mac' : /Windows/.test(platform) ? 'windows' : /Linux/.test(platform) ? 'linux' : null;

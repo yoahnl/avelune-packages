@@ -3,31 +3,31 @@
     "file": "aow-lycee.webp",
     "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "5e4683efabdaceaecbd6ce03075a45cfb12d3bef475a700f46557ce3556360e6"
+    "sha256": "98423b1d9431c8275d01d367ed06213ca837d356da84b7099539d23a93968114"
   },
   {
     "file": "aow-place.webp",
     "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "bacee5ef70c9748a94dfc2f14e9c320bf4506a738141d4759747640a0ac905d8"
+    "sha256": "bb267495675fb3d2a6712206956644212e5fbcc9ff2c164caf997268772f8a07"
   },
   {
     "file": "aow-quartier.webp",
     "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "97ad32c4fcb85aa8056f7186e65b49af07ecdf523ca7f92f11e520d767eb18b3"
+    "sha256": "0c9ca0aba47247309121e7435716560638f25c3b0a8e26c61a1d03dc4660306c"
   },
   {
     "file": "aow-rue.webp",
     "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "75c9bf58a4470a7ad31af2866dd2420549b0bc21e98a7fa6cdee4670465dc140"
+    "sha256": "5d27bfcef75778b3ba4899eabaa5fdfdfe3eb355587b4280fde98d62cee31066"
   },
   {
     "file": "aow-tatami.webp",
     "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "d01ea127c575820b68707e6c15f4449e784bd1553fe33119be6ea644cf4958c3"
+    "sha256": "5a759677c397527ac05c099c769ff0eb49b2113fe430633a6c21610a48435da6"
   },
   {
     "file": "contrees-ferme.webp",
@@ -72,6 +72,12 @@
     "sha256": "650afe875781f5c19d7508b4b211ab94dbd72389b634ac438acff91619d61b0a"
   },
   {
+    "file": "essai.webp",
+    "source": "Démo interactive de la page d’accueil, 24 décembre 2026",
+    "context": "Image d’attente de la démo, avec les décors du paquet Contrées d’Avelune.",
+    "sha256": "ba98291f897e890dd087e17c05eeb88e3d737fe9b196f4f418a8e94b56b76924"
+  },
+  {
     "file": "hgss-griotte.webp",
     "source": "Projet de fan HGSS, contrôles du moteur Avelune, 26 et 27 novembre 2026",
     "context": "Graphismes d’origine : Nintendo et GAME FREAK.",
@@ -93,7 +99,7 @@
     "file": "partage.jpg",
     "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
     "context": "Recadrage de l’image d’accueil pour les partages.",
-    "sha256": "5b2dc8a58c145b037f4bfe556da5c161a97083d0fc0528da3226ef690d398663"
+    "sha256": "5dccbc8ee5348dc01a898b1b3121911e76cdb73b87f06d53aee596aa31acb9ae"
   },
   {
     "file": "relais-balise.webp",
@@ -106,6 +112,12 @@
     "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
     "context": "Démo jouée de bout en bout, sans retouche.",
     "sha256": "527ac84de09352c9bcb7024f9bb7ca528ffb066e5e2e0085124ff507b5113f9e"
+  },
+  {
+    "file": "relais-pont.webp",
+    "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
+    "context": "Recadrage de relais-combat.webp, sans les menus.",
+    "sha256": "02c3ccc1fa841aebaf0b083009b591f4bca6c44186e381b9ed52d86f018870a7"
   },
   {
     "file": "relais-rencontre.webp",
