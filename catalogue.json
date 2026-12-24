@@ -64,10 +64,10 @@
     {
       "id": "contrees-avelune",
       "name": "Contrées d’Avelune — Décors et habitants 3D",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "qualification": "import-verified-original-library",
-      "manifest": "packages/contrees-avelune/1.0.0/package.json",
-      "release": "https://github.com/yoahnl/avelune-packages/releases/tag/contrees-avelune-v1.0.0",
+      "manifest": "packages/contrees-avelune/1.1.0/package.json",
+      "release": "https://github.com/yoahnl/avelune-packages/releases/tag/contrees-avelune-v1.1.0",
       "published": true,
       "presentation": {
         "title": "Contrées d’Avelune",

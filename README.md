@@ -15,7 +15,7 @@ Les archives `.aveluneassets` sont disponibles dans les **Releases**. Git conser
 | Pokémon Rouge Feu et Vert Feuille | 1.9.4 | Cartes et décors | Import complet vérifié ; correctifs graphiques, classement et variantes contrôlés ; événements à configurer | [Release FRLG 1.9.4](https://github.com/yoahnl/avelune-packages/releases/tag/frlg-v1.9.4) |
 | Pokémon Noir et Blanc 2 | 0.9.0 | Bibliothèque modulaire de cartes 2D/3D | Doublons équivalents regroupés ; exhaustivité graphique non certifiée | [Release NB2 0.9.0](https://github.com/yoahnl/avelune-packages/releases/tag/nb2-v0.9.0) |
 | Hoenn · PMon World | 0.1.0 | Cartes et personnages 2D du projet Hoenn fourni | Import canonique et réouverture vérifiés ; limites de la source documentées | [Galerie Hoenn](packages/hoenn/0.1.0/galerie.html) |
-| Contrées d’Avelune | 1.0.0 | Décors, sols, mobilier et habitants 3D, création originale | Import complet et réouverture vérifiés dans un projet 3D vierge ; parcours Studio et appareils physiques à qualifier | [Release Contrées 1.0.0](https://github.com/yoahnl/avelune-packages/releases/tag/contrees-avelune-v1.0.0) |
+| Contrées d’Avelune | 1.1.0 | Décors, sols, mobilier et 18 personnages 3D prêts à placer, création originale ; Studio 0.3.47 minimum | Import complet et réouverture vérifiés dans un projet 3D vierge ; parcours Studio et appareils physiques à qualifier | [Release Contrées 1.1.0](https://github.com/yoahnl/avelune-packages/releases/tag/contrees-avelune-v1.1.0) |
 
 Le [registre JSON](catalogue.json) répertorie les versions, les fichiers et leurs empreintes. Le [dossier FRLG 1.9.4](packages/frlg/1.9.4/) contient les fiches CSV, l’inventaire, les aperçus et la qualification.
 

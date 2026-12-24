@@ -1,0 +1,43 @@
+{
+ "schema": "avelune.package-qualification.v1",
+ "version": "1.1.0",
+ "archiveSha256": "4bdda1534eca765f9a3380f1e9f4a139fb756a1e882c463d9dfa291b85bdcd91",
+ "remoteDownload": {
+  "bytes": 21664677,
+  "sizeAndSha256": "passed"
+ },
+ "inspection": "passed",
+ "canonicalImport": true,
+ "strictReopen": true,
+ "mediaIntegrity": {
+  "files": 497,
+  "sizeAndSha256": "passed"
+ },
+ "counts": {
+  "primaryResources": 539,
+  "characters": 18,
+  "models3d": 460,
+  "standardModels": 281,
+  "componentModels": 179,
+  "animatedModels": 31,
+  "smartTilePresets": 45,
+  "standardSmartTilePresets": 44,
+  "borderBlueprints": 16,
+  "mediaFiles": 497,
+  "galleryResources": 359,
+  "galleryCards": 334
+ },
+ "twoDimensional": false,
+ "studioUi": "not-qualified",
+ "physicalDevices": "not-qualified",
+ "limitations": [
+  "Bibliothèque originale : aucun personnage principal et aucune créature ne sont fournis.",
+  "Les 18 habitants et animaux sont des personnages prêts à placer, avec repos, marche et course ; en 2D, ils partagent une silhouette de secours.",
+  "Ce pack demande Avelune Studio 0.3.47 ou une version plus récente ; les versions antérieures le refusent.",
+  "Les entrées, les passages, les dialogues et les événements se configurent dans votre projet.",
+  "Les 179 pièces qui composent les pinceaux sont conservées dans le pack et l’inventaire ; la galerie présente les ressources à poser et à peindre.",
+  "Les aperçus sont fixes ; l’eau, les herbes, le linge, les flammes et les habitants sont animés dans le jeu.",
+  "Prévu pour un projet 3D dont les cases mesurent 16 pixels, la valeur proposée par Avelune Studio.",
+  "Import canonique et réouverture contrôlés ; parcours dans l’interface Studio et appareils physiques non qualifiés."
+ ]
+}
