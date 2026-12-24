@@ -3,116 +3,219 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Avelune — Créez votre propre aventure Pokémon</title>
-  <meta name="description" content="Créez votre RPG en 2D ou en 3D avec Avelune, un éditeur visuel spécialisé Pokémon. Découvrez Studio, ses captures réelles et ses ressources.">
+  <title>Avelune Studio — Créez votre RPG en 2D ou en 3D</title>
+  <meta name="description" content="Avelune Studio est un éditeur visuel pour créer des RPG en 2D et en 3D : cartes, ambiance, histoire, combats, test et export. Pour macOS, Windows et Linux.">
   <meta name="theme-color" content="#081522">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Avelune — Votre région. Votre histoire. Votre aventure Pokémon.">
-  <meta property="og:description" content="Créez votre RPG en 2D ou en 3D. Découvrez Avelune Studio, l’éditeur visuel spécialisé Pokémon.">
+  <meta property="og:title" content="Avelune Studio — Dessinez un monde. Faites-en un jeu.">
+  <meta property="og:description" content="Un éditeur visuel pour créer des RPG en 2D et en 3D, des premières cartes jusqu’au jeu exporté.">
   <meta property="og:url" content="https://yoahnl.github.io/avelune-packages/">
-  <meta property="og:image" content="https://yoahnl.github.io/avelune-packages/site/media/bourg-geon-studio.png">
+  <meta property="og:image" content="https://yoahnl.github.io/avelune-packages/site/media/partage.jpg">
   <meta property="og:locale" content="fr_FR">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="canonical" href="https://yoahnl.github.io/avelune-packages/">
   <link rel="icon" href="site/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="site/fonts/Marcellus-Regular.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="site/media/aow-quartier.webp" as="image">
   <link rel="stylesheet" href="site/dark.css">
   <link rel="stylesheet" href="site/landing.css">
-  <link rel="preload" href="site/media/bourg-geon-studio.png" as="image">
   <script type="module" src="site/landing.js"></script>
 </head>
 <body class="landing-page">
   <a class="skip-link" href="#contenu" data-i18n="skip">Aller au contenu</a>
-  <header class="av-header av-wrap">
-    <a href="./" aria-label="Avelune, accueil"><img class="av-logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="174" height="48"></a>
-    <nav id="navigation" class="av-nav" aria-label="Navigation principale">
-      <a href="#decouvrir" data-i18n="nav.discover">Découvrir</a>
+  <header class="top">
+    <a href="./" aria-label="Avelune, accueil"><img class="logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="174" height="48"></a>
+    <button class="menu" type="button" aria-controls="navigation" aria-expanded="false" data-i18n="menu">Menu</button>
+    <nav id="navigation" aria-label="Navigation principale">
+      <a href="#jeux" data-i18n="nav.games">Les jeux</a>
+      <a href="#studio" data-i18n="nav.studio">Le Studio</a>
       <a href="ressources.html" data-i18n="nav.resources">Ressources</a>
-      <a href="#actualites" data-i18n="nav.news">Actualités</a>
+      <a href="#telecharger" data-i18n="nav.download">Télécharger</a>
+      <span class="languages">
+        <button type="button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="true">FR</button>
+        <button type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+      </span>
     </nav>
-    <div class="av-languages" aria-label="Langue / Language">
-      <button class="av-language" type="button" data-language="fr" lang="fr" aria-label="Français" aria-pressed="true">FR</button>
-      <span aria-hidden="true">/</span>
-      <button class="av-language" type="button" data-language="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
-    </div>
-    <button class="av-menu" type="button" aria-controls="navigation" aria-expanded="false" aria-label="Ouvrir ou fermer la navigation" data-i18n="menu">Menu</button>
   </header>
+
   <main id="contenu">
-    <section class="av-hero" aria-labelledby="hero-title">
-      <img class="av-hero-image" src="site/media/bourg-geon-studio.png" alt="Bourg Geon en 3D dans Avelune Studio, avec ses maisons, ses éoliennes et ses chemins." width="3600" height="2312" fetchpriority="high">
-      <div class="av-hero-content av-wrap">
-        <h1 id="hero-title"><span data-i18n="hero.line1">Votre région.</span><span data-i18n="hero.line2">Votre histoire.</span><span class="av-highlight" data-i18n="hero.line3">Votre aventure Pokémon.</span></h1>
-        <p class="av-hero-description" data-i18n="hero.description">Créez votre RPG en 2D ou en 3D avec Avelune, un éditeur visuel pour construire votre monde et raconter vos histoires.</p>
-        <div class="av-actions">
-          <a class="av-button" href="#installer" data-i18n="hero.primary">Essayer Avelune Studio</a>
-          <a class="av-button av-button-secondary" href="#captures" data-i18n="hero.secondary">Voir Avelune en images</a>
+    <section class="hero" aria-labelledby="titre">
+      <img src="site/media/aow-quartier.webp" data-alt="alt.quartier" alt="Une lycéenne de dos dans une rue japonaise au crépuscule, bordée de lanternes et de maisons éclairées." width="1680" height="996" fetchpriority="high">
+      <div class="hero-text">
+        <h1 id="titre"><span data-i18n="hero.title1">Dessinez un monde.</span> <span data-i18n="hero.title2">Faites-en un jeu.</span></h1>
+        <p data-i18n="hero.text">Avelune Studio est un éditeur visuel pour créer des RPG en 2D et en 3D. Cartes, personnages, histoire, combats : tout se construit et se teste au même endroit.</p>
+        <div class="actions">
+          <a class="button" href="https://github.com/yoahnl/avelune/releases" data-download="auto" data-i18n="hero.download">Télécharger le Studio</a>
+          <a class="button quiet" href="#jeux" data-i18n="hero.games">Voir les jeux</a>
         </div>
+        <p class="small"><span data-i18n="hero.systems">macOS, Windows et Linux</span><span data-version hidden></span></p>
       </div>
-      <p class="av-hero-note" data-i18n="hero.caption">Bourg Geon · Création en 3D dans Avelune Studio</p>
+      <p class="credit" data-i18n="hero.credit">An Other World, image du jeu</p>
     </section>
-    <section class="av-section av-wrap" id="decouvrir" aria-labelledby="studio-title">
-      <div class="av-section-heading"><h2 id="studio-title"><span data-i18n="studio.title1">Tout commence par </span><em data-i18n="studio.title2">une idée.</em></h2></div>
-      <div class="av-studio-layout">
-        <figure class="av-screenshot" id="studio-capture">
-          <button class="av-image-button" type="button" data-capture="studio-capture" aria-label="Agrandir la capture d’Avelune Studio"><img src="site/media/bourg-geon-studio.png" alt="La carte 3D de Bourg Geon ouverte dans Studio, entourée des outils de création et de la bibliothèque de ressources." width="3600" height="2312" loading="lazy"></button>
-          <figcaption data-i18n="studio.caption">Le projet de démonstration HGSS, ouvert dans Avelune Studio. Sélectionnez l’image pour l’agrandir.</figcaption>
-        </figure>
-        <div class="av-features">
-          <div class="av-feature"><span class="av-feature-number">01</span><h3 data-i18n="studio.feature1">Votre monde, en 2D ou en 3D</h3><p data-i18n="studio.description1">Construisez vos villes, vos routes et vos intérieurs en pixel art 2D ou avec des décors 3D. Composez votre région, un détail à la fois.</p></div>
-          <div class="av-feature"><span class="av-feature-number">02</span><h3 data-i18n="studio.feature2">Une aventure à raconter</h3><p data-i18n="studio.description2">Donnez une voix à vos personnages, écrivez leurs conversations et reliez les événements qui font avancer votre histoire.</p></div>
-        </div>
+
+    <section class="intro" id="jeux" aria-labelledby="jeux-titre">
+      <h2 id="jeux-titre" data-i18n="games.title">Un seul Studio, des jeux qui ne se ressemblent pas</h2>
+      <p data-i18n="games.text">3D façon anime, 3D peinte ou pixel art : vous choisissez le style, la caméra et le format d’écran. Toutes ces images viennent de projets faits avec Avelune.</p>
+    </section>
+
+    <section class="game plum" aria-labelledby="aow">
+      <div class="game-text">
+        <h3 id="aow" lang="en">An Other World</h3>
+        <p data-i18n="aow.text">Un prologue entre une rue française et un quartier japonais, au crépuscule. Caméra à l’épaule, ciel réglable, herbe qui bouge avec le vent.</p>
+        <p class="kind" data-i18n="aow.kind">3D anime · en cours de création</p>
       </div>
-    </section>
-    <section class="av-section av-captures" id="captures" aria-labelledby="captures-title">
-      <div class="av-wrap">
-        <p class="av-eyebrow" data-i18n="captures.eyebrow">DANS LES COULISSES D’AVELUNE</p>
-        <div class="av-section-heading"><h2 id="captures-title"><span data-i18n="captures.title1">De votre première carte </span><br><em data-i18n="captures.title2">à votre première aventure.</em></h2><p data-i18n="captures.intro">En 2D comme en 3D, des projets créés avec Avelune. Découvrez leurs mondes et les outils qui leur donnent vie.</p></div>
-        <div class="av-tabs" role="tablist" aria-label="Découvrir Avelune">
-          <button class="av-tab" id="tab-world" type="button" role="tab" aria-selected="true" aria-controls="panel-world" data-i18n="tab.world">Un monde en 2D</button>
-          <button class="av-tab" id="tab-studio" type="button" role="tab" aria-selected="false" aria-controls="panel-studio" tabindex="-1" data-i18n="tab.studio">Un monde en 3D</button>
-          <button class="av-tab" id="tab-dialogue" type="button" role="tab" aria-selected="false" aria-controls="panel-dialogue" tabindex="-1" data-i18n="tab.dialogue">Raconter une histoire</button>
-          <button class="av-tab" id="tab-play" type="button" role="tab" aria-selected="false" aria-controls="panel-play" tabindex="-1" data-i18n="tab.play">Tester son aventure</button>
-        </div>
-        <div class="av-capture-panel" id="panel-world" role="tabpanel" aria-labelledby="tab-world">
-          <figure class="av-screenshot" id="world-capture"><button class="av-image-button" type="button" data-capture="world-capture" aria-label="Agrandir la capture 2D de Bond Bridge"><img src="site/media/kanto-bond-bridge-studio.png" alt="La carte de Bond Bridge en pixel art 2D, avec sa rivière, son pont et sa forêt, ouverte dans Avelune Studio." width="3600" height="2260" loading="lazy"></button><figcaption data-i18n="world.caption">Bond Bridge · Une carte de Kanto en 2D dans Avelune Studio.</figcaption></figure>
-          <div class="av-capture-copy"><h3 data-i18n="world.title">Le charme de la 2D.</h3><p data-i18n="world.description">Forêts, rivières et chemins prennent forme en pixel art. La carte de Bond Bridge montre la création de mondes en 2D dans Avelune Studio.</p><button class="av-close" type="button" data-capture="world-capture" data-i18n="capture.enlarge">Agrandir la capture</button></div>
-        </div>
-        <div class="av-capture-panel" id="panel-studio" role="tabpanel" aria-labelledby="tab-studio" hidden>
-          <figure class="av-screenshot" id="world-3d-capture"><button class="av-image-button" type="button" data-capture="world-3d-capture" aria-label="Agrandir la capture de Bourg Geon"><img src="site/media/bourg-geon-studio.png" alt="Le village de Bourg Geon en 3D dans l’éditeur Avelune Studio." width="3600" height="2312" loading="lazy"></button><figcaption data-i18n="world3d.caption">Bourg Geon · Le projet de démonstration HGSS en 3D dans Avelune Studio.</figcaption></figure>
-          <div class="av-capture-copy"><h3 data-i18n="world3d.title">Un autre relief pour vos idées.</h3><p data-i18n="world3d.description">Composez aussi des scènes en 3D. Retrouvez vos décors, vos terrains et vos animations dans le même espace de création visuel.</p><button class="av-close" type="button" data-capture="world-3d-capture" data-i18n="capture.enlarge">Agrandir la capture</button></div>
-        </div>
-        <div class="av-capture-panel" id="panel-dialogue" role="tabpanel" aria-labelledby="tab-dialogue" hidden>
-          <figure class="av-screenshot" id="dialogue-capture"><button class="av-image-button" type="button" data-capture="dialogue-capture" aria-label="Agrandir la capture de l’éditeur de dialogue"><img src="site/media/studio-dialogues.jpg" alt="L’éditeur de dialogue de Studio avec une conversation de bienvenue à Clairbois." width="1920" height="953" loading="lazy"></button><figcaption data-i18n="dialogue.caption">L’éditeur de dialogue, avec une conversation du projet de démonstration Clairbois.</figcaption></figure>
-          <div class="av-capture-copy"><h3 data-i18n="dialogue.title">Chaque personnage a son histoire.</h3><p data-i18n="dialogue.description">Écrivez vos conversations dans l’éditeur de dialogue, reliez vos scènes et essayez l’échange au fil de votre création.</p><button class="av-close" type="button" data-capture="dialogue-capture" data-i18n="capture.enlarge">Agrandir la capture</button></div>
-        </div>
-        <div class="av-capture-panel" id="panel-play" role="tabpanel" aria-labelledby="tab-play" hidden>
-          <figure class="av-screenshot" id="play-capture"><button class="av-image-button" type="button" data-capture="play-capture" aria-label="Agrandir la capture du mode test"><img src="site/media/aventure-interieur.png" alt="Le personnage du joueur dans un intérieur 3D du projet HGSS, en mode test dans Studio." width="1920" height="1080" loading="lazy"></button><figcaption data-i18n="play.caption">Le projet de démonstration HGSS, lancé dans le mode test de Studio.</figcaption></figure>
-          <div class="av-capture-copy"><h3 data-i18n="play.title">Entrez dans votre aventure.</h3><p data-i18n="play.description">Lancez un test depuis Studio pour explorer vos scènes. Retrouvez les lieux que vous construisez du point de vue du joueur.</p><button class="av-close" type="button" data-capture="play-capture" data-i18n="capture.enlarge">Agrandir la capture</button></div>
-        </div>
+      <div class="mosaic">
+        <figure><button type="button" data-zoom><img src="site/media/aow-rue.webp" data-alt="alt.rue" alt="Une rue française bordée d’érables rouges et de lampadaires." width="1680" height="996" loading="lazy"></button><figcaption data-i18n="aow.rue">La rue, à la tombée du jour</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/aow-place.webp" data-alt="alt.place" alt="Deux personnages sur une placette pavée, sous un grand arbre." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.place">La placette du quartier</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/aow-tatami.webp" data-alt="alt.tatami" alt="Une pièce à tatamis avec une table basse et des cloisons coulissantes." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.tatami">La pièce à tatamis</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/aow-lycee.webp" data-alt="alt.lycee" alt="Une salle de classe avec un professeur et des élèves." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="aow.lycee">La salle de classe</figcaption></figure>
       </div>
     </section>
-    <section class="av-section av-wrap" id="bibliotheques" aria-labelledby="resources-title">
-      <p class="av-eyebrow" data-i18n="resources.eyebrow">DES PIÈCES POUR VOS PROCHAINS MONDES</p>
-      <div class="av-section-heading"><h2 id="resources-title"><span data-i18n="resources.title1">Vos idées. </span><br><em data-i18n="resources.title2">Toute une bibliothèque.</em></h2><p data-i18n="resources.intro">Parcourez les bibliothèques de ressources existantes et trouvez les décors de votre prochaine carte.</p></div>
-      <div class="av-resource-grid">
-        <article class="av-resource"><img src="packages/hoenn/0.1.0/apercus/9f001061e6d9c895caf660ec.png" alt="Maison de Bourg-en-Vol issue du projet Hoenn de PMon World." width="120" height="130" loading="lazy"><div><h3>Hoenn · PMon World</h3><p>Terrains, chemins, végétation, bâtiments et personnages en 2D pour composer vos cartes.</p><a class="av-text-link" href="packages/hoenn/0.1.0/galerie.html" data-i18n="resources.explore">Explorer la bibliothèque</a></div></article>
-        <article class="av-resource"><img src="packages/nb2/0.9.0/apercus/81d243d2534bee0471fb71b4.png" alt="Façade avec balcon issue de la bibliothèque Noir et Blanc 2." width="120" height="130" loading="lazy"><div><h3 data-i18n="resources.nb2">Noir & Blanc 2</h3><p data-i18n="resources.nb2.description">Modèles 3D, décors et pinceaux modulaires. Explorez les ressources d’Unys.</p><a class="av-text-link" href="packages/nb2/0.9.0/galerie.html" data-i18n="resources.explore">Explorer la bibliothèque</a></div></article>
-        <article class="av-resource"><img src="packages/frlg/1.9.4/apercus-associes/rp_ecabf7a1c83d93edceebafb28d66697e66fd249131ce263d-assemblage-ferme.png" alt="Façade du casino de Céladopole issue de la bibliothèque Rouge Feu et Vert Feuille." width="120" height="130" loading="lazy"><div><h3 data-i18n="resources.frlg">Rouge Feu & Vert Feuille</h3><p data-i18n="resources.frlg.description">Le charme de Kanto en pixels. Découvrez ses décors, ses terrains et ses chemins.</p><a class="av-text-link" href="packages/frlg/1.9.4/bibliotheque.html" data-i18n="resources.explore">Explorer la bibliothèque</a></div></article>
+
+    <section class="game forest" aria-labelledby="contrees">
+      <div class="game-text">
+        <h3 id="contrees" data-i18n="contrees.title">Les Contrées d’Avelune</h3>
+        <p data-i18n="contrees.text">Un monde au rendu peint : village enneigé, ferme, forêt d’automne, ville marchande. Ses décors sont à télécharger et à poser dans vos propres cartes.</p>
+        <p class="kind" data-i18n="contrees.kind">3D peinte · monde de démonstration</p>
+        <p><a href="packages/contrees-avelune/1.1.0/galerie.html" data-i18n="contrees.link">Parcourir ses 539 ressources</a></p>
       </div>
-      <div class="av-actions"><a class="av-button av-button-secondary" href="ressources.html" data-i18n="resources.all">Parcourir toutes les ressources</a></div>
+      <div class="mosaic">
+        <figure><button type="button" data-zoom><img src="site/media/contrees-village.webp" data-alt="alt.village" alt="Le héros au béret rouge et des habitants sur la place d’un village enneigé, autour d’un puits." width="2000" height="1125" loading="lazy"></button><figcaption data-i18n="contrees.village">Le village</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/contrees-foret.webp" data-alt="alt.foret" alt="Un campement au bord d’une rivière, dans une forêt d’automne." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="contrees.foret">La forêt et son campement</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/contrees-ferme.webp" data-alt="alt.ferme" alt="Une ferme en bois avec sa grange, ses potagers et ses bottes de paille." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="contrees.ferme">La ferme</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/contrees-ville.webp" data-alt="alt.ville" alt="Une boulangerie au toit rouge dans une rue pavée." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="contrees.ville">La grande ville</figcaption></figure>
+      </div>
     </section>
-    <section class="av-section av-start" id="installer" aria-labelledby="start-title">
-      <div class="av-wrap av-start-layout">
-        <div class="av-start-copy"><p class="av-eyebrow" data-i18n="start.eyebrow">VOTRE PROCHAINE AVENTURE COMMENCE ICI</p><h2 id="start-title"><span data-i18n="start.title1">Donnez à vos idées </span><br><em data-i18n="start.title2">un terrain de jeu.</em></h2><p data-i18n="start.description">Téléchargez Avelune Studio, explorez l’éditeur et commencez à composer votre RPG. Avelune est en développement actif.</p><a class="av-button" href="https://github.com/yoahnl/pokemap/releases/latest" data-i18n="start.download">Télécharger Studio</a><p class="av-platforms" data-i18n="start.platforms">Versions publiées pour macOS, Windows et Linux. Les détails de téléchargement et les notes de version sont disponibles sur GitHub.</p></div>
-        <div class="av-faq-list">
-          <details class="av-faq"><summary data-i18n="faq.specialization">Avelune est-il pensé pour les RPG Pokémon ?</summary><p data-i18n="faq.specialization.answer">Oui. Avelune se spécialise actuellement dans la création de RPG Pokémon, avec des outils visuels pour les cartes, les histoires et les données dédiées aux Pokémon.</p></details>
-          <details class="av-faq"><summary data-i18n="faq.captures">Les images viennent-elles vraiment du logiciel ?</summary><p data-i18n="faq.captures.answer">Oui. Les captures montrent la carte de Bond Bridge en 2D, Bourg Geon en 3D, l’éditeur de dialogue et le mode test d’Avelune Studio. Sélectionnez une image pour voir la capture complète.</p></details>
-          <details class="av-faq"><summary data-i18n="faq.resources">Où trouver des ressources pour commencer ?</summary><p data-i18n="faq.resources.answer">Le catalogue Avelune Packages rassemble les bibliothèques, leurs aperçus et les instructions d’import. Vous pouvez l’explorer avant de télécharger un package.</p><p><a class="av-text-link" href="ressources.html#installer" data-i18n="faq.resources.link">Ouvrir le catalogue</a></p></details>
+
+    <section class="game teal portrait" aria-labelledby="relais">
+      <div class="game-text">
+        <h3 id="relais">Le Relais des brumes</h3>
+        <p data-i18n="relais.text">Une courte aventure en pixel art, pensée pour un écran vertical. Deux héros, un pont gardé par des sentinelles et une balise à rallumer.</p>
+        <p class="kind" data-i18n="relais.kind">Pixel art 2D · démo jouable de bout en bout</p>
+      </div>
+      <div class="screens">
+        <figure><button type="button" data-zoom><img src="site/media/relais-rencontre.webp" data-alt="alt.rencontre" alt="La rencontre des deux héros et de Mara dans une clairière en pixel art." width="603" height="1311" loading="lazy"></button><figcaption data-i18n="relais.rencontre">L’exploration</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/relais-combat.webp" data-alt="alt.combat" alt="Un combat au tour par tour de profil, sur un pont de pierre." width="603" height="1311" loading="lazy"></button><figcaption data-i18n="relais.combat">Le combat à deux héros</figcaption></figure>
+        <figure><button type="button" data-zoom><img src="site/media/relais-balise.webp" data-alt="alt.balise" alt="Une balise allumée près d’un squelette de dragon." width="603" height="1311" loading="lazy"></button><figcaption data-i18n="relais.balise">La balise rallumée</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="fans" aria-labelledby="fans">
+      <div class="game-text">
+        <h3 id="fans" data-i18n="fans.title">Et des mondes que l’on connaît déjà</h3>
+        <p data-i18n="fans.text">Deux projets de fan servent à éprouver le Studio à grande échelle : un en 3D, un en pixel art de 480 cartes.</p>
+      </div>
+      <div class="pair">
+        <div>
+          <h4 data-i18n="hgss.title">HGSS, reconstruit en 3D</h4>
+          <figure><button type="button" data-zoom><img src="site/media/hgss-griotte.webp" data-alt="alt.griotte" alt="Ville Griotte en 3D, entre les arbres et l’étang." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="hgss.griotte">Ville Griotte</figcaption></figure>
+          <div class="two">
+            <figure><button type="button" data-zoom><img src="site/media/hgss-ruines.webp" data-alt="alt.ruines" alt="Vue d’ensemble des Ruines d’Alpha en 3D." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="hgss.ruines">Ruines d’Alpha</figcaption></figure>
+            <figure><button type="button" data-zoom><img src="site/media/hgss-route32.webp" data-alt="alt.route32" alt="La Route 32, avec ses terrasses et son ponton." width="1600" height="900" loading="lazy"></button><figcaption data-i18n="hgss.route32">Route 32</figcaption></figure>
+          </div>
+        </div>
+        <div>
+          <h4 data-i18n="emeraude.title">Émeraude, en pixel art</h4>
+          <figure><button type="button" data-zoom><img src="site/media/emeraude-1.webp" data-alt="alt.emeraude1" alt="Cimetronelle et ses cabanes reliées par des ponts, en pixel art." width="1138" height="640" loading="lazy"></button><figcaption data-i18n="emeraude.1">Cimetronelle</figcaption></figure>
+          <div class="two">
+            <figure><button type="button" data-zoom><img src="site/media/emeraude-2.webp" data-alt="alt.emeraude2" alt="Atalanopolis, ville blanche bâtie autour d’un lac." width="1280" height="720" loading="lazy"></button><figcaption data-i18n="emeraude.2">Atalanopolis</figcaption></figure>
+            <figure><button type="button" data-zoom><img src="site/media/emeraude-3.webp" data-alt="alt.emeraude3" alt="Le marché et le port de Poivressel." width="1280" height="720" loading="lazy"></button><figcaption data-i18n="emeraude.3">Poivressel</figcaption></figure>
+          </div>
         </div>
       </div>
+      <p class="rights" data-i18n="fans.rights">Projets de fan, sans affiliation avec Nintendo, GAME FREAK ou The Pokémon Company. Les graphismes d’origine appartiennent à leurs ayants droit.</p>
     </section>
-    <section class="av-news av-wrap" id="actualites" aria-labelledby="news-title"><div><h2 id="news-title" data-i18n="news.title">Une aventure en construction.</h2><p data-i18n="news.description">Suivez les versions publiées de Studio et découvrez ce qui évolue au fil du développement.</p></div><a class="av-text-link" href="https://github.com/yoahnl/pokemap/releases" data-i18n="news.link">Voir les dernières versions</a></section>
+
+    <section class="intro" id="studio" aria-labelledby="studio-titre">
+      <h2 id="studio-titre" data-i18n="studio.title">Du premier chemin au jeu exporté</h2>
+      <p data-i18n="studio.text">Chaque étape a son espace dans le Studio. Voici les vrais écrans de la version 0.3.48.</p>
+    </section>
+
+    <section class="features">
+      <article>
+        <div>
+          <h3 data-i18n="f.map.title">Construisez la carte</h3>
+          <p data-i18n="f.map.text">Peignez l’herbe, l’eau et les chemins : les bords se raccordent tout seuls. Montez un plateau, tracez une pente ou une clôture, puis posez maisons et habitants.</p>
+          <ul><li data-i18n="f.map.1">2D et 3D dans le même éditeur</li><li data-i18n="f.map.2">Cartes voisines, portes et passages</li><li data-i18n="f.map.3">Vos propres images et modèles 3D</li></ul>
+        </div>
+        <figure><button type="button" data-zoom><img src="site/media/studio-carte.webp" data-alt="alt.studio-carte" alt="Le constructeur de cartes 3D du Studio." width="2400" height="1500" loading="lazy"></button></figure>
+      </article>
+      <article>
+        <div>
+          <h3 data-i18n="f.mood.title">Réglez l’ambiance</h3>
+          <p data-i18n="f.mood.text">Une grotte toujours sombre, un port sous l’orage, une rue au crépuscule : chaque carte 3D peut garder son heure, sa météo, son ciel, sa caméra et sa musique.</p>
+          <ul><li data-i18n="f.mood.1">Cycle jour et nuit, ou heure fixe</li><li data-i18n="f.mood.2">Pluie, orage, brume et particules</li><li data-i18n="f.mood.3">Vue plongeante ou caméra à l’épaule</li></ul>
+        </div>
+        <figure><button type="button" data-zoom><img src="site/media/studio-ambiance.webp" data-alt="alt.studio-ambiance" alt="Les réglages d’ambiance d’une carte dans le Studio." width="2400" height="1500" loading="lazy"></button></figure>
+      </article>
+      <article>
+        <div>
+          <h3 data-i18n="f.story.title">Écrivez l’histoire</h3>
+          <p data-i18n="f.story.text">Une scène est un graphe : on relie dialogues, choix, déplacements et combats. La trame range le tout en chapitres et alimente le journal du joueur.</p>
+          <ul><li data-i18n="f.story.1">Dialogues à choix, en plusieurs langues</li><li data-i18n="f.story.2">Cinématiques et quêtes annexes</li><li data-i18n="f.story.3">Un monde qui se souvient des décisions</li></ul>
+        </div>
+        <figure><button type="button" data-zoom><img src="site/media/studio-histoire.webp" data-alt="alt.studio-histoire" alt="Le graphe d’une scène dans le Studio." width="1790" height="800" loading="lazy"></button></figure>
+      </article>
+      <article>
+        <div>
+          <h3 data-i18n="f.battle.title">Donnez leur style aux combats</h3>
+          <p data-i18n="f.battle.text">Combats au tour par tour, à un contre un ou à deux contre deux. Choisissez la disposition, les couleurs, les menus et les règles, avec l’aperçu à côté.</p>
+          <ul><li data-i18n="f.battle.1">Vue de profil ou vue classique</li><li data-i18n="f.battle.2">Écran titre, menus et dialogues à vos couleurs</li><li data-i18n="f.battle.3">Défis à enchaîner, avec récompenses</li></ul>
+        </div>
+        <figure><button type="button" data-zoom><img src="site/media/studio-combat.webp" data-alt="alt.studio-combat" alt="La personnalisation de l’écran de combat dans le Studio." width="2400" height="1230" loading="lazy"></button></figure>
+      </article>
+      <article>
+        <div>
+          <h3 data-i18n="f.test.title">Testez, puis exportez</h3>
+          <p data-i18n="f.test.text">Un bouton, et vous marchez dans la carte que vous venez de dessiner. À l’export, le Studio contrôle le jeu complet avant de créer son paquet.</p>
+          <ul><li data-i18n="f.test.1">Test immédiat depuis la carte ouverte</li><li data-i18n="f.test.2">Vérification des scènes, objets et passages</li><li data-i18n="f.test.3">Paquets de mise à jour pour vos joueurs</li></ul>
+        </div>
+        <figure><button type="button" data-zoom><img src="site/media/studio-test.webp" data-alt="alt.studio-test" alt="Le test d’une carte lancé depuis le Studio." width="2040" height="1275" loading="lazy"></button></figure>
+      </article>
+    </section>
+
+    <section class="more" aria-labelledby="plus">
+      <h2 id="plus" data-i18n="more.title">Et dans les tiroirs</h2>
+      <dl>
+        <div><dt data-i18n="more.1t">Un assistant IA aux commandes</dt><dd data-i18n="more.1">Le serveur MCP intégré permet à un assistant de lire et de modifier un projet, avec un plan préparé avant chaque changement.</dd></div>
+        <div><dt data-i18n="more.2t">Cultures, pêche et rencontres</dt><dd data-i18n="more.2">Des parcelles qui poussent, des zones de pêche et des tables de rencontres propres à chaque lieu.</dd></div>
+        <div><dt data-i18n="more.3t">Boutiques et cadeaux</dt><dd data-i18n="more.3">Marchands, cadeaux quotidiens et échanges de points contre des objets.</dd></div>
+        <div><dt data-i18n="more.4t">Compagnon de route</dt><dd data-i18n="more.4">Un membre de l’équipe peut suivre le héros sur la carte.</dd></div>
+        <div><dt data-i18n="more.5t">Historique du projet</dt><dd data-i18n="more.5">Revenez sur vos dernières modifications depuis l’en-tête du Studio.</dd></div>
+        <div><dt data-i18n="more.6t">Mises à jour intégrées</dt><dd data-i18n="more.6">Sur macOS et Windows, le Studio installe lui-même la version suivante.</dd></div>
+      </dl>
+    </section>
+
+    <section class="library" aria-labelledby="ressources">
+      <div>
+        <h2 id="ressources" data-i18n="library.title">Pas graphiste ? Commencez avec nos décors</h2>
+        <p data-i18n="library.text">Arbres, maisons, meubles, falaises, habitants : le paquet Contrées d’Avelune s’importe dans un projet 3D, déjà rangé par famille.</p>
+        <a class="button quiet" href="ressources.html" data-i18n="library.link">Ouvrir la bibliothèque</a>
+      </div>
+      <div class="pieces" aria-hidden="true"><img src="packages/contrees-avelune/1.1.0/apercus/f12db8cf7335b833ff0575c9.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/29bff22d037a717d328f327b.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/4611690c92a32558f8db8ad5.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/5d8cf8a01d8319d22bb6e40f.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/9c511bc59471c30c6e791ce5.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/d519cb287c70f29f3b6c6438.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/e8d7e907438183c0f728f401.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/266164db32b25c1fea70611d.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/c7026c31e5dd9f691c398005.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/83b247379f0a5f8732b74bed.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/f66e28c5da5641901e3de26d.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/22b3f5b7c6af01a84ded285c.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/327787f0cd78307e533fb6d1.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/abaf9faec0a1d6fb9972a5bd.png" alt="" width="256" height="224" loading="lazy"><img src="packages/contrees-avelune/1.1.0/apercus/95a780a61a89e7f6eeec407d.png" alt="" width="256" height="224" loading="lazy"></div>
+    </section>
+
+    <section class="download" id="telecharger" aria-labelledby="telecharger-titre">
+      <h2 id="telecharger-titre" data-i18n="download.title">Télécharger Avelune Studio</h2>
+      <p class="version"><span data-i18n="download.text">Les téléchargements sont publiés sur GitHub</span><span data-version hidden></span></p>
+      <div class="systems">
+        <a href="https://github.com/yoahnl/avelune/releases" data-download="mac"><strong>macOS</strong><span data-i18n="download.mac">Image disque signée</span><small data-size></small></a>
+        <a href="https://github.com/yoahnl/avelune/releases" data-download="windows"><strong>Windows</strong><span data-i18n="download.windows">Programme d’installation</span><small data-size></small></a>
+        <a href="https://github.com/yoahnl/avelune/releases" data-download="linux"><strong>Linux</strong><span data-i18n="download.linux">Archive x64</span><small data-size></small></a>
+      </div>
+      <p class="small"><span data-i18n="download.beta">Avelune évolue très vite : gardez une copie de vos projets.</span> <a href="https://github.com/yoahnl/avelune/releases" data-i18n="download.all">Toutes les versions</a></p>
+    </section>
   </main>
-  <footer class="av-footer av-wrap"><a href="./" aria-label="Avelune, accueil"><img class="av-logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="136" height="38" loading="lazy"></a><p data-i18n="footer.independent">Projet communautaire indépendant, sans affiliation avec Nintendo, GAME FREAK ou The Pokémon Company. Pokémon et les graphismes des jeux appartiennent à leurs ayants droit respectifs.</p><a href="https://github.com/yoahnl/avelune-packages" data-i18n="footer.source">Code du site</a></footer>
-  <dialog class="av-lightbox" aria-labelledby="capture-title"><div class="av-lightbox-bar"><p class="av-lightbox-title" id="capture-title"></p><button class="av-close" type="button" data-i18n="lightbox.close">Fermer</button></div><img alt=""></dialog>
+
+  <footer>
+    <a href="./" aria-label="Avelune, accueil"><img class="logo" src="site/brand/avelune-studio.svg" alt="Avelune Studio" width="136" height="38" loading="lazy"></a>
+    <p data-i18n="footer.text">Projet indépendant. Les images de cette page sont des captures du Studio et de jeux faits avec lui.</p>
+    <a href="https://github.com/yoahnl/avelune-packages" data-i18n="footer.source">Code du site</a>
+  </footer>
+
+  <dialog class="viewer" aria-labelledby="viewer-title">
+    <div><p id="viewer-title"></p><button type="button" data-i18n="viewer.close">Fermer</button></div>
+    <img alt="">
+  </dialog>
 </body>
 </html>

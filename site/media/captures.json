@@ -1,26 +1,146 @@
 [
   {
-    "file": "bourg-geon-studio.png",
-    "source": "Capture fournie par Yoahn / Screenshot 2026-10-23 at 21.49.00.png",
-    "context": "Capture authentique de l’éditeur Avelune Studio, carte 3D de Bourg Geon. Fichier fourni par Yoahn conservé sans retouche ; le hero recadre uniquement son affichage.",
-    "sha256": "6e39ba4a001a9cd07a8dd674b7b390fc24e189b1983815bd3d8c18bbcebf3617"
+    "file": "aow-lycee.webp",
+    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "context": "Prologue du jeu, sans retouche.",
+    "sha256": "5e4683efabdaceaecbd6ce03075a45cfb12d3bef475a700f46557ce3556360e6"
   },
   {
-    "file": "kanto-bond-bridge-studio.png",
-    "source": "Capture fournie par Yoahn / codex-clipboard-3b299371-6462-4415-b4c3-658470844bac.png",
-    "context": "Capture authentique de l’éditeur Avelune Studio, carte Bond Bridge du projet Kanto en pixel art 2D. Fichier fourni par Yoahn conservé sans retouche.",
-    "sha256": "9dabba889f9f36ddd6ddb4568a5973fb5dd2ab6b541af87dbb9344ec00d00a5a"
+    "file": "aow-place.webp",
+    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "context": "Prologue du jeu, sans retouche.",
+    "sha256": "bacee5ef70c9748a94dfc2f14e9c320bf4506a738141d4759747640a0ac905d8"
   },
   {
-    "file": "studio-dialogues.jpg",
-    "source": "pokemonProject / documentation / avelune_studio / screenshots / studio-dialogue-clairbois.jpg",
-    "context": "Capture authentique de l’éditeur de dialogue Avelune Studio, conversation du projet de démonstration Clairbois.",
-    "sha256": "e9e00954d66e519ef19a2f33ddd5474b2b2493fc34349f33ccf8ca607c279484"
+    "file": "aow-quartier.webp",
+    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "context": "Prologue du jeu, sans retouche.",
+    "sha256": "97ad32c4fcb85aa8056f7186e65b49af07ecdf523ca7f92f11e520d767eb18b3"
   },
   {
-    "file": "aventure-interieur.png",
-    "source": "HGSS 3D Pack / reconstruction-bourg-geon-20261022 / startup-integration-20261023 / qa / ground-floor.png",
-    "context": "Capture authentique du mode test de Studio, intérieur du projet de démonstration HGSS.",
-    "sha256": "98ed1cd6b0ec8d914432c46d6e56021f370b1e7c2c233b315f48f740185bdcb8"
+    "file": "aow-rue.webp",
+    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "context": "Prologue du jeu, sans retouche.",
+    "sha256": "75c9bf58a4470a7ad31af2866dd2420549b0bc21e98a7fa6cdee4670465dc140"
+  },
+  {
+    "file": "aow-tatami.webp",
+    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "context": "Prologue du jeu, sans retouche.",
+    "sha256": "d01ea127c575820b68707e6c15f4449e784bd1553fe33119be6ea644cf4958c3"
+  },
+  {
+    "file": "contrees-ferme.webp",
+    "source": "Contrées d’Avelune, image du moteur Avelune, 24 décembre 2026",
+    "context": "Monde de démonstration, sans retouche.",
+    "sha256": "bd6f73220668fb76ff7bf613933176cde542e734d1fe4c11b62be22948398004"
+  },
+  {
+    "file": "contrees-foret.webp",
+    "source": "Contrées d’Avelune, image du moteur Avelune, 24 décembre 2026",
+    "context": "Monde de démonstration, sans retouche.",
+    "sha256": "93e3a23af77e37a163efa2e796c1f2f97877d7b414d7236902092dc6d518d67a"
+  },
+  {
+    "file": "contrees-village.webp",
+    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
+    "context": "Test de la carte Village du monde de démonstration, recadré sur le jeu.",
+    "sha256": "25781ddc7acb2d6bd7e5fd58562e779c5a5ecf6873a2778adfba8931daa9f4d8"
+  },
+  {
+    "file": "contrees-ville.webp",
+    "source": "Contrées d’Avelune, image du moteur Avelune, 24 décembre 2026",
+    "context": "Monde de démonstration, sans retouche.",
+    "sha256": "2bb4f2416449bb2a78108b670dc473128d48a605a5aee3a14bd128377ef80faa"
+  },
+  {
+    "file": "emeraude-1.webp",
+    "source": "Projet de fan Émeraude, rendu des cartes par le serveur MCP d’Avelune, 24 décembre 2026",
+    "context": "Recadrage. Graphismes d’origine : Nintendo et GAME FREAK.",
+    "sha256": "8cbf18fa8768b641455f849a575eb94980724001deba168fc00ad6009e0ab338"
+  },
+  {
+    "file": "emeraude-2.webp",
+    "source": "Projet de fan Émeraude, rendu des cartes par le serveur MCP d’Avelune, 24 décembre 2026",
+    "context": "Recadrage. Graphismes d’origine : Nintendo et GAME FREAK.",
+    "sha256": "cdd003a11da921300522b6dcd9017eb689034aa726ac3d773b23179983648451"
+  },
+  {
+    "file": "emeraude-3.webp",
+    "source": "Projet de fan Émeraude, rendu des cartes par le serveur MCP d’Avelune, 24 décembre 2026",
+    "context": "Recadrage. Graphismes d’origine : Nintendo et GAME FREAK.",
+    "sha256": "650afe875781f5c19d7508b4b211ab94dbd72389b634ac438acff91619d61b0a"
+  },
+  {
+    "file": "hgss-griotte.webp",
+    "source": "Projet de fan HGSS, contrôles du moteur Avelune, 26 et 27 novembre 2026",
+    "context": "Graphismes d’origine : Nintendo et GAME FREAK.",
+    "sha256": "ac318f4590a6164a1ffe52e6d2d9f35dd3668d53f9f0792abdb70d37984259f6"
+  },
+  {
+    "file": "hgss-route32.webp",
+    "source": "Projet de fan HGSS, contrôles du moteur Avelune, 26 et 27 novembre 2026",
+    "context": "Graphismes d’origine : Nintendo et GAME FREAK.",
+    "sha256": "451dc9e1a29b5b2383a81408ccdf224b396b08b1d824c410d1abae4d39839425"
+  },
+  {
+    "file": "hgss-ruines.webp",
+    "source": "Projet de fan HGSS, contrôles du moteur Avelune, 26 et 27 novembre 2026",
+    "context": "Graphismes d’origine : Nintendo et GAME FREAK.",
+    "sha256": "964eafd3827fa3695fecd5ab9a5ea87405f274ec081cf55fd3cfc964083b349b"
+  },
+  {
+    "file": "partage.jpg",
+    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "context": "Recadrage de l’image d’accueil pour les partages.",
+    "sha256": "5b2dc8a58c145b037f4bfe556da5c161a97083d0fc0528da3226ef690d398663"
+  },
+  {
+    "file": "relais-balise.webp",
+    "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
+    "context": "Démo jouée de bout en bout, sans retouche.",
+    "sha256": "0f14c38fc5ba93ef233b6b5dcecff90bd9a5e19b6a5cf7b12912838de4b5adb5"
+  },
+  {
+    "file": "relais-combat.webp",
+    "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
+    "context": "Démo jouée de bout en bout, sans retouche.",
+    "sha256": "527ac84de09352c9bcb7024f9bb7ca528ffb066e5e2e0085124ff507b5113f9e"
+  },
+  {
+    "file": "relais-rencontre.webp",
+    "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
+    "context": "Démo jouée de bout en bout, sans retouche.",
+    "sha256": "12ba6393a46c0feaa46989ed5d8a29b9240da9f34c43fcdd874ed49a22875666"
+  },
+  {
+    "file": "studio-ambiance.webp",
+    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
+    "context": "Projet Contrées d’Avelune.",
+    "sha256": "f91e56abca9a0843419422650b6a899683d6131b373a685430cf7ecd929d434a"
+  },
+  {
+    "file": "studio-carte.webp",
+    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
+    "context": "Projet An Other World.",
+    "sha256": "22c10fd66463dcfd40f3a9950c624ba797fea693ccd95eae82435df151c759cb"
+  },
+  {
+    "file": "studio-combat.webp",
+    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
+    "context": "Démo Le Relais des brumes, recadrage.",
+    "sha256": "5f090e809385fe7775f3338b8a2a90790bd11a85bb6298d3b70d86f8c9878d6e"
+  },
+  {
+    "file": "studio-histoire.webp",
+    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
+    "context": "Démo Le Relais des brumes, recadrée sur le graphe ; les étapes de la scène ont été espacées pour la lisibilité.",
+    "sha256": "301228d55e70163e346f26a1cce22f775b604d1adfeb342431c14d73ea1e1428"
+  },
+  {
+    "file": "studio-test.webp",
+    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
+    "context": "Projet Contrées d’Avelune, recadrage.",
+    "sha256": "5df7b0d4810ae832da2d62d79dc89c6ddb0a57585d8d2dedcf8e867c3783f5b5"
   }
 ]
