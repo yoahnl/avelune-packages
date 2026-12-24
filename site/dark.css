@@ -67,3 +67,4 @@ dialog::backdrop { background: #020810b8; }
   .header .github-link { gap: 8px; padding: 7px 11px; }
   .library-actions { grid-template-columns: 1fr; }
 }
+.contrees-avelune-card .library-picture { background: #2c4636; }

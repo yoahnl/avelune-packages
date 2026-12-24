@@ -1,0 +1,41 @@
+{
+ "schema": "avelune.package-qualification.v1",
+ "version": "1.0.0",
+ "archiveSha256": "e9a5808651ca2bc14dd98fcf0521b2a6336bf376c1284de8132a676cf1223784",
+ "remoteDownload": {
+  "bytes": 21533956,
+  "sizeAndSha256": "passed"
+ },
+ "inspection": "passed",
+ "canonicalImport": true,
+ "strictReopen": true,
+ "mediaIntegrity": {
+  "files": 495,
+  "sizeAndSha256": "passed"
+ },
+ "counts": {
+  "primaryResources": 521,
+  "models3d": 460,
+  "standardModels": 281,
+  "componentModels": 179,
+  "animatedModels": 31,
+  "smartTilePresets": 45,
+  "standardSmartTilePresets": 44,
+  "borderBlueprints": 16,
+  "mediaFiles": 495,
+  "galleryResources": 341,
+  "galleryCards": 334
+ },
+ "twoDimensional": false,
+ "studioUi": "not-qualified",
+ "physicalDevices": "not-qualified",
+ "limitations": [
+  "Bibliothèque originale : aucun personnage principal et aucune créature ne sont fournis.",
+  "Les habitants et les animaux sont livrés comme modèles 3D animés ; la fiche de personnage se crée dans votre projet.",
+  "Les entrées, les passages, les dialogues et les événements se configurent dans votre projet.",
+  "Les 179 pièces qui composent les pinceaux sont conservées dans le pack et l’inventaire ; la galerie présente les ressources à poser et à peindre.",
+  "Les aperçus sont fixes ; l’eau, les herbes, le linge, les flammes et les habitants sont animés dans le jeu.",
+  "Prévu pour un projet 3D dont les cases mesurent 16 pixels, la valeur proposée par Avelune Studio.",
+  "Import canonique et réouverture contrôlés ; parcours dans l’interface Studio et appareils physiques non qualifiés."
+ ]
+}

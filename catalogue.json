@@ -60,6 +60,26 @@
           "apercus/ae60c678d0f7b56a842c2065.png"
         ]
       }
+    },
+    {
+      "id": "contrees-avelune",
+      "name": "Contrées d’Avelune — Décors et habitants 3D",
+      "version": "1.0.0",
+      "qualification": "import-verified-original-library",
+      "manifest": "packages/contrees-avelune/1.0.0/package.json",
+      "release": "https://github.com/yoahnl/avelune-packages/releases/tag/contrees-avelune-v1.0.0",
+      "published": true,
+      "presentation": {
+        "title": "Contrées d’Avelune",
+        "region": "AVELUNE",
+        "format": "Modèles 3D animés",
+        "description": "Villages, port, ville, forêt et grotte : une bibliothèque originale en 3D, avec ses habitants, ses intérieurs et ses pinceaux de sol.",
+        "images": [
+          "apercus/6171446776d6886f69768ae6.png",
+          "apercus/0654c1894c6dc36514f2734f.png",
+          "apercus/db81eaa781f3b2a9d5a386f5.png"
+        ]
+      }
     }
   ]
 }

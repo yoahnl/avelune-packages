@@ -1,0 +1,6279 @@
+{
+ "schema": "avelune.package-inventory.v1",
+ "counts": {
+  "primaryResources": 521,
+  "models3d": 460,
+  "standardModels": 281,
+  "componentModels": 179,
+  "animatedModels": 31,
+  "smartTilePresets": 45,
+  "standardSmartTilePresets": 44,
+  "borderBlueprints": 16,
+  "mediaFiles": 495,
+  "galleryResources": 341,
+  "galleryCards": 334
+ },
+ "limitations": [
+  "Bibliothèque originale : aucun personnage principal et aucune créature ne sont fournis.",
+  "Les habitants et les animaux sont livrés comme modèles 3D animés ; la fiche de personnage se crée dans votre projet.",
+  "Les entrées, les passages, les dialogues et les événements se configurent dans votre projet.",
+  "Les 179 pièces qui composent les pinceaux sont conservées dans le pack et l’inventaire ; la galerie présente les ressources à poser et à peindre.",
+  "Les aperçus sont fixes ; l’eau, les herbes, le linge, les flammes et les habitants sont animés dans le jeu.",
+  "Prévu pour un projet 3D dont les cases mesurent 16 pixels, la valeur proposée par Avelune Studio.",
+  "Import canonique et réouverture contrôlés ; parcours dans l’interface Studio et appareils physiques non qualifiés."
+ ],
+ "resources": [
+  {
+   "nativeId": "centre_soins",
+   "kind": "model3d",
+   "name": "Centre de soins",
+   "familyPath": [
+    "Centres de soins et boutiques"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 3792 triangles.",
+   "id": "rp_646b8341ee5e83014d51d1d4095819e26075204a1fa390a5"
+  },
+  {
+   "nativeId": "centre_soins_neige",
+   "kind": "model3d",
+   "name": "Centre de soins enneigé",
+   "familyPath": [
+    "Centres de soins et boutiques"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 3255 triangles.",
+   "id": "rp_108d472569eb2849498f0dc3170fe2bdb891d7889137df83"
+  },
+  {
+   "nativeId": "comptoir_voyageur",
+   "kind": "model3d",
+   "name": "Comptoir du voyageur",
+   "familyPath": [
+    "Centres de soins et boutiques"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1633 triangles.",
+   "id": "rp_08b0824d8e63948357763b130f7f20fbf84efc3c52ccb81c"
+  },
+  {
+   "nativeId": "comptoir_voyageur_neige",
+   "kind": "model3d",
+   "name": "Comptoir du voyageur enneigé",
+   "familyPath": [
+    "Centres de soins et boutiques"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2169 triangles.",
+   "id": "rp_9693920fa790f9946c9271ffb8a402dfa9381751b8d46859"
+  },
+  {
+   "nativeId": "auberge",
+   "kind": "model3d",
+   "name": "Auberge",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2824 triangles.",
+   "id": "rp_a22b85b5ce769d329638725b4daaacceb6e28a26c09535f2"
+  },
+  {
+   "nativeId": "boutique",
+   "kind": "model3d",
+   "name": "Boutique",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1978 triangles.",
+   "id": "rp_3460284f403ec071aff4eef444d689ced673ee7f54957fd5"
+  },
+  {
+   "nativeId": "cabane",
+   "kind": "model3d",
+   "name": "Cabane",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1629 triangles.",
+   "id": "rp_c1aac07a83f0d17ef0b2cc064f3aaae541a2f0fe773b563b"
+  },
+  {
+   "nativeId": "marais_grange",
+   "kind": "model3d",
+   "name": "Grange enneigée",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1508 triangles.",
+   "id": "rp_84918cc9cb7539222d54c0b6bfefe4f7c4a8b789b6d64f47"
+  },
+  {
+   "nativeId": "marais_grange_sec",
+   "kind": "model3d",
+   "name": "Grange moussue",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 934 triangles.",
+   "id": "rp_1def9dca7224a9582a19ae3f60e3e6335cf6275e9703efff"
+  },
+  {
+   "nativeId": "maison",
+   "kind": "model3d",
+   "name": "Maison au toit rouge",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2117 triangles.",
+   "id": "rp_c9716d3bb963d4c4606bfd8ad15649b40ad570aa3be068c3"
+  },
+  {
+   "nativeId": "marais_maison_ardoise",
+   "kind": "model3d",
+   "name": "Maison en ardoise enneigée",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1306 triangles.",
+   "id": "rp_4cd7afdd41d4a8e50fec488e2ce02df9ffe2c2abcefcd3fd"
+  },
+  {
+   "nativeId": "marais_maison_ardoise_sec",
+   "kind": "model3d",
+   "name": "Maison en ardoise moussue",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 906 triangles.",
+   "id": "rp_fffbcb18b14eef1effc2f7cf2ab657b93800c69ac336e0d6"
+  },
+  {
+   "nativeId": "marais_moulin",
+   "kind": "model3d",
+   "name": "Moulin",
+   "familyPath": [
+    "Bâtiments du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 420 triangles.",
+   "id": "rp_099a81f78b264e70ec1e6b5c63ee75932d6cdd43383403cc"
+  },
+  {
+   "nativeId": "port_capitainerie",
+   "kind": "model3d",
+   "name": "Capitainerie",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1967 triangles.",
+   "id": "rp_53a8ca1cfd62fd359321bdf347f44d005f840c0502391ebd"
+  },
+  {
+   "nativeId": "port_hangar",
+   "kind": "model3d",
+   "name": "Hangar du port",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 992 triangles.",
+   "id": "rp_1d8eab3965f210116bae4e557c9353d5ec1d88795237b2fb"
+  },
+  {
+   "nativeId": "port_maison_bleue",
+   "kind": "model3d",
+   "name": "Maison bleue",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1264 triangles.",
+   "id": "rp_13214d31c79178b235cdf13351589f5eb0a40248047ad1ac"
+  },
+  {
+   "nativeId": "port_maison_corail",
+   "kind": "model3d",
+   "name": "Maison corail",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1269 triangles.",
+   "id": "rp_86b6d717b458865dafdbd87d814860fa8767d1b7ed3f5a1a"
+  },
+  {
+   "nativeId": "port_maison_haute",
+   "kind": "model3d",
+   "name": "Maison haute du port",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1293 triangles.",
+   "id": "rp_953285e3ee765fce97e0e37ef7c6e0acc27a462d30afdad8"
+  },
+  {
+   "nativeId": "port_phare",
+   "kind": "model3d",
+   "name": "Phare",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1254 triangles.",
+   "id": "rp_5d40b4f81d2789f77ad84c39adb4a5f93198ec35c2844799"
+  },
+  {
+   "nativeId": "port_poissonnerie",
+   "kind": "model3d",
+   "name": "Poissonnerie",
+   "familyPath": [
+    "Bâtiments du port"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1252 triangles.",
+   "id": "rp_a3526dd4169903a57a29ca8a70d7a6faf9c665e20493582f"
+  },
+  {
+   "nativeId": "arcade_ville",
+   "kind": "model3d",
+   "name": "Arcade",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 176 triangles.",
+   "id": "rp_240abdd325ec058be7df0118a5a349e8103e2004b65abd90"
+  },
+  {
+   "nativeId": "ville_arene",
+   "kind": "model3d",
+   "name": "Arène",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2005 triangles.",
+   "id": "rp_25e9a08730284c25cdd3156bedc7dde4fa5cf8ff2b7664e4"
+  },
+  {
+   "nativeId": "ville_bibliotheque",
+   "kind": "model3d",
+   "name": "Bibliothèque",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2140 triangles.",
+   "id": "rp_1355dc738f3157f134b19846d86c79771afc88df9ff10348"
+  },
+  {
+   "nativeId": "ville_boulangerie",
+   "kind": "model3d",
+   "name": "Boulangerie",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1646 triangles.",
+   "id": "rp_72da71d3d508ff0aecc78a72f3ac6b6e1cb4e724ea0ef283"
+  },
+  {
+   "nativeId": "ville_cafe",
+   "kind": "model3d",
+   "name": "Café",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2552 triangles.",
+   "id": "rp_4927240e97af66b6071cd7f8c89675fb3b70f097304c0c4d"
+  },
+  {
+   "nativeId": "ville_fleuriste",
+   "kind": "model3d",
+   "name": "Fleuriste",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2049 triangles.",
+   "id": "rp_29bcb689db027cfec8f374abcb57d105dd6c05ce5bed5f02"
+  },
+  {
+   "nativeId": "ville_magasin",
+   "kind": "model3d",
+   "name": "Grand magasin",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 3208 triangles.",
+   "id": "rp_42adc9d43a35e32263c2fdf847cf9828ca6fd949f0c025fe"
+  },
+  {
+   "nativeId": "ville_hotel",
+   "kind": "model3d",
+   "name": "Hôtel",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2876 triangles.",
+   "id": "rp_05a8ff76f20b4b0f62f1b5573e3e60732ff4ed363fcec66b"
+  },
+  {
+   "nativeId": "ville_kiosque",
+   "kind": "model3d",
+   "name": "Kiosque",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 687 triangles.",
+   "id": "rp_a1be38a4f38eb5781e5d8e776ae0f78ca3efaf62a3682267"
+  },
+  {
+   "nativeId": "ville_mairie",
+   "kind": "model3d",
+   "name": "Mairie",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2289 triangles.",
+   "id": "rp_4924f68c06bab2e3c0a6e5f65f254abdf675812a44585810"
+  },
+  {
+   "nativeId": "ville_maison_brique",
+   "kind": "model3d",
+   "name": "Maison en brique",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1643 triangles.",
+   "id": "rp_768b279bd2ac081076a8c0cee7274a7689c764e5141b00b8"
+  },
+  {
+   "nativeId": "ville_maison_pierre",
+   "kind": "model3d",
+   "name": "Maison en pierre",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2510 triangles.",
+   "id": "rp_d2af0e757145318e82bdcaec4a21096e45fc25ad7657ef51"
+  },
+  {
+   "nativeId": "ville_maison_colombage",
+   "kind": "model3d",
+   "name": "Maison à colombages",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1840 triangles.",
+   "id": "rp_ab0e1f65b48de7d35368e519776e456f2a475328c799c60d"
+  },
+  {
+   "nativeId": "ville_maison_etroite",
+   "kind": "model3d",
+   "name": "Maison étroite",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1490 triangles.",
+   "id": "rp_8a797cf7af17a95e63211b6c1aa74badfa8004fc23db428f"
+  },
+  {
+   "nativeId": "ville_serre",
+   "kind": "model3d",
+   "name": "Serre",
+   "familyPath": [
+    "Bâtiments de la ville"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1391 triangles.",
+   "id": "rp_bcdbf489f4f7827eda00fb6a55fd02c377fb367eaa8725d0"
+  },
+  {
+   "nativeId": "habitant_ancien",
+   "kind": "model3d",
+   "name": "Ancien du village",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 3828 triangles.",
+   "id": "rp_4b23b7167c41937e29399ecb463d9ab12e09f028d75e8113"
+  },
+  {
+   "nativeId": "habitant_boulanger",
+   "kind": "model3d",
+   "name": "Boulanger",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 3904 triangles.",
+   "id": "rp_58a7c3e4fa6cf3042ef379556fdbdbb2a4873ef1b3b674f1"
+  },
+  {
+   "nativeId": "habitant_citadine",
+   "kind": "model3d",
+   "name": "Citadine",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4660 triangles.",
+   "id": "rp_ec6baa6aff6561592e616ef1d1858f8157db63cb9136a976"
+  },
+  {
+   "nativeId": "habitant_enfant",
+   "kind": "model3d",
+   "name": "Enfant",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4400 triangles.",
+   "id": "rp_23e8ff4716312c65b194646c295a37d2b734464e6ae08be6"
+  },
+  {
+   "nativeId": "habitant_fermier",
+   "kind": "model3d",
+   "name": "Fermier",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4096 triangles.",
+   "id": "rp_af6ab498c761ef633b6111db82eb264eed5ae1fac6ae38b2"
+  },
+  {
+   "nativeId": "habitant_fillette",
+   "kind": "model3d",
+   "name": "Fillette",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4432 triangles.",
+   "id": "rp_0caf3390c1f72711c82c4d10888cfdf1fa685031e83e7f32"
+  },
+  {
+   "nativeId": "habitant_garde",
+   "kind": "model3d",
+   "name": "Garde",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4784 triangles.",
+   "id": "rp_b83cada75fe2fcc53fc3fcc9afe1ab3c32ef249ed849e4ad"
+  },
+  {
+   "nativeId": "habitant_marchande",
+   "kind": "model3d",
+   "name": "Marchande",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4544 triangles.",
+   "id": "rp_21b35ce3c67dda1c5ae05c9c701a9ba7d0483eb31cf50f84"
+  },
+  {
+   "nativeId": "habitant_pecheur",
+   "kind": "model3d",
+   "name": "Pêcheur",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4752 triangles.",
+   "id": "rp_1e6db8d51879fb8ab6b9a49f8f4efd0d18e471abb3ec4ec5"
+  },
+  {
+   "nativeId": "habitant_soigneuse",
+   "kind": "model3d",
+   "name": "Soigneuse",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4352 triangles.",
+   "id": "rp_4ee7a5959200b3616f07898a9b3e48ec7840005268b903c2"
+  },
+  {
+   "nativeId": "habitant_vendeur",
+   "kind": "model3d",
+   "name": "Vendeur",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 3840 triangles.",
+   "id": "rp_33587c994cc8762c454d7c720b5f257faa305ef9da6df1df"
+  },
+  {
+   "nativeId": "habitant_villageoise",
+   "kind": "model3d",
+   "name": "Villageoise",
+   "familyPath": [
+    "Habitants"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 4464 triangles.",
+   "id": "rp_e2dd02ce66ac9e93a6f8a86288fc28b376b6333488da73b5"
+  },
+  {
+   "nativeId": "animal_canard",
+   "kind": "model3d",
+   "name": "Canard",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 1328 triangles.",
+   "id": "rp_0bc6eb156286c7b7d32f77c89a52a5cf3e61ff6c4624ce78"
+  },
+  {
+   "nativeId": "animal_chat",
+   "kind": "model3d",
+   "name": "Chat",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 1216 triangles.",
+   "id": "rp_153f50a1473d34797397cead04c2f2dbf16b9f56508339dc"
+  },
+  {
+   "nativeId": "animal_chien",
+   "kind": "model3d",
+   "name": "Chien",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 1704 triangles.",
+   "id": "rp_89b71a2eeafe18cd2bd936cebb3bc2cbca9cab2f09815c77"
+  },
+  {
+   "nativeId": "animal_mouette",
+   "kind": "model3d",
+   "name": "Mouette",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 1288 triangles.",
+   "id": "rp_f55aeace03bd0b63b424c3b1e125043a8d088abfe02491ab"
+  },
+  {
+   "nativeId": "animal_mouton",
+   "kind": "model3d",
+   "name": "Mouton",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 1620 triangles.",
+   "id": "rp_a14a3ac8a3d859598a2a33e403dbbc8b9c1484bd3f9bf69a"
+  },
+  {
+   "nativeId": "papillons",
+   "kind": "model3d",
+   "name": "Papillons",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 60 triangles.",
+   "id": "rp_36354d3ed811268490fe9b3cca520c0c319d99a4589941bd"
+  },
+  {
+   "nativeId": "animal_poule",
+   "kind": "model3d",
+   "name": "Poule",
+   "familyPath": [
+    "Animaux"
+   ],
+   "context": "both",
+   "role": "standard",
+   "description": "Modèle 3D animé, 1752 triangles.",
+   "id": "rp_93e7bb41ff27960006ff25006dd075a2c212ffff9ce03965"
+  },
+  {
+   "nativeId": "arbre_ville",
+   "kind": "model3d",
+   "name": "Arbre de ville",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 355 triangles.",
+   "id": "rp_ec642c2c78f887d896f7529f9bbfefcecbe5a581b8c4b75f"
+  },
+  {
+   "nativeId": "arbre_dore",
+   "kind": "model3d",
+   "name": "Arbre doré",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 732 triangles.",
+   "id": "rp_949d880b3bde4568aa52548605f9aec874b01db2330429f0"
+  },
+  {
+   "nativeId": "arbre_en_bac",
+   "kind": "model3d",
+   "name": "Arbre en bac",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 488 triangles.",
+   "id": "rp_3eb904088b7a9835ad820b4b4af332dd87ce327ecfcb8160"
+  },
+  {
+   "nativeId": "arbre_mort",
+   "kind": "model3d",
+   "name": "Arbre mort",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 385 triangles.",
+   "id": "rp_23da8dcb3d7ee3f0e5825b9acfbf296d1ba0f2298ef9c11b"
+  },
+  {
+   "nativeId": "arbre_rouge",
+   "kind": "model3d",
+   "name": "Arbre rouge",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 600 triangles.",
+   "id": "rp_fb5959d7a141290c03ee376ffff23aebe27a9df94b98da9a"
+  },
+  {
+   "nativeId": "arbre_roux",
+   "kind": "model3d",
+   "name": "Arbre roux",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 760 triangles.",
+   "id": "rp_ee2e2ed4e9f972a5e4fbe9503f66dac2b3aac40c87f36c63"
+  },
+  {
+   "nativeId": "bouleau",
+   "kind": "model3d",
+   "name": "Bouleau",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 618 triangles.",
+   "id": "rp_a0bbeb6b3b2c3318f554a3c65ba7c7cd4da9327e0d0bd9b0"
+  },
+  {
+   "nativeId": "cerisier",
+   "kind": "model3d",
+   "name": "Cerisier",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 788 triangles.",
+   "id": "rp_0d22794ab6c09b4695b0f7a1f55a803ee042c8a334d9cc67"
+  },
+  {
+   "nativeId": "chene",
+   "kind": "model3d",
+   "name": "Chêne",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 764 triangles.",
+   "id": "rp_d139d7feb409ae82c221519f9c88e0dd46d7939848139840"
+  },
+  {
+   "nativeId": "chene_large",
+   "kind": "model3d",
+   "name": "Chêne large",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 962 triangles.",
+   "id": "rp_f78ecf7559fbf3cfa7426fe1273e00654822b105b4b4fdc9"
+  },
+  {
+   "nativeId": "sapin_grand",
+   "kind": "model3d",
+   "name": "Grand sapin",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2774 triangles.",
+   "id": "rp_9afb7053d71fa21c04cf516f658ae546707782b09b888898"
+  },
+  {
+   "nativeId": "chene_jeune",
+   "kind": "model3d",
+   "name": "Jeune chêne",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 459 triangles.",
+   "id": "rp_6b234edf968e625699d482bf753912584d1969c99b3813c4"
+  },
+  {
+   "nativeId": "sapin_jeune",
+   "kind": "model3d",
+   "name": "Jeune sapin",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2218 triangles.",
+   "id": "rp_b2940986d8b56d47db7bb35dca277f997e9406b36c4ae2b7"
+  },
+  {
+   "nativeId": "pin_maritime",
+   "kind": "model3d",
+   "name": "Pin maritime",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 709 triangles.",
+   "id": "rp_71f7ed9d3fead264bdd9e969e28eaac831d2d3a91ae29e27"
+  },
+  {
+   "nativeId": "pin_penche",
+   "kind": "model3d",
+   "name": "Pin penché",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 534 triangles.",
+   "id": "rp_31c264d1a974282bb2e6c849d4abdf9e6642cac488958321"
+  },
+  {
+   "nativeId": "sapin_large",
+   "kind": "model3d",
+   "name": "Sapin large",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2774 triangles.",
+   "id": "rp_b7855c129a6059270624af8c4dec6a6e0d23c4754f13e2c4"
+  },
+  {
+   "nativeId": "sapin_elance",
+   "kind": "model3d",
+   "name": "Sapin élancé",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2774 triangles.",
+   "id": "rp_734fd20f73248948bfef2750a232c3d442f5edc8c90961bb"
+  },
+  {
+   "nativeId": "saule",
+   "kind": "model3d",
+   "name": "Saule",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 545 triangles.",
+   "id": "rp_2ed69d46df264b5d328d31efedb517b90b7b1730a037e9b7"
+  },
+  {
+   "nativeId": "souche",
+   "kind": "model3d",
+   "name": "Souche",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 174 triangles.",
+   "id": "rp_c5dd76992f7ad0a880e247d5e17520b15c28a60b458e7c31"
+  },
+  {
+   "nativeId": "souche_hache",
+   "kind": "model3d",
+   "name": "Souche avec hache",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 106 triangles.",
+   "id": "rp_68a6ff6b95224392214598df99913137ecb5129bf967558c"
+  },
+  {
+   "nativeId": "tronc_couche",
+   "kind": "model3d",
+   "name": "Tronc couché",
+   "familyPath": [
+    "Arbres"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 185 triangles.",
+   "id": "rp_f16e3748b9251488f06dd71bf1dad34b1d7ccaf3b79640f5"
+  },
+  {
+   "nativeId": "buisson_moyen",
+   "kind": "model3d",
+   "name": "Buisson",
+   "familyPath": [
+    "Buissons et haies"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 412 triangles.",
+   "id": "rp_6992919ee92fae8f168487c2b95705a8ba8f0660af1f744c"
+  },
+  {
+   "nativeId": "buisson_grand",
+   "kind": "model3d",
+   "name": "Grand buisson",
+   "familyPath": [
+    "Buissons et haies"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 492 triangles.",
+   "id": "rp_455c726d380e43cbe92224db44583ba8d91dcf406c7e761e"
+  },
+  {
+   "nativeId": "haie",
+   "kind": "model3d",
+   "name": "Haie taillée",
+   "familyPath": [
+    "Buissons et haies"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 86 triangles.",
+   "id": "rp_0ea867acc42db8b8ed8a6092d5cc5d5c4caa9d3ab2063112"
+  },
+  {
+   "nativeId": "massif_fleuri",
+   "kind": "model3d",
+   "name": "Massif fleuri",
+   "familyPath": [
+    "Buissons et haies"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2883 triangles.",
+   "id": "rp_cba290536ec3d117e079bcaca815dd0c14d2a18e6c473f2a"
+  },
+  {
+   "nativeId": "buisson_petit",
+   "kind": "model3d",
+   "name": "Petit buisson",
+   "familyPath": [
+    "Buissons et haies"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 292 triangles.",
+   "id": "rp_810d223c921cca918262ef16981c92ac990cca0257450666"
+  },
+  {
+   "nativeId": "citrouilles",
+   "kind": "model3d",
+   "name": "Citrouilles",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 527 triangles.",
+   "id": "rp_8f7881decc63afdd8d693fd30f0199e00446f470d00662e5"
+  },
+  {
+   "nativeId": "coquelicots",
+   "kind": "model3d",
+   "name": "Coquelicots",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 721 triangles.",
+   "id": "rp_c81798c7e19cfd6d338744c4710fbaddcbf3d905f4559735"
+  },
+  {
+   "nativeId": "feuilles_mortes",
+   "kind": "model3d",
+   "name": "Feuilles mortes",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_41f49d2fdab8e19c070c3b3d20069f84b5baefcbf72f636e"
+  },
+  {
+   "nativeId": "fleurs_bleues",
+   "kind": "model3d",
+   "name": "Fleurs bleues",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 680 triangles.",
+   "id": "rp_9663bc6b289819ee0322d05fba5ac7d03b38693ad6d2a6c0"
+  },
+  {
+   "nativeId": "fleurs_jaunes",
+   "kind": "model3d",
+   "name": "Fleurs jaunes",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 764 triangles.",
+   "id": "rp_1a215452d2a56b2ad18c9282c0412674b085f2fc26d37575"
+  },
+  {
+   "nativeId": "fleurs_roses",
+   "kind": "model3d",
+   "name": "Fleurs roses",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 400 triangles.",
+   "id": "rp_4c763669fdb9cf9668157d96d7bbf535f86f31c630ce6d13"
+  },
+  {
+   "nativeId": "fougere",
+   "kind": "model3d",
+   "name": "Fougère",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 154 triangles.",
+   "id": "rp_d8c4f68070005b99ea448fde5fdfa688588a1d1d8dbd0a35"
+  },
+  {
+   "nativeId": "touffe_a",
+   "kind": "model3d",
+   "name": "Grande touffe de roseaux",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 152 triangles.",
+   "id": "rp_5be7d63fd6ed084fcac6ce5c2e2b8a11fa821ced4077b20d"
+  },
+  {
+   "nativeId": "lavande",
+   "kind": "model3d",
+   "name": "Lavande",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 440 triangles.",
+   "id": "rp_320adf6c39240b70f13d894b59668df0a8213cd6a179956e"
+  },
+  {
+   "nativeId": "nenuphars",
+   "kind": "model3d",
+   "name": "Nénuphars",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 78 triangles.",
+   "id": "rp_2e1f958cb4362d42c718f486cc1859b841cf44a642bc7e09"
+  },
+  {
+   "nativeId": "nenuphars_fleuris",
+   "kind": "model3d",
+   "name": "Nénuphars fleuris",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 422 triangles.",
+   "id": "rp_ee131a1f605855a905edff36ba502cecb37e549e7bc86558"
+  },
+  {
+   "nativeId": "oyat",
+   "kind": "model3d",
+   "name": "Oyat des dunes",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 354 triangles.",
+   "id": "rp_e34e3c07fc85483735293332595eb184b43a15fed5fe3017"
+  },
+  {
+   "nativeId": "touffe_b",
+   "kind": "model3d",
+   "name": "Petite touffe de roseaux",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 104 triangles.",
+   "id": "rp_47e093196c213ada0d41b72ea8200bf7be785ffdd9ecbf06"
+  },
+  {
+   "nativeId": "potager",
+   "kind": "model3d",
+   "name": "Potager",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 164 triangles.",
+   "id": "rp_4d045e6a657d6f09ed7891424cdb6a34f15fe4757cac6897"
+  },
+  {
+   "nativeId": "petales",
+   "kind": "model3d",
+   "name": "Pétales tombés",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_8f0acc31cd03ad8ed811bd3e9e7a74b0793d0a11274624bf"
+  },
+  {
+   "nativeId": "roseau_a",
+   "kind": "model3d",
+   "name": "Roseaux A",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 152 triangles.",
+   "id": "rp_9d0a7f839b704219812174c44d2beabd45a57913a951953f"
+  },
+  {
+   "nativeId": "roseau_b",
+   "kind": "model3d",
+   "name": "Roseaux B",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 120 triangles.",
+   "id": "rp_ecfd21bf22eca40257d396a8a651c15dcdba0a5ffd425af7"
+  },
+  {
+   "nativeId": "roseau_c",
+   "kind": "model3d",
+   "name": "Roseaux C",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 168 triangles.",
+   "id": "rp_b89471437ffc7faf00d58654224ebe98e675222c72a99fb2"
+  },
+  {
+   "nativeId": "tournesols",
+   "kind": "model3d",
+   "name": "Tournesols",
+   "familyPath": [
+    "Fleurs et plantes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 748 triangles.",
+   "id": "rp_0e53f78abf92da6dafbaa492181ee2f563a4746531c33a11"
+  },
+  {
+   "nativeId": "champignon_geant",
+   "kind": "model3d",
+   "name": "Champignon géant",
+   "familyPath": [
+    "Champignons"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1353 triangles.",
+   "id": "rp_1b3ad0cac58e68ca97fc80d2d4c6f0eb4488c8f5a9a860f0"
+  },
+  {
+   "nativeId": "champignons_bruns",
+   "kind": "model3d",
+   "name": "Champignons bruns",
+   "familyPath": [
+    "Champignons"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 925 triangles.",
+   "id": "rp_a3f5e4b7af164961349bf6cfe7c7428e927cc2f19afb635a"
+  },
+  {
+   "nativeId": "champignons_lumineux",
+   "kind": "model3d",
+   "name": "Champignons lumineux",
+   "familyPath": [
+    "Champignons"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1274 triangles.",
+   "id": "rp_9f994cf92d40be3fa4a2d616fddf4e15bcd65320e3391648"
+  },
+  {
+   "nativeId": "champignons_rouges",
+   "kind": "model3d",
+   "name": "Champignons rouges",
+   "familyPath": [
+    "Champignons"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1060 triangles.",
+   "id": "rp_2eee34264578e56dbb021aa3513105eabfdcff4f1eeaf530"
+  },
+  {
+   "nativeId": "eau-grotte",
+   "kind": "smartTilePreset",
+   "name": "Eau de grotte",
+   "familyPath": [
+    "Eaux"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_8a4488b51047808d631fc4b5d6888417b1974e1096107f55"
+  },
+  {
+   "nativeId": "mer",
+   "kind": "smartTilePreset",
+   "name": "Mer",
+   "familyPath": [
+    "Eaux"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_48652ad8f2fb4a69861b339cb2828dd1d0d1905cd462476d"
+  },
+  {
+   "nativeId": "mer-profonde",
+   "kind": "smartTilePreset",
+   "name": "Mer profonde",
+   "familyPath": [
+    "Eaux"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_31099f7edc89fbd3b27bf81195d06825eb6407fef40bcd03"
+  },
+  {
+   "nativeId": "eau-etang",
+   "kind": "smartTilePreset",
+   "name": "Étang",
+   "familyPath": [
+    "Eaux"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_77da68c58fa2242e554dd413f3e8500d49f4c2d8a0d1bd41"
+  },
+  {
+   "nativeId": "eau-profonde",
+   "kind": "smartTilePreset",
+   "name": "Étang profond",
+   "familyPath": [
+    "Eaux"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_1f8c1fc2e2ea6eac854870174c97230571fcd6aeb8a16e5f"
+  },
+  {
+   "nativeId": "feuilles",
+   "kind": "smartTilePreset",
+   "name": "Feuilles mortes",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_9fa3d94c6457e8f8c75934b1cb84afdde1202b772a544486"
+  },
+  {
+   "nativeId": "fleurs-hiver",
+   "kind": "smartTilePreset",
+   "name": "Fleurs d’hiver",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_d1ce46d58a2cca2f9391f4cd1d0285025e5fd206ced91bac"
+  },
+  {
+   "nativeId": "herbe-ville",
+   "kind": "smartTilePreset",
+   "name": "Gazon de ville",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_b5694473fa56333878d91c633ff8a4244aad6c665b602b54"
+  },
+  {
+   "nativeId": "hautes-herbes",
+   "kind": "smartTilePreset",
+   "name": "Hautes herbes",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_195b24ed8ce35874f3505d0aae22b630fec8510f27202746"
+  },
+  {
+   "nativeId": "hautes-herbes-cote",
+   "kind": "smartTilePreset",
+   "name": "Hautes herbes de la côte",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_a51ca8084fdfd533a1db15db2589abee32705fe28d30f777"
+  },
+  {
+   "nativeId": "hautes-herbes-ville",
+   "kind": "smartTilePreset",
+   "name": "Hautes herbes de ville",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_30bd3fbbbae903ddb9bcc2df15628cdc687487a024340825"
+  },
+  {
+   "nativeId": "hautes-herbes-automne",
+   "kind": "smartTilePreset",
+   "name": "Hautes herbes d’automne",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_1f8d14a45dd2464651d17df0f38b0f0f0d6557db27557f4f"
+  },
+  {
+   "nativeId": "herbe",
+   "kind": "smartTilePreset",
+   "name": "Herbe",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_498629533a2b306a8a8904efff87ddbc4517a0ce41ce7d85"
+  },
+  {
+   "nativeId": "herbe-claire",
+   "kind": "smartTilePreset",
+   "name": "Herbe claire",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_651c17947dc37b29f6db61e92cdcdf998f2a6b12ddcc042b"
+  },
+  {
+   "nativeId": "herbe-cote",
+   "kind": "smartTilePreset",
+   "name": "Herbe de la côte",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_d897622636e26a9586c302379e749cf6b6b983e28324e469"
+  },
+  {
+   "nativeId": "herbe-automne",
+   "kind": "smartTilePreset",
+   "name": "Herbe d’automne",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_b84b967408e96acce804826a1558db044994982e70dbe1dc"
+  },
+  {
+   "nativeId": "herbes-basses",
+   "kind": "smartTilePreset",
+   "name": "Herbes basses",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_3cc4b707d000e9247f35575724f8fb55cdc44e89a84853ff"
+  },
+  {
+   "nativeId": "herbes-basses-cote",
+   "kind": "smartTilePreset",
+   "name": "Herbes basses de la côte",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_88d9d987f6d0000ce7733586d53a8dd799a71fe4ff923c40"
+  },
+  {
+   "nativeId": "herbes-basses-ville",
+   "kind": "smartTilePreset",
+   "name": "Herbes basses de ville",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_d1ea4cf6d43de6ea616cf6d2437833bde87a5cd3f74448e1"
+  },
+  {
+   "nativeId": "herbes-basses-automne",
+   "kind": "smartTilePreset",
+   "name": "Herbes basses d’automne",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_f53cbf565a1bd3005d904aa0727190586e3b42ff94b45df0"
+  },
+  {
+   "nativeId": "lisiere-cote",
+   "kind": "smartTilePreset",
+   "name": "Lisière de la côte",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_0319341addd89d61ce67042f1d891154a31a22c15d024dd2"
+  },
+  {
+   "nativeId": "lisiere-automne",
+   "kind": "smartTilePreset",
+   "name": "Lisière d’automne",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_0a22e18ae9916994cd10230dabdb34ad9548a2f1c7e5261f"
+  },
+  {
+   "nativeId": "neige",
+   "kind": "smartTilePreset",
+   "name": "Neige",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_e623a7322663ba89b321c6a1b57701884a36b1d8d4d4f302"
+  },
+  {
+   "nativeId": "sable",
+   "kind": "smartTilePreset",
+   "name": "Sable",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_3ebe8808b1086c83c071c95356c78743889a25485418b520"
+  },
+  {
+   "nativeId": "sable-humide",
+   "kind": "smartTilePreset",
+   "name": "Sable humide",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_11fb254b27d52d0969ca1c6726cfd17372c7c9d973fbaa22"
+  },
+  {
+   "nativeId": "sous-bois",
+   "kind": "smartTilePreset",
+   "name": "Sous-bois",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_50edf65d6b7ca11f038c76e06f0e1f9e831768e58c2ed048"
+  },
+  {
+   "nativeId": "labour",
+   "kind": "smartTilePreset",
+   "name": "Terre labourée",
+   "familyPath": [
+    "Herbes et sols naturels"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_36bce7b29eb6378c73877f2f6bd5305b3ff06c890cb553f0"
+  },
+  {
+   "nativeId": "chemin-de-terre",
+   "kind": "smartTilePreset",
+   "name": "Chemin de terre",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_601c2b1e6a03412247b7ddca6f87cc181595070d2ae58885"
+  },
+  {
+   "nativeId": "chemin-automne",
+   "kind": "smartTilePreset",
+   "name": "Chemin d’automne",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_923a71698eb93a72096b626e3c7321545133727aa0b6b713"
+  },
+  {
+   "nativeId": "dalles-pierre",
+   "kind": "smartTilePreset",
+   "name": "Dalles de pierre",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_da2743bd1f89bf4783bb56127f7cdd9779a7bc06530884c4"
+  },
+  {
+   "nativeId": "dalles-place",
+   "kind": "smartTilePreset",
+   "name": "Dalles de place",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_ab40c5f17c8cb9169372d98a64e33a51e4119dc400c7c78d"
+  },
+  {
+   "nativeId": "dalles-quai",
+   "kind": "smartTilePreset",
+   "name": "Dalles de quai",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_f41f72f79ed95e9c120ab2de89124febe8df87f927d84ee8"
+  },
+  {
+   "nativeId": "gravier",
+   "kind": "smartTilePreset",
+   "name": "Gravier",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_38babd518ef9172b6b3f90e78fca46908f171fed8b895b6b"
+  },
+  {
+   "nativeId": "pave-chaud",
+   "kind": "smartTilePreset",
+   "name": "Pavés chauds",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_0a9b34bf32201f590d314e17cd823385bb4844313a508797"
+  },
+  {
+   "nativeId": "pave-ville",
+   "kind": "smartTilePreset",
+   "name": "Pavés gris",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_414d35b0444bc09c0125204c9362171a1a6a655fa4c663a0"
+  },
+  {
+   "nativeId": "planches-quai",
+   "kind": "smartTilePreset",
+   "name": "Planches de quai",
+   "familyPath": [
+    "Chemins et pavés"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_a5782ff49b866a1048cdcf27922c93afda7d2b69a2a4ae08"
+  },
+  {
+   "nativeId": "ancre_deco",
+   "kind": "model3d",
+   "name": "Ancre",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 348 triangles.",
+   "id": "rp_b479391811623b16dede39a618c2f8b3f4c54a7a171a7cd4"
+  },
+  {
+   "nativeId": "barque",
+   "kind": "model3d",
+   "name": "Barque",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 254 triangles.",
+   "id": "rp_dfe01f84a90d7eaa52d56036c59381d37b6fb05653afda41"
+  },
+  {
+   "nativeId": "bateau_peche",
+   "kind": "model3d",
+   "name": "Bateau de pêche",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 390 triangles.",
+   "id": "rp_809b55da2eccee50128296cc60d78e430bdf81bd44dc6f38"
+  },
+  {
+   "nativeId": "bitte_amarrage",
+   "kind": "model3d",
+   "name": "Bitte d’amarrage",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 256 triangles.",
+   "id": "rp_37becf8e412dd7a6d30ff34ba9ef92aa3007158a6cb55807"
+  },
+  {
+   "nativeId": "bouee",
+   "kind": "model3d",
+   "name": "Bouée",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 170 triangles.",
+   "id": "rp_a6a6d5b3527344eaa5230d314f80fe6cd3bf15f4bd7db214"
+  },
+  {
+   "nativeId": "caisse_poissons",
+   "kind": "model3d",
+   "name": "Caisse de poissons",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 230 triangles.",
+   "id": "rp_63671336f18e6592eb5ecbf23b5a663740ebb66ae690642a"
+  },
+  {
+   "nativeId": "casier",
+   "kind": "model3d",
+   "name": "Casier",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_e13006455009e798da9c65fbe2568a1a27cbf08b26d00eba"
+  },
+  {
+   "nativeId": "coquillages",
+   "kind": "model3d",
+   "name": "Coquillages",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 6 triangles.",
+   "id": "rp_195f385be50e26ca5936b53357863c508001c9cc887a22ec"
+  },
+  {
+   "nativeId": "cordage",
+   "kind": "model3d",
+   "name": "Cordage",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 222 triangles.",
+   "id": "rp_2f19cc545cb14f2fd3416f548f472d1b3a4e8e2c2e07d403"
+  },
+  {
+   "nativeId": "filet_seche",
+   "kind": "model3d",
+   "name": "Filet qui sèche",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 274 triangles.",
+   "id": "rp_c380fd2e9f3788eba0f05261541286170c1f24e49340deba"
+  },
+  {
+   "nativeId": "parasol_plage",
+   "kind": "model3d",
+   "name": "Parasol",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 96 triangles.",
+   "id": "rp_56aa7925664f01437b29d2a6c25e4505a7e327e767c9be21"
+  },
+  {
+   "nativeId": "ponton-bois",
+   "kind": "borderBlueprint",
+   "name": "Ponton en bois",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_4ffe7359213e079f0dc1087811c7af15e493f6151cdec2e3"
+  },
+  {
+   "nativeId": "radeau",
+   "kind": "model3d",
+   "name": "Radeau",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 80 triangles.",
+   "id": "rp_8f82fee61877d5464d27fe4f6815f4eb81189b1a132fff9d"
+  },
+  {
+   "nativeId": "gondole",
+   "kind": "model3d",
+   "name": "Rayon de magasin",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 148 triangles.",
+   "id": "rp_f741207a898f9ce2240594224f5b321c858266f58e7959d7"
+  },
+  {
+   "nativeId": "serviette",
+   "kind": "model3d",
+   "name": "Serviette",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 22 triangles.",
+   "id": "rp_751bc47227a5afc0284397676d5796f2428c5081a2af291b"
+  },
+  {
+   "nativeId": "etoile_mer",
+   "kind": "model3d",
+   "name": "Étoile de mer",
+   "familyPath": [
+    "Port et plage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_19cf588006fe6d7de805f3dd8779eb3bc6cb78b00e941d77"
+  },
+  {
+   "nativeId": "botte_foin",
+   "kind": "model3d",
+   "name": "Botte de foin",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_c3716b460573b3e0b8e765d2cb2deada45cdfa43be0a8e9b"
+  },
+  {
+   "nativeId": "caisses_sec",
+   "kind": "model3d",
+   "name": "Caisses",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 706 triangles.",
+   "id": "rp_9ecb4af0ac61ffc946840a1945697073ad0176c323ee90be"
+  },
+  {
+   "nativeId": "caisses",
+   "kind": "model3d",
+   "name": "Caisses enneigées",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 706 triangles.",
+   "id": "rp_cdf8330f83b6c8af3738dcc2a5049f786e88b5916e6db5d2"
+  },
+  {
+   "nativeId": "charrette",
+   "kind": "model3d",
+   "name": "Charrette",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 964 triangles.",
+   "id": "rp_5fb859283983309c3e2e939fe066fa95e311d858395dd26b"
+  },
+  {
+   "nativeId": "feu_camp",
+   "kind": "model3d",
+   "name": "Feu de camp",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 282 triangles.",
+   "id": "rp_e25f0d10b9e67ead3d8a20e2e28c0a63d99c7f9e5057a3ac"
+  },
+  {
+   "nativeId": "puits_sec",
+   "kind": "model3d",
+   "name": "Puits",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 368 triangles.",
+   "id": "rp_bb0bb20f405d38d250ed40d9cd3e10d1a808c6eb2a06234e"
+  },
+  {
+   "nativeId": "puits",
+   "kind": "model3d",
+   "name": "Puits enneigé",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 680 triangles.",
+   "id": "rp_3a2125d48033b2878b15eae88a7b4fffc0709681e1312f1f"
+  },
+  {
+   "nativeId": "ruche_sec",
+   "kind": "model3d",
+   "name": "Ruche",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 184 triangles.",
+   "id": "rp_abe344d70be1435c162626e62da03ca5dd8dde287d5cbdac"
+  },
+  {
+   "nativeId": "ruche",
+   "kind": "model3d",
+   "name": "Ruche enneigée",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 184 triangles.",
+   "id": "rp_c3b84ac89097dac452486378751f27fbd406a944f122bbb4"
+  },
+  {
+   "nativeId": "tas_de_bois_sec",
+   "kind": "model3d",
+   "name": "Tas de bois",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 802 triangles.",
+   "id": "rp_4e73e52b9d06a486644143d76cd7c7f3b5231305f7b6d7da"
+  },
+  {
+   "nativeId": "tas_de_bois",
+   "kind": "model3d",
+   "name": "Tas de bois enneigé",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 802 triangles.",
+   "id": "rp_e6ddf3fb2773745176ca3066a672ec33f0ab28fc1d02d32e"
+  },
+  {
+   "nativeId": "tente",
+   "kind": "model3d",
+   "name": "Tente",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 52 triangles.",
+   "id": "rp_dd36093dd4bd44231e49835edcff006e7799c5c45b617e3a"
+  },
+  {
+   "nativeId": "tonneau_sec",
+   "kind": "model3d",
+   "name": "Tonneau",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 266 triangles.",
+   "id": "rp_aec18cb879aca7ce54d5eb4c768f7daa0d11e01ed1a0d590"
+  },
+  {
+   "nativeId": "tonneau",
+   "kind": "model3d",
+   "name": "Tonneau enneigé",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 266 triangles.",
+   "id": "rp_936a7f010a023e22aac041d0ffe7be1e3127cc9fbb4687ce"
+  },
+  {
+   "nativeId": "epouvantail",
+   "kind": "model3d",
+   "name": "Épouvantail",
+   "familyPath": [
+    "Ferme et campement"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 240 triangles.",
+   "id": "rp_fdbdbc31f34ec2d935db28d0f3ab4a7a6a00a9cfad41270a"
+  },
+  {
+   "nativeId": "banc_ville",
+   "kind": "model3d",
+   "name": "Banc de ville",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 278 triangles.",
+   "id": "rp_59e11cc16d81f0e073e8e1043899f6fb08ff235aead68011"
+  },
+  {
+   "nativeId": "banc_sec",
+   "kind": "model3d",
+   "name": "Banc en bois",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 250 triangles.",
+   "id": "rp_74acd77fb791ea160b3977ef61332a610a525d0dd9eddf4a"
+  },
+  {
+   "nativeId": "banc",
+   "kind": "model3d",
+   "name": "Banc en bois enneigé",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 250 triangles.",
+   "id": "rp_a52b3538aaea12c8bba2aec74ceaa898640d66d8f9ba66bf"
+  },
+  {
+   "nativeId": "borne_pierre",
+   "kind": "model3d",
+   "name": "Borne en pierre",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 82 triangles.",
+   "id": "rp_4c79f2f9b558523240863236dd99c3b09990286f70b5e502"
+  },
+  {
+   "nativeId": "borne_fontaine",
+   "kind": "model3d",
+   "name": "Borne-fontaine",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 185 triangles.",
+   "id": "rp_aac92fd5c262524111e753cae958c0d38bfb5e875ad0d380"
+  },
+  {
+   "nativeId": "boite_aux_lettres_sec",
+   "kind": "model3d",
+   "name": "Boîte aux lettres",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 130 triangles.",
+   "id": "rp_4b0f6f1cff369bb7693c4e83c7eba062650564db0e04c0f8"
+  },
+  {
+   "nativeId": "boite_aux_lettres",
+   "kind": "model3d",
+   "name": "Boîte aux lettres enneigée",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 130 triangles.",
+   "id": "rp_6bf25b78730f4d500364327f0b659c43b42a14ab5e8d471f"
+  },
+  {
+   "nativeId": "boite_postale",
+   "kind": "model3d",
+   "name": "Boîte postale",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 186 triangles.",
+   "id": "rp_89a3b42207e1e5616792f7507ddf83371690aa5ad5b62173"
+  },
+  {
+   "nativeId": "corbeille",
+   "kind": "model3d",
+   "name": "Corbeille",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 94 triangles.",
+   "id": "rp_99461387d4769784d18ff8c98037cc7fe780c4c853b8768c"
+  },
+  {
+   "nativeId": "fanions",
+   "kind": "model3d",
+   "name": "Fanions",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 412 triangles.",
+   "id": "rp_4fe6409076ae0f3b90934f9fb3464ad0fb1cfb43febb013f"
+  },
+  {
+   "nativeId": "fil_linge_marin",
+   "kind": "model3d",
+   "name": "Fil à linge du port",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 576 triangles.",
+   "id": "rp_c04c401a60b99ca9aac27ce182a42966610aa1fff4d49257"
+  },
+  {
+   "nativeId": "fil_linge",
+   "kind": "model3d",
+   "name": "Fil à linge du village",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 528 triangles.",
+   "id": "rp_99bea2d4185b285de952ce493d1d2e3752ec407e500163d8"
+  },
+  {
+   "nativeId": "fontaine",
+   "kind": "model3d",
+   "name": "Fontaine",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 348 triangles.",
+   "id": "rp_099c230fcbc11d83bdb526f0b8f94ba5d08f5e3e0650d98f"
+  },
+  {
+   "nativeId": "fumee",
+   "kind": "model3d",
+   "name": "Fumée de cheminée",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D animé, 728 triangles.",
+   "id": "rp_8558964cffc2611ba5431d2264bab13a23c5475275d62024"
+  },
+  {
+   "nativeId": "horloge_rue",
+   "kind": "model3d",
+   "name": "Horloge de rue",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_77897ba1473e3c73943b366857dfd8e67f182559209e63a8"
+  },
+  {
+   "nativeId": "jardiniere",
+   "kind": "model3d",
+   "name": "Jardinière",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1084 triangles.",
+   "id": "rp_76535891792cde356b69200e8551a342f942ec994f68acba"
+  },
+  {
+   "nativeId": "kiosque_journaux",
+   "kind": "model3d",
+   "name": "Kiosque à journaux",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 175 triangles.",
+   "id": "rp_846f6663712c1e685ac82eecdc9de184fcde355aab78e498"
+  },
+  {
+   "nativeId": "presentoir_fleurs",
+   "kind": "model3d",
+   "name": "Présentoir à fleurs",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 2667 triangles.",
+   "id": "rp_3a08959ea026b372de891dbaa85576b3b36938e190716d2b"
+  },
+  {
+   "nativeId": "statue",
+   "kind": "model3d",
+   "name": "Statue",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 367 triangles.",
+   "id": "rp_e7d260e1aec378929bd6e79a71214c9ce7a69353af2e45fb"
+  },
+  {
+   "nativeId": "etal_marche",
+   "kind": "model3d",
+   "name": "Étal de marché",
+   "familyPath": [
+    "Mobilier de rue"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 273 triangles.",
+   "id": "rp_35b7424d37a6f2c661f64a59eef272981f7fb1cc657624d7"
+  },
+  {
+   "nativeId": "lampadaire_ville",
+   "kind": "model3d",
+   "name": "Lampadaire de ville double",
+   "familyPath": [
+    "Lampadaires et lanternes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 393 triangles.",
+   "id": "rp_cac835ad24c006baf791e87b3bd726be72ca8643838d39c3"
+  },
+  {
+   "nativeId": "lampadaire_ville_simple",
+   "kind": "model3d",
+   "name": "Lampadaire de ville simple",
+   "familyPath": [
+    "Lampadaires et lanternes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 106 triangles.",
+   "id": "rp_be29739bf2ca23009abcd1bc4ffb27ed3c5af8842309fc53"
+  },
+  {
+   "nativeId": "lampadaire_port",
+   "kind": "model3d",
+   "name": "Lampadaire du port",
+   "familyPath": [
+    "Lampadaires et lanternes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 349 triangles.",
+   "id": "rp_9c2606c91d7f4b64aa6b29842d70939cc6c083aa09e710a6"
+  },
+  {
+   "nativeId": "lampadaire",
+   "kind": "model3d",
+   "name": "Lampadaire du village",
+   "familyPath": [
+    "Lampadaires et lanternes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 204 triangles.",
+   "id": "rp_3c4b21a0f1c2dece34e145a63dee1ec53f41b0beba7afd7b"
+  },
+  {
+   "nativeId": "lanterne_pierre_sec",
+   "kind": "model3d",
+   "name": "Lanterne en pierre",
+   "familyPath": [
+    "Lampadaires et lanternes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 172 triangles.",
+   "id": "rp_87db7bd2dddfdcd1ccb8fa6edb8219cc8627bf81b13a30ea"
+  },
+  {
+   "nativeId": "lanterne_pierre",
+   "kind": "model3d",
+   "name": "Lanterne en pierre enneigée",
+   "familyPath": [
+    "Lampadaires et lanternes"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 172 triangles.",
+   "id": "rp_2eef6cca77ee0029c87e9608ae321279bcf64d8b4f3dcc77"
+  },
+  {
+   "nativeId": "colonne_affiches",
+   "kind": "model3d",
+   "name": "Colonne d’affiches",
+   "familyPath": [
+    "Panneaux et affichage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 252 triangles.",
+   "id": "rp_33fcc78ca3269045b06cddf59e44ae4fc90b712c25ec756e"
+  },
+  {
+   "nativeId": "panneau_route_droite",
+   "kind": "model3d",
+   "name": "Panneau Route – vers la droite",
+   "familyPath": [
+    "Panneaux et affichage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 184 triangles.",
+   "id": "rp_6efd85ee62d7ca303c439f14312423fc14d8c09644eb0afa"
+  },
+  {
+   "nativeId": "panneau_route_gauche",
+   "kind": "model3d",
+   "name": "Panneau Route – vers la gauche",
+   "familyPath": [
+    "Panneaux et affichage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 184 triangles.",
+   "id": "rp_6ba136945ba138049fb95b855427d3e3d81b61d419bb64f3"
+  },
+  {
+   "nativeId": "panneau_port",
+   "kind": "model3d",
+   "name": "Panneau du port",
+   "familyPath": [
+    "Panneaux et affichage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 40 triangles.",
+   "id": "rp_a22cd5f3d4826926f270ee2472c106a1ca823187352f9aa5"
+  },
+  {
+   "nativeId": "panneau_affichage",
+   "kind": "model3d",
+   "name": "Panneau d’affichage",
+   "familyPath": [
+    "Panneaux et affichage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 74 triangles.",
+   "id": "rp_9f43623d853dd1a5bf17b96b6d5db145610ef85c29883b6d"
+  },
+  {
+   "nativeId": "panneau_vierge",
+   "kind": "model3d",
+   "name": "Panneau vierge",
+   "familyPath": [
+    "Panneaux et affichage"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 184 triangles.",
+   "id": "rp_db387d14e9c62f8c609a1aea1250e310b593cefe4f704d2d"
+  },
+  {
+   "nativeId": "appareil_soins",
+   "kind": "model3d",
+   "name": "Appareil de soins",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 633 triangles.",
+   "id": "rp_d917e04ef60b45b147356843009afacd59ae3460af4691ec"
+  },
+  {
+   "nativeId": "armoire",
+   "kind": "model3d",
+   "name": "Armoire",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 182 triangles.",
+   "id": "rp_29fa0d9715b00beec9b5449d2d73b9cfe50a58a64a238f44"
+  },
+  {
+   "nativeId": "etagere_livres",
+   "kind": "model3d",
+   "name": "Bibliothèque pleine",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 163 triangles.",
+   "id": "rp_b9f18cb03fc85b94f2d8d0842cf654c053e33ae4dfc3f771"
+  },
+  {
+   "nativeId": "borne_rangement",
+   "kind": "model3d",
+   "name": "Borne de rangement",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 122 triangles.",
+   "id": "rp_3816aca4e1173e19f83d94adaf1428a191793a3c42061d8e"
+  },
+  {
+   "nativeId": "bureau",
+   "kind": "model3d",
+   "name": "Bureau",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 390 triangles.",
+   "id": "rp_971dc14121aac98328cec29b3f73d6fc9e5e83a4ed2831e1"
+  },
+  {
+   "nativeId": "canape_bleu",
+   "kind": "model3d",
+   "name": "Canapé bleu",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 174 triangles.",
+   "id": "rp_f9ccd389a3222843af1f79cda8cb42c3aa7124b5234c7972"
+  },
+  {
+   "nativeId": "canape",
+   "kind": "model3d",
+   "name": "Canapé rouge",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 174 triangles.",
+   "id": "rp_51fc3371e9c0c96f8a636a97fa4fae4374fcc28de55e84fc"
+  },
+  {
+   "nativeId": "chaise",
+   "kind": "model3d",
+   "name": "Chaise",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 190 triangles.",
+   "id": "rp_0e6e73e1b40880e448fde51aec7bc4c0ada5262d49275cfe"
+  },
+  {
+   "nativeId": "cheminee",
+   "kind": "model3d",
+   "name": "Cheminée",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 227 triangles.",
+   "id": "rp_e6198c6e7f491cf27c94cd024137377468da86bd56284fdb"
+  },
+  {
+   "nativeId": "coffre",
+   "kind": "model3d",
+   "name": "Coffre",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 120 triangles.",
+   "id": "rp_ac0d7bcc900746d73d147c73c348ba0d1fea420d3faaec39"
+  },
+  {
+   "nativeId": "commode",
+   "kind": "model3d",
+   "name": "Commode",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 265 triangles.",
+   "id": "rp_2222ca93dca3d1ebd56b5514542d97ba5f4f57cdbebb040a"
+  },
+  {
+   "nativeId": "comptoir",
+   "kind": "model3d",
+   "name": "Comptoir",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 72 triangles.",
+   "id": "rp_4bd20b391ef9b8c92d36f5b4a854daed48f1bd747dda9dca"
+  },
+  {
+   "nativeId": "caisse_comptoir",
+   "kind": "model3d",
+   "name": "Comptoir de caisse",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 110 triangles.",
+   "id": "rp_fec330b01d4df9ef03ed0e4b9f74e378fd4d3742823fdd6c"
+  },
+  {
+   "nativeId": "comptoir_soins",
+   "kind": "model3d",
+   "name": "Comptoir de soins",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 221 triangles.",
+   "id": "rp_a9d8ac7d1973297d008baa56b8c542086d7eeea4a30778b4"
+  },
+  {
+   "nativeId": "comptoir_achats",
+   "kind": "model3d",
+   "name": "Comptoir d’achats",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 222 triangles.",
+   "id": "rp_181dd28ef7ee3233c4f02b9dbdd5e16158b349653d34c79f"
+  },
+  {
+   "nativeId": "cuisiniere",
+   "kind": "model3d",
+   "name": "Cuisinière",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 233 triangles.",
+   "id": "rp_77815eb6ff6b483203fba402a4e5b72e32b80df6bdd34892"
+  },
+  {
+   "nativeId": "escalier_descendant",
+   "kind": "model3d",
+   "name": "Escalier qui descend",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 206 triangles.",
+   "id": "rp_8d81e2054c1757c3929ccffe048b74e31bfdd19421c56bf4"
+  },
+  {
+   "nativeId": "escalier_montant",
+   "kind": "model3d",
+   "name": "Escalier qui monte",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 486 triangles.",
+   "id": "rp_782f95fda450d75c46cb8b9c33954c5530bc0a9cfa42fdc7"
+  },
+  {
+   "nativeId": "fauteuil",
+   "kind": "model3d",
+   "name": "Fauteuil",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 159 triangles.",
+   "id": "rp_38d4f12d77420b0c1408c3efd6e54e8c11c7e37c0dd8fd17"
+  },
+  {
+   "nativeId": "lit_double",
+   "kind": "model3d",
+   "name": "Lit double",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 125 triangles.",
+   "id": "rp_eacc73a7b2234670936b20dfb9798a3006103b37f96ddaf9"
+  },
+  {
+   "nativeId": "lit_simple",
+   "kind": "model3d",
+   "name": "Lit simple",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 112 triangles.",
+   "id": "rp_ab7eb8b057a429f184322e2a9bb9137a016bf40322ed4343"
+  },
+  {
+   "nativeId": "piano",
+   "kind": "model3d",
+   "name": "Piano",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 110 triangles.",
+   "id": "rp_5d0eeecc1f39eb749ef47efa7cccd0939e0505aabf86a644"
+  },
+  {
+   "nativeId": "plan_travail",
+   "kind": "model3d",
+   "name": "Plan de travail",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 157 triangles.",
+   "id": "rp_7b7b2ad900985407687b54c6a93093940f64ff80c31b24ea"
+  },
+  {
+   "nativeId": "poele",
+   "kind": "model3d",
+   "name": "Poêle",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 167 triangles.",
+   "id": "rp_73fa4d7a4d7533c837aa96c70f1ed79ae25adc4a1d5b6605"
+  },
+  {
+   "nativeId": "presentoir_frais",
+   "kind": "model3d",
+   "name": "Présentoir de boissons fraîches",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 151 triangles.",
+   "id": "rp_be42304932a014bfee89fadc45cd77ec628d4bc175b73a15"
+  },
+  {
+   "nativeId": "rayonnage",
+   "kind": "model3d",
+   "name": "Rayonnage",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 151 triangles.",
+   "id": "rp_a59fab7a6907387739999423c3301edfea8f181a649cf8d0"
+  },
+  {
+   "nativeId": "table_basse",
+   "kind": "model3d",
+   "name": "Table basse",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 154 triangles.",
+   "id": "rp_7d84ad60274a348b2a0041f1d90133bd0b4e62e3829982ec"
+  },
+  {
+   "nativeId": "table_cartes",
+   "kind": "model3d",
+   "name": "Table des cartes",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 134 triangles.",
+   "id": "rp_deded5aa3e7454d0a69fd945b77740d37e5a3d5f48eeeee5"
+  },
+  {
+   "nativeId": "table_longue",
+   "kind": "model3d",
+   "name": "Table longue",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 429 triangles.",
+   "id": "rp_29071e1419061707f33ed105e538d1eab98fa66d2faf5ca0"
+  },
+  {
+   "nativeId": "table_ronde",
+   "kind": "model3d",
+   "name": "Table ronde",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 367 triangles.",
+   "id": "rp_cdcb9ffc28ab6047714740dcc9dc4b0e7c05d567aeeeeb8f"
+  },
+  {
+   "nativeId": "tabouret",
+   "kind": "model3d",
+   "name": "Tabouret",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 134 triangles.",
+   "id": "rp_554eef333bc583b86bdfd86b72747cb4a2ad5b777b48698b"
+  },
+  {
+   "nativeId": "vitrine_pains",
+   "kind": "model3d",
+   "name": "Vitrine à pains",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 96 triangles.",
+   "id": "rp_6f0099a7b1c9c490a332f984d55781750af4deb96e6cc7e0"
+  },
+  {
+   "nativeId": "etagere_basse",
+   "kind": "model3d",
+   "name": "Étagère basse",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 110 triangles.",
+   "id": "rp_3a69a435d3644aaac41f46c1876dbe0f4a9c50235c7bf68f"
+  },
+  {
+   "nativeId": "evier",
+   "kind": "model3d",
+   "name": "Évier",
+   "familyPath": [
+    "Meubles"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 312 triangles.",
+   "id": "rp_4f883e3984f532e5ac9060b4a9facba210a51450d9fa920f"
+  },
+  {
+   "nativeId": "banniere",
+   "kind": "model3d",
+   "name": "Bannière",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 42 triangles.",
+   "id": "rp_6db03200f00c23363abeb4f90082125a1ca65ec8c9e075cb"
+  },
+  {
+   "nativeId": "chandelier",
+   "kind": "model3d",
+   "name": "Chandelier",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 264 triangles.",
+   "id": "rp_50eb61a28386e5b3d67e247eed780dbdac88218dae4ef5d7"
+  },
+  {
+   "nativeId": "coussin_animal",
+   "kind": "model3d",
+   "name": "Coussin d’animal",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 71 triangles.",
+   "id": "rp_b3d2336c2710ca0f2837f04737bde153a34f07d3b64adb14"
+  },
+  {
+   "nativeId": "tableau_achats",
+   "kind": "model3d",
+   "name": "Enseigne de la boutique",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 114 triangles.",
+   "id": "rp_1a6930b4870a6b461abd2db24052753cc1426a23d3fb641e"
+  },
+  {
+   "nativeId": "tableau_soins",
+   "kind": "model3d",
+   "name": "Enseigne des soins",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 114 triangles.",
+   "id": "rp_8a01d6d7cf2aa6f562c0238b9f2b4b0855f2b7001cb7e5c0"
+  },
+  {
+   "nativeId": "filet_mural",
+   "kind": "model3d",
+   "name": "Filet mural",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 134 triangles.",
+   "id": "rp_630e876c94c536d86a1fc0266f889b92af0f4839494811c7"
+  },
+  {
+   "nativeId": "globe",
+   "kind": "model3d",
+   "name": "Globe",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 234 triangles.",
+   "id": "rp_43544b864baa29ff063bc1bf5ec11b5ce0aebaf03336f15d"
+  },
+  {
+   "nativeId": "gouvernail_mural",
+   "kind": "model3d",
+   "name": "Gouvernail mural",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 502 triangles.",
+   "id": "rp_dc0050351a5de6c550eba52fd6ac5862cc7d1dfdfedbe61d"
+  },
+  {
+   "nativeId": "gradins",
+   "kind": "model3d",
+   "name": "Gradins",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 144 triangles.",
+   "id": "rp_85bacea63056ef4eca17e4d69254b84875972f18de7f0060"
+  },
+  {
+   "nativeId": "plante_haute",
+   "kind": "model3d",
+   "name": "Grande plante",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 194 triangles.",
+   "id": "rp_5507307a20f63ffc6471e5406fd3b5b4c4c3147f19c759dc"
+  },
+  {
+   "nativeId": "horloge_comtoise",
+   "kind": "model3d",
+   "name": "Horloge comtoise",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 136 triangles.",
+   "id": "rp_953f48d2324e96fd0e3aa11e3a23361c759d871c5ebb8a6b"
+  },
+  {
+   "nativeId": "lampe_pied",
+   "kind": "model3d",
+   "name": "Lampe sur pied",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 130 triangles.",
+   "id": "rp_ec4273d56ee6f76a4e5fafda493f5eff8f470c30544c4030"
+  },
+  {
+   "nativeId": "optique_phare",
+   "kind": "model3d",
+   "name": "Optique de phare",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 468 triangles.",
+   "id": "rp_ddf0f02d6e8eb3d54ad00350e0794e8be65fe8f06ab7f6d5"
+  },
+  {
+   "nativeId": "paillasson",
+   "kind": "model3d",
+   "name": "Paillasson",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_e3f9fe5653ca5c9838a3f66327f975964b84a095e8676ea5"
+  },
+  {
+   "nativeId": "panier_linge",
+   "kind": "model3d",
+   "name": "Panier à linge",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 50 triangles.",
+   "id": "rp_9d08e4c1f0c11597a8bbaaafdd0c75365cbe86723499cac9"
+  },
+  {
+   "nativeId": "paravent",
+   "kind": "model3d",
+   "name": "Paravent",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_82bdfe8c299b33dd90266150bb29197396da26890f617232"
+  },
+  {
+   "nativeId": "plante_pot",
+   "kind": "model3d",
+   "name": "Plante en pot",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 56 triangles.",
+   "id": "rp_99cdf94d07d528a6173027471fa46a02cbc3518937ee4d67"
+  },
+  {
+   "nativeId": "podium_arene",
+   "kind": "model3d",
+   "name": "Podium d’arène",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 40 triangles.",
+   "id": "rp_94e1596765e400cf148deaa5700a7a1a213c9b4aa3a02d13"
+  },
+  {
+   "nativeId": "radio",
+   "kind": "model3d",
+   "name": "Radio",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 96 triangles.",
+   "id": "rp_50519d785aa5868ca68b0972bf3e0280736d376c8979c933"
+  },
+  {
+   "nativeId": "tableau_marine",
+   "kind": "model3d",
+   "name": "Tableau de marine",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 22 triangles.",
+   "id": "rp_e1cb2d2fe7b9ef72dd1d306680f5b32ed037c1df74cf4165"
+  },
+  {
+   "nativeId": "tableau_paysage",
+   "kind": "model3d",
+   "name": "Tableau de paysage",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 26 triangles.",
+   "id": "rp_c80f810cdcd5cb4a90e7f83efdccbee38eb6cdcff713abf8"
+  },
+  {
+   "nativeId": "tableau_portrait",
+   "kind": "model3d",
+   "name": "Tableau de portrait",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 22 triangles.",
+   "id": "rp_b3b3c80e3691c13ed978c7469c3a3844187a8e6c6fb49e81"
+  },
+  {
+   "nativeId": "tapis_bleu",
+   "kind": "model3d",
+   "name": "Tapis bleu",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_5d9c328338c89e3f39cb978a4bffdbfc532e1d0101f77a76"
+  },
+  {
+   "nativeId": "tapis_couloir",
+   "kind": "model3d",
+   "name": "Tapis de couloir",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_c3e61398bce15910420ff122e340931b86733cb79717df90"
+  },
+  {
+   "nativeId": "tapis_rond",
+   "kind": "model3d",
+   "name": "Tapis rond",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_85d669cec071c6e0a4c7a4f5eacfa2a8020a68ec1fd894ad"
+  },
+  {
+   "nativeId": "tapis_rouge",
+   "kind": "model3d",
+   "name": "Tapis rouge",
+   "familyPath": [
+    "Décoration intérieure"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_1b6ebc87651a3bd66f84d86225adf117f5925164a117946f"
+  },
+  {
+   "nativeId": "mur_ville_cote",
+   "kind": "model3d",
+   "name": "Mur de la ville – côté",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_0640c581beba830732a963e01db39b4b5b6c0fe47cb04af2"
+  },
+  {
+   "nativeId": "mur_ville_fenetre",
+   "kind": "model3d",
+   "name": "Mur de la ville – fenêtre",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 133 triangles.",
+   "id": "rp_2ada72e2bba70a091994a18c434e20d8539a9e10e3f95f2e"
+  },
+  {
+   "nativeId": "mur_ville_large",
+   "kind": "model3d",
+   "name": "Mur de la ville – large",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_ca7c370e682e6ac726ed1a6118d52c57032d19259ccfc55b"
+  },
+  {
+   "nativeId": "mur_ville_porte",
+   "kind": "model3d",
+   "name": "Mur de la ville – porte",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_f8af0ce142b8383f7cce7642cd162564c5a72d053af6aee0"
+  },
+  {
+   "nativeId": "mur_ville",
+   "kind": "model3d",
+   "name": "Mur de la ville – étroit",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_91758a9f24ca4003c9251fca509987bd10fd5ad9a5068418"
+  },
+  {
+   "nativeId": "mur_port_cote",
+   "kind": "model3d",
+   "name": "Mur du port – côté",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_73fb7a685d7c396898c91817b76feeda2eda8c8962ba69a1"
+  },
+  {
+   "nativeId": "mur_port_fenetre",
+   "kind": "model3d",
+   "name": "Mur du port – fenêtre",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 133 triangles.",
+   "id": "rp_3fa51a2325768a5d272b4ca54706d6402acc82fc8c295f80"
+  },
+  {
+   "nativeId": "mur_port_large",
+   "kind": "model3d",
+   "name": "Mur du port – large",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_909b901c70a53694feb0bc7b60c197dd64bff915de6630d0"
+  },
+  {
+   "nativeId": "mur_port_porte",
+   "kind": "model3d",
+   "name": "Mur du port – porte",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_30bfcf4f0f197b8df03235b19cec26d8b210203a34658da2"
+  },
+  {
+   "nativeId": "mur_port",
+   "kind": "model3d",
+   "name": "Mur du port – étroit",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_a16d0e8303412d06d56e7f691700043c8ad9a7a3a95e298b"
+  },
+  {
+   "nativeId": "mur_bois_cote",
+   "kind": "model3d",
+   "name": "Mur en bois – côté",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_6635c5a50330a25f8708a1e1f51b7fceb4ad3d9ee0abe9fb"
+  },
+  {
+   "nativeId": "mur_bois_fenetre",
+   "kind": "model3d",
+   "name": "Mur en bois – fenêtre",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 133 triangles.",
+   "id": "rp_1e12993084f52290b96604dcc16cb028db0297557a283742"
+  },
+  {
+   "nativeId": "mur_bois_large",
+   "kind": "model3d",
+   "name": "Mur en bois – large",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_9ee6ccdd1f3ed1e5d42f21fd7494ce54bc9c03c19b828fb7"
+  },
+  {
+   "nativeId": "mur_bois_porte",
+   "kind": "model3d",
+   "name": "Mur en bois – porte",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_32a17920ec825ba371bd7e8d8091d3848dd299d60d81cd2a"
+  },
+  {
+   "nativeId": "mur_bois",
+   "kind": "model3d",
+   "name": "Mur en bois – étroit",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_5b5224d474d9e42085387416b9554826576ad077f0a1fbe1"
+  },
+  {
+   "nativeId": "mur_pierre_cote",
+   "kind": "model3d",
+   "name": "Mur en pierre – côté",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_dad3f9f9609f4144ba69aaa2007904704257cdb65c2680b8"
+  },
+  {
+   "nativeId": "mur_pierre_fenetre",
+   "kind": "model3d",
+   "name": "Mur en pierre – fenêtre",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 133 triangles.",
+   "id": "rp_25972fa799dcff2372eeec15d6c98be70001d474922dc081"
+  },
+  {
+   "nativeId": "mur_pierre_large",
+   "kind": "model3d",
+   "name": "Mur en pierre – large",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_b8800207993b13c1d229014b163e5f879d81431fd57a1d86"
+  },
+  {
+   "nativeId": "mur_pierre_porte",
+   "kind": "model3d",
+   "name": "Mur en pierre – porte",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 60 triangles.",
+   "id": "rp_752932ae02edfcce4c8d9e19c833a1c2e42dca71af33fefd"
+  },
+  {
+   "nativeId": "mur_pierre",
+   "kind": "model3d",
+   "name": "Mur en pierre – étroit",
+   "familyPath": [
+    "Murs d'intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_c615177761ba68afa3e246a33370c3a67617b8d74c5dda53"
+  },
+  {
+   "nativeId": "carrelage",
+   "kind": "smartTilePreset",
+   "name": "Carrelage",
+   "familyPath": [
+    "Sols d’intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_bed89ec550650815380a295798b618236985640888ea1eb6"
+  },
+  {
+   "nativeId": "fond-noir",
+   "kind": "smartTilePreset",
+   "name": "Fond noir",
+   "familyPath": [
+    "Sols d’intérieur"
+   ],
+   "context": "interior",
+   "role": "component",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_a2b76dcd7f6be6b8ce4614806e0b9d647e1c2ad4e6891429"
+  },
+  {
+   "nativeId": "parquet-port",
+   "kind": "smartTilePreset",
+   "name": "Parquet blanchi",
+   "familyPath": [
+    "Sols d’intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_16beb60cdd9ea75be5a7a8074cfe1f684f59a7a0a04e69cd"
+  },
+  {
+   "nativeId": "parquet-bois",
+   "kind": "smartTilePreset",
+   "name": "Parquet de bois",
+   "familyPath": [
+    "Sols d’intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_aaf27a4622384d68a65375f96f2fa95a2dfc7c048c582fe0"
+  },
+  {
+   "nativeId": "parquet-ville",
+   "kind": "smartTilePreset",
+   "name": "Parquet à chevrons",
+   "familyPath": [
+    "Sols d’intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_a9e3252f99bc7ae0f9fc5a0541e359bf6883facebd432935"
+  },
+  {
+   "nativeId": "sol-arene",
+   "kind": "smartTilePreset",
+   "name": "Sol d’arène",
+   "familyPath": [
+    "Sols d’intérieur"
+   ],
+   "context": "interior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_4eaaa137e57ec203c11b71b30fb8cfe1f0b715c17ed7dd3e"
+  },
+  {
+   "nativeId": "barriere-bois",
+   "kind": "borderBlueprint",
+   "name": "Barrière en bois",
+   "familyPath": [
+    "Clôtures"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_9b7fa2af68a5adfdb169bb5b4078aa303835cc57bb8d223e"
+  },
+  {
+   "nativeId": "escalier_grotte_haut",
+   "kind": "model3d",
+   "name": "Escalier de grotte – deux niveaux",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 323 triangles.",
+   "id": "rp_428fa1048f03e4192b7c1b5ea241c6ef807ce842a739a3cd"
+  },
+  {
+   "nativeId": "escalier_grotte",
+   "kind": "model3d",
+   "name": "Escalier de grotte – un niveau",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_b67ff1685ec6f192416ddd710757dc278beb7554e136842f"
+  },
+  {
+   "nativeId": "escalier_cote_haut",
+   "kind": "model3d",
+   "name": "Escalier de la côte – deux niveaux",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 323 triangles.",
+   "id": "rp_df94e8448f8f82886cf9135f2a1ec7066fbc3a6b48e5beca"
+  },
+  {
+   "nativeId": "escalier_cote",
+   "kind": "model3d",
+   "name": "Escalier de la côte – un niveau",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_d3f86a744070622090c3fa6b65f133055d90b03bfa6db7c9"
+  },
+  {
+   "nativeId": "escalier_place_haut",
+   "kind": "model3d",
+   "name": "Escalier de la place – deux niveaux",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 323 triangles.",
+   "id": "rp_2bb4613eed41ff3a99c50fe13ddc88c83cb2bac3c7e26c6e"
+  },
+  {
+   "nativeId": "escalier_place",
+   "kind": "model3d",
+   "name": "Escalier de la place – un niveau",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_429a14ecbe8c8316080b1cbda0ab7d8ed5c328ee028d8de8"
+  },
+  {
+   "nativeId": "escalier_ville_haut",
+   "kind": "model3d",
+   "name": "Escalier de ville – deux niveaux",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 323 triangles.",
+   "id": "rp_4d3eb46f59a386539d0c29fa2248eb84ed03dee2ab52b21b"
+  },
+  {
+   "nativeId": "escalier_ville",
+   "kind": "model3d",
+   "name": "Escalier de ville – un niveau",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_37943d5b60c625216a27b79b0832c69da9059adce900fdf5"
+  },
+  {
+   "nativeId": "escalier_marais_haut",
+   "kind": "model3d",
+   "name": "Escalier du marais – deux niveaux",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 323 triangles.",
+   "id": "rp_bb80014cad98fa5dd327b0177f34b091a679a0a1d043b650"
+  },
+  {
+   "nativeId": "escalier_marais",
+   "kind": "model3d",
+   "name": "Escalier du marais – un niveau",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_f868ea5362779ca0027b32b5b4f012f9b2cf213d2764cbce"
+  },
+  {
+   "nativeId": "escalier_quai",
+   "kind": "model3d",
+   "name": "Escalier du quai",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_3a1f3c69aea12b16b50cd9ba907ca709a0d74bef0424f3e2"
+  },
+  {
+   "nativeId": "escalier_automne_haut",
+   "kind": "model3d",
+   "name": "Escalier d’automne – deux niveaux",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 323 triangles.",
+   "id": "rp_51a8d69325a6a5af14a0237e2b50afa7e783dadd8ef773ca"
+  },
+  {
+   "nativeId": "escalier_automne",
+   "kind": "model3d",
+   "name": "Escalier d’automne – un niveau",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_6ab3bf3c2266ca2b2fa3399227d4881a264fb5fae267e701"
+  },
+  {
+   "nativeId": "escalier_bois",
+   "kind": "model3d",
+   "name": "Escalier en bois",
+   "familyPath": [
+    "Escaliers"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 191 triangles.",
+   "id": "rp_7581f0213798c90a0784b9f796f93c19d7d4e15d8f69d148"
+  },
+  {
+   "nativeId": "falaise-cote",
+   "kind": "borderBlueprint",
+   "name": "Falaise de la côte",
+   "familyPath": [
+    "Falaise de la côte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_574810976336c7ee46e63069e427c485a772a3c2f67d2fe9"
+  },
+  {
+   "nativeId": "falaise-cote-haute",
+   "kind": "borderBlueprint",
+   "name": "Falaise de la côte haute",
+   "familyPath": [
+    "Falaise de la côte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_ad907dadd9febc5fac3ab5655f599a75d39fc0a64424b31a"
+  },
+  {
+   "nativeId": "falaise-marais",
+   "kind": "borderBlueprint",
+   "name": "Falaise du marais",
+   "familyPath": [
+    "Falaise du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_409a1702109bb953711667c98a4baeb31a16547a0a50097f"
+  },
+  {
+   "nativeId": "falaise-marais-haute",
+   "kind": "borderBlueprint",
+   "name": "Falaise du marais haute",
+   "familyPath": [
+    "Falaise du marais"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_938cc40dfeb024ea100ff90b1aabfddca4e90a4db3f58c1b"
+  },
+  {
+   "nativeId": "falaise-automne",
+   "kind": "borderBlueprint",
+   "name": "Falaise d’automne",
+   "familyPath": [
+    "Falaise d’automne"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_8c2956b4d0b97605a49a755cb310af82cc07015f938e53ea"
+  },
+  {
+   "nativeId": "falaise-automne-haute",
+   "kind": "borderBlueprint",
+   "name": "Falaise d’automne haute",
+   "familyPath": [
+    "Falaise d’automne"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_b03301610753eadd63066c6603fe7d1a79d9996d221b8a95"
+  },
+  {
+   "nativeId": "falaise-ville",
+   "kind": "borderBlueprint",
+   "name": "Falaise grise",
+   "familyPath": [
+    "Falaise grise"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_65ec8eb1c034c49ee9f3d42fbbee00b6df233fe7e433b58c"
+  },
+  {
+   "nativeId": "falaise-ville-haute",
+   "kind": "borderBlueprint",
+   "name": "Falaise grise haute",
+   "familyPath": [
+    "Falaise grise"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_cf241ce3d3ad56ea3683a0cc21c7300703f9004211cdd7e3"
+  },
+  {
+   "nativeId": "colonne_ruine",
+   "kind": "model3d",
+   "name": "Colonne en ruine",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 80 triangles.",
+   "id": "rp_ce46e4983812dc06b4f001a65162a3fdba3270bde398f432"
+  },
+  {
+   "nativeId": "cristal_bleu",
+   "kind": "model3d",
+   "name": "Cristal bleu",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 273 triangles.",
+   "id": "rp_e552f59b1f8c75ff7364ce3a7f86c5e6ae4471a1a5f85039"
+  },
+  {
+   "nativeId": "cristal_violet",
+   "kind": "model3d",
+   "name": "Cristal violet",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 273 triangles.",
+   "id": "rp_2a40d427fa615144e34e52e0d97ee8bed579d0b1a5d04001"
+  },
+  {
+   "nativeId": "entree_grotte_cote",
+   "kind": "model3d",
+   "name": "Entrée de grotte de la côte",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 384 triangles.",
+   "id": "rp_a2423fde3c454aaae6b2715790c5dd01101117d0596d8e75"
+  },
+  {
+   "nativeId": "entree_grotte_marais",
+   "kind": "model3d",
+   "name": "Entrée de grotte du marais",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 386 triangles.",
+   "id": "rp_9d2e44a0821720c9b5933e65340b2f443fd76dd887100fe4"
+  },
+  {
+   "nativeId": "entree_grotte_automne",
+   "kind": "model3d",
+   "name": "Entrée de grotte d’automne",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 385 triangles.",
+   "id": "rp_f170e89624675e810644c4c7ef4d28893265b076eefea5b2"
+  },
+  {
+   "nativeId": "mur_ruine",
+   "kind": "model3d",
+   "name": "Mur en ruine",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 133 triangles.",
+   "id": "rp_3896af379d50fdfcffcac2ad8922c48dd9b4f9b549a89c17"
+  },
+  {
+   "nativeId": "entree_grotte_grotte",
+   "kind": "model3d",
+   "name": "Passage de grotte",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 391 triangles.",
+   "id": "rp_9229084b1ae8275df33e51c68f8bb549630db870e10580db"
+  },
+  {
+   "nativeId": "stalagmites_basses",
+   "kind": "model3d",
+   "name": "Petites stalagmites",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 340 triangles.",
+   "id": "rp_d8881990470088534bfe6caecfaa7f4d5c9335a407804bbe"
+  },
+  {
+   "nativeId": "stalagmite",
+   "kind": "model3d",
+   "name": "Stalagmite",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 339 triangles.",
+   "id": "rp_fd7396bb5336c738f9bcbf95258fdc66d380ee81bc8d1c78"
+  },
+  {
+   "nativeId": "torche",
+   "kind": "model3d",
+   "name": "Torche",
+   "familyPath": [
+    "Grottes et ruines"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 132 triangles.",
+   "id": "rp_0e2ded88f55fb559c125f1ce65480764e1fef99848da1f01"
+  },
+  {
+   "nativeId": "falaise-rempart",
+   "kind": "borderBlueprint",
+   "name": "Mur de briques",
+   "familyPath": [
+    "Mur de briques"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_e81c53bba88260763d1ce3ccf84ea0094490d9a1258461c8"
+  },
+  {
+   "nativeId": "falaise-rempart-haute",
+   "kind": "borderBlueprint",
+   "name": "Mur de briques haute",
+   "familyPath": [
+    "Mur de briques"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_0357c77e4e0ec7b9ca6fb1709dd530c40d8354ba53428a2c"
+  },
+  {
+   "nativeId": "falaise-quai",
+   "kind": "borderBlueprint",
+   "name": "Mur de quai",
+   "familyPath": [
+    "Mur de quai"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_b242eb7081f6a2bb3eaadd65e2205bd7433649a97f23b27b"
+  },
+  {
+   "nativeId": "falaise-quai-haute",
+   "kind": "borderBlueprint",
+   "name": "Mur de quai haute",
+   "familyPath": [
+    "Mur de quai"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_b68599dcf70c7629957541abe159f42a92fb898bad2ae327"
+  },
+  {
+   "nativeId": "falaise-grotte",
+   "kind": "borderBlueprint",
+   "name": "Paroi de grotte",
+   "familyPath": [
+    "Paroi de grotte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_8974fa16fd07fdbf7b6aa56f3b3b4d24f86fe0c9ac3db9d0"
+  },
+  {
+   "nativeId": "falaise-grotte-haute",
+   "kind": "borderBlueprint",
+   "name": "Paroi de grotte haute",
+   "familyPath": [
+    "Paroi de grotte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de bordure : les angles et les raccords se posent tout seuls.",
+   "id": "rp_b766a8b8bb05892b5819ad10b2ef68e672249d5101cd995a"
+  },
+  {
+   "nativeId": "barriere_bout_e",
+   "kind": "model3d",
+   "name": "Barrière – bout vers est",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 328 triangles.",
+   "id": "rp_3a60be893b1f9916836fd3f4dcbcac6a12c571cde5909d5a"
+  },
+  {
+   "nativeId": "barriere_bout_n",
+   "kind": "model3d",
+   "name": "Barrière – bout vers nord",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 328 triangles.",
+   "id": "rp_cbedb01900820bd059827d5c968a184966d0f5e801731a04"
+  },
+  {
+   "nativeId": "barriere_bout_o",
+   "kind": "model3d",
+   "name": "Barrière – bout vers ouest",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 328 triangles.",
+   "id": "rp_99d65af066698971d711cd86661506894c5f394a0eb646ea"
+  },
+  {
+   "nativeId": "barriere_bout_s",
+   "kind": "model3d",
+   "name": "Barrière – bout vers sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 328 triangles.",
+   "id": "rp_463bb84d292ffebe70e278aa6da9ee543b953c33f306d420"
+  },
+  {
+   "nativeId": "barriere_coin_en",
+   "kind": "model3d",
+   "name": "Barrière – coin est et nord",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 536 triangles.",
+   "id": "rp_c3b27dbd79266f112389ca0acbcf3bc0e6e0b540912cf590"
+  },
+  {
+   "nativeId": "barriere_coin_es",
+   "kind": "model3d",
+   "name": "Barrière – coin est et sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 536 triangles.",
+   "id": "rp_b2ad17b029f370418aa21b707fa405784b5dde3d29e87cd5"
+  },
+  {
+   "nativeId": "barriere_coin_no",
+   "kind": "model3d",
+   "name": "Barrière – coin nord et ouest",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 536 triangles.",
+   "id": "rp_3b7e1052d6013502af7b77ab015eb329e01bb16ce5658376"
+  },
+  {
+   "nativeId": "barriere_coin_os",
+   "kind": "model3d",
+   "name": "Barrière – coin ouest et sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 536 triangles.",
+   "id": "rp_82235341cbc1d154cbdc50782f0d9955d41ffd95ee182a40"
+  },
+  {
+   "nativeId": "barriere_lisses_eo",
+   "kind": "model3d",
+   "name": "Barrière – lisses est-ouest",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 192 triangles.",
+   "id": "rp_543ff4e32d03dbbaa071b53ca9b3f2e5909b86e78e2646cd"
+  },
+  {
+   "nativeId": "barriere_lisses_ns",
+   "kind": "model3d",
+   "name": "Barrière – lisses nord-sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 192 triangles.",
+   "id": "rp_af4a528d3968e3a04eda4544aa5926ab0dbdd66cdefdd2ae"
+  },
+  {
+   "nativeId": "barriere_poteau_eo",
+   "kind": "model3d",
+   "name": "Barrière – poteau est-ouest",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 312 triangles.",
+   "id": "rp_8aeb97bb79512e1c6729d5dc9d5302001b105c0b854bb694"
+  },
+  {
+   "nativeId": "barriere_poteau_ns",
+   "kind": "model3d",
+   "name": "Barrière – poteau nord-sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 312 triangles.",
+   "id": "rp_70641f219d4870cfb6113bcd39bb011200969744be227bf2"
+  },
+  {
+   "nativeId": "falaise_cote_haute_rentrant",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 72 triangles.",
+   "id": "rp_e90cc122ca8b310bd88f34159b6db3198d9b204fc5ccc39b"
+  },
+  {
+   "nativeId": "falaise_cote_haute_saillant",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 123 triangles.",
+   "id": "rp_fefcaaf278db64b3d45aaa3667bc59caccc000195a7a1317"
+  },
+  {
+   "nativeId": "falaise_cote_haute_a",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_c4d8eb3fcfd0fcbbbb05912707f2e76e71f021a545f4ce7e"
+  },
+  {
+   "nativeId": "falaise_cote_haute_b",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_73c91c0d9148619dbff36bc6c5cf4d7d5bfecc1a844e5755"
+  },
+  {
+   "nativeId": "falaise_cote_haute_c",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 129 triangles.",
+   "id": "rp_b89382651cfb2a84c52524168baad8dc42265c42e02d58a6"
+  },
+  {
+   "nativeId": "falaise_cote_haute_d",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_7a849aabfca073e336be6fd285f5e1b832a4db88ecca0b94"
+  },
+  {
+   "nativeId": "falaise_cote_haute_e",
+   "kind": "model3d",
+   "name": "Falaise de la côte haute – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_4ba196702f155553f3256430d3895d0c74910b5604e658c3"
+  },
+  {
+   "nativeId": "falaise_cote_rentrant",
+   "kind": "model3d",
+   "name": "Falaise de la côte – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 56 triangles.",
+   "id": "rp_876d6934562f63eb5e4d05d13ec0a4a3133f8c30d0f43508"
+  },
+  {
+   "nativeId": "falaise_cote_saillant",
+   "kind": "model3d",
+   "name": "Falaise de la côte – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 95 triangles.",
+   "id": "rp_342178e2fcff06578079a6153675e030da3d92b2f5e08f7e"
+  },
+  {
+   "nativeId": "falaise_cote_a",
+   "kind": "model3d",
+   "name": "Falaise de la côte – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_d2d3ccb499949b4d69cbeca030478e4fc87cead822c60442"
+  },
+  {
+   "nativeId": "falaise_cote_b",
+   "kind": "model3d",
+   "name": "Falaise de la côte – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_985d98119f5e9b29162e9dd5af36a95ca17d7901947fa07c"
+  },
+  {
+   "nativeId": "falaise_cote_c",
+   "kind": "model3d",
+   "name": "Falaise de la côte – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 109 triangles.",
+   "id": "rp_09067b4088da869090bf64ba1e8c5b4ae46095360641b0c8"
+  },
+  {
+   "nativeId": "falaise_cote_d",
+   "kind": "model3d",
+   "name": "Falaise de la côte – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_4b18316a8f081c56fec9c30d3e4117ba990f3142d5ab868e"
+  },
+  {
+   "nativeId": "falaise_cote_e",
+   "kind": "model3d",
+   "name": "Falaise de la côte – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_e6d0fef6e53219f30b544bec19f67799124d627d194243d9"
+  },
+  {
+   "nativeId": "falaise_marais_haute_rentrant",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 72 triangles.",
+   "id": "rp_4fe9e2db7dcff67ae948799cab8bcdb9dc04de2dbb4bc172"
+  },
+  {
+   "nativeId": "falaise_marais_haute_saillant",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 123 triangles.",
+   "id": "rp_d07d650d4bd9101b87cc84aaa402de84f261ff1a64f5c605"
+  },
+  {
+   "nativeId": "falaise_marais_haute_a",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_60f1cf88cc81d22cda21a9b603908d68dc17172dddecc2ab"
+  },
+  {
+   "nativeId": "falaise_marais_haute_b",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_5b13164c46d8d54af2453ae7699d1b7bbec35c4264f6f79c"
+  },
+  {
+   "nativeId": "falaise_marais_haute_c",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 129 triangles.",
+   "id": "rp_bf08e7022c8d1f511104503c2723b870d956e4bdb1c9016a"
+  },
+  {
+   "nativeId": "falaise_marais_haute_d",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_75086eef6a9b9bafb9b17cb2ce9c42aad4bb8d6a4da13222"
+  },
+  {
+   "nativeId": "falaise_marais_haute_e",
+   "kind": "model3d",
+   "name": "Falaise du marais haute – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_0db8f9788dfefd433e066d13273f2a1664cd9f30fd2c746f"
+  },
+  {
+   "nativeId": "falaise_marais_rentrant",
+   "kind": "model3d",
+   "name": "Falaise du marais – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 56 triangles.",
+   "id": "rp_be9f6b0727093bf0a52708b6f9983349720d8b6c8ab3ac50"
+  },
+  {
+   "nativeId": "falaise_marais_saillant",
+   "kind": "model3d",
+   "name": "Falaise du marais – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 95 triangles.",
+   "id": "rp_a8dbdc92ec7c710d98250f824b59d5a6c5f0b7381cfc3330"
+  },
+  {
+   "nativeId": "falaise_marais_a",
+   "kind": "model3d",
+   "name": "Falaise du marais – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_066522c17b5ceedf052b1640bcc8139240c0be60f25e42cd"
+  },
+  {
+   "nativeId": "falaise_marais_b",
+   "kind": "model3d",
+   "name": "Falaise du marais – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_5c6cf9e2d5fb7f3224a335252774b249eb6c6d7295253b7b"
+  },
+  {
+   "nativeId": "falaise_marais_c",
+   "kind": "model3d",
+   "name": "Falaise du marais – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 109 triangles.",
+   "id": "rp_9414c40226e69cf0cc058532456ab5aa1e733383d6cdf706"
+  },
+  {
+   "nativeId": "falaise_marais_d",
+   "kind": "model3d",
+   "name": "Falaise du marais – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_93552a552f3049b25da7712ea00cc8d3c04f53d1977425ab"
+  },
+  {
+   "nativeId": "falaise_marais_e",
+   "kind": "model3d",
+   "name": "Falaise du marais – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_db653176236740142e46a99cfab815b17d342431f9ea9a96"
+  },
+  {
+   "nativeId": "falaise_automne_haute_rentrant",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 72 triangles.",
+   "id": "rp_31d9a9e76a2dd31374853734e5ae30e7eeeb46ab81120620"
+  },
+  {
+   "nativeId": "falaise_automne_haute_saillant",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 123 triangles.",
+   "id": "rp_76e29a3f0620ace648884e72901c35c63f239c19b1406026"
+  },
+  {
+   "nativeId": "falaise_automne_haute_a",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_f82783783cc4d514efc8590b84cd2193b589373ac3545b3c"
+  },
+  {
+   "nativeId": "falaise_automne_haute_b",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_bfccfdb8cf4aaaa4b2af44ca00337abdaef3aa1b56cda10f"
+  },
+  {
+   "nativeId": "falaise_automne_haute_c",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 129 triangles.",
+   "id": "rp_62e55f013f38075b8bf78f824454de32703262f8d32d43d3"
+  },
+  {
+   "nativeId": "falaise_automne_haute_d",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_7be792e68fc3e6a03c1616ef8d5c1a111f392fe24499b498"
+  },
+  {
+   "nativeId": "falaise_automne_haute_e",
+   "kind": "model3d",
+   "name": "Falaise d’automne haute – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_aa50d15b5cfb6b54134ed02381bc1a057e351312e007707b"
+  },
+  {
+   "nativeId": "falaise_automne_rentrant",
+   "kind": "model3d",
+   "name": "Falaise d’automne – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 56 triangles.",
+   "id": "rp_2e9d01d66779f3a5acce5b476dda605a83e6cf7f27e569ff"
+  },
+  {
+   "nativeId": "falaise_automne_saillant",
+   "kind": "model3d",
+   "name": "Falaise d’automne – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 95 triangles.",
+   "id": "rp_1923e7145faa9dd996f2facf20f464e309eb6a28db598422"
+  },
+  {
+   "nativeId": "falaise_automne_a",
+   "kind": "model3d",
+   "name": "Falaise d’automne – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_f1fe0c213d0d43fe5a06d2340707a314fe4e3dc8aea1f4aa"
+  },
+  {
+   "nativeId": "falaise_automne_b",
+   "kind": "model3d",
+   "name": "Falaise d’automne – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_33aed06a1ccc30e4e7eb03d50c8d7286905e58b26ef63451"
+  },
+  {
+   "nativeId": "falaise_automne_c",
+   "kind": "model3d",
+   "name": "Falaise d’automne – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 109 triangles.",
+   "id": "rp_80960c59831ae61ee4f3adcba91d8c069c6f087192e4188f"
+  },
+  {
+   "nativeId": "falaise_automne_d",
+   "kind": "model3d",
+   "name": "Falaise d’automne – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_145c856fc653d7220d604fcb6dc05f9750b4cad1cfa17c0e"
+  },
+  {
+   "nativeId": "falaise_automne_e",
+   "kind": "model3d",
+   "name": "Falaise d’automne – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_345be6a90dc841e51f1aedff17c20ee71850abae105b2084"
+  },
+  {
+   "nativeId": "falaise_ville_haute_rentrant",
+   "kind": "model3d",
+   "name": "Falaise grise haute – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 72 triangles.",
+   "id": "rp_3ba2517182e68edeb17adbd7cb0945062ecfa54278cba1d4"
+  },
+  {
+   "nativeId": "falaise_ville_haute_saillant",
+   "kind": "model3d",
+   "name": "Falaise grise haute – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 123 triangles.",
+   "id": "rp_885a920d75afca6c7c34216b91541706bfe8df2fa63144c6"
+  },
+  {
+   "nativeId": "falaise_ville_haute_a",
+   "kind": "model3d",
+   "name": "Falaise grise haute – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_efd609c874db7f69e7786a170c97e07eac6660e3e4fc4ce4"
+  },
+  {
+   "nativeId": "falaise_ville_haute_b",
+   "kind": "model3d",
+   "name": "Falaise grise haute – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_c84de1165b18389b478643256e3fc007dd7ff7a178a4c753"
+  },
+  {
+   "nativeId": "falaise_ville_haute_c",
+   "kind": "model3d",
+   "name": "Falaise grise haute – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 129 triangles.",
+   "id": "rp_214dc859be94e24899acf986136ffd2f78c7279ba9f2b330"
+  },
+  {
+   "nativeId": "falaise_ville_haute_d",
+   "kind": "model3d",
+   "name": "Falaise grise haute – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_d44fcabd1fcd4d4ab474167bd852d8f767c351264ff1d29b"
+  },
+  {
+   "nativeId": "falaise_ville_haute_e",
+   "kind": "model3d",
+   "name": "Falaise grise haute – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_7f8430ad1e038b03e7f4d6ea7ba2362a31340260eb36e66f"
+  },
+  {
+   "nativeId": "falaise_ville_rentrant",
+   "kind": "model3d",
+   "name": "Falaise grise – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 56 triangles.",
+   "id": "rp_c9fb10a33257d43f4b2967bfef3d358ff1c9ce9628687647"
+  },
+  {
+   "nativeId": "falaise_ville_saillant",
+   "kind": "model3d",
+   "name": "Falaise grise – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 95 triangles.",
+   "id": "rp_8df71a6a58ffd10d86a04a2e3e669756e1682b9bd07b3cec"
+  },
+  {
+   "nativeId": "falaise_ville_a",
+   "kind": "model3d",
+   "name": "Falaise grise – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_5c1a3add39fbc068ae15535b8df8625a43382e6e15181704"
+  },
+  {
+   "nativeId": "falaise_ville_b",
+   "kind": "model3d",
+   "name": "Falaise grise – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_22cc218fb8a6102bd498ff49471a279823173f166f4c598c"
+  },
+  {
+   "nativeId": "falaise_ville_c",
+   "kind": "model3d",
+   "name": "Falaise grise – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 109 triangles.",
+   "id": "rp_4abb9ffc96b73298a5c35280cf1efafbebaf7994bb53b2cd"
+  },
+  {
+   "nativeId": "falaise_ville_d",
+   "kind": "model3d",
+   "name": "Falaise grise – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_068dbaf4a0441e97cbfea6e503aaf8d854db93478782dd6e"
+  },
+  {
+   "nativeId": "falaise_ville_e",
+   "kind": "model3d",
+   "name": "Falaise grise – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_22271c8c451d88d400b44e1e259c168f19c70b9593329aa3"
+  },
+  {
+   "nativeId": "fleurs_hiver_a",
+   "kind": "model3d",
+   "name": "Fleurs d’hiver A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 200 triangles.",
+   "id": "rp_5630c436926636bbad7fbb2ee61ac717da5457e10d024a51"
+  },
+  {
+   "nativeId": "fleurs_hiver_b",
+   "kind": "model3d",
+   "name": "Fleurs d’hiver B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 300 triangles.",
+   "id": "rp_342bb153c3c296b60a9dced0ffb164f25cf9dcc2c98a5c88"
+  },
+  {
+   "nativeId": "fleurs_hiver_c",
+   "kind": "model3d",
+   "name": "Fleurs d’hiver C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 200 triangles.",
+   "id": "rp_5e53c5d3a0005a200cf9865893e8c9c928071bb79575d159"
+  },
+  {
+   "nativeId": "herbe_haute_a",
+   "kind": "model3d",
+   "name": "Hautes herbes A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_cc4ed8d4157ef04347a6f3ba2eadcdd62e9fb6a2010d0065"
+  },
+  {
+   "nativeId": "herbe_haute_b",
+   "kind": "model3d",
+   "name": "Hautes herbes B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_b7b3f329ce9d085b8065f3799817c47628e6ac4a2d79b166"
+  },
+  {
+   "nativeId": "herbe_haute_c",
+   "kind": "model3d",
+   "name": "Hautes herbes C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_8f76c4aa19ea635700b2b03846da4f766ec256c3dc8edd60"
+  },
+  {
+   "nativeId": "herbe_haute_d",
+   "kind": "model3d",
+   "name": "Hautes herbes D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_ae84caf5929ff89e7a18e7f704e82ab33d12754d5dd782a0"
+  },
+  {
+   "nativeId": "herbe_haute_e",
+   "kind": "model3d",
+   "name": "Hautes herbes E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_7076604ab217c73c7e02ad7daf5351dff6ad2f24bfe9c8af"
+  },
+  {
+   "nativeId": "herbe_haute_a_cote",
+   "kind": "model3d",
+   "name": "Hautes herbes de la côte A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_9dc04821dfd9b9c42e7c0dbe95d20bf748f3af6f9a6e687f"
+  },
+  {
+   "nativeId": "herbe_haute_b_cote",
+   "kind": "model3d",
+   "name": "Hautes herbes de la côte B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_2259a8eb2dc4c837fe368d8c902d97a9c85efe4bfaa6379d"
+  },
+  {
+   "nativeId": "herbe_haute_c_cote",
+   "kind": "model3d",
+   "name": "Hautes herbes de la côte C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_bc3b1c514484a3b35af5686df6e6dd3abcaa9d3f9de1c3c7"
+  },
+  {
+   "nativeId": "herbe_haute_d_cote",
+   "kind": "model3d",
+   "name": "Hautes herbes de la côte D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_36d8a4c705c96c14773f14f35756aff998c1ce3109286adb"
+  },
+  {
+   "nativeId": "herbe_haute_e_cote",
+   "kind": "model3d",
+   "name": "Hautes herbes de la côte E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_a63af036dc035d23da73d46c46cbdd83a690f20c7972fb6a"
+  },
+  {
+   "nativeId": "herbe_haute_a_ville",
+   "kind": "model3d",
+   "name": "Hautes herbes de la ville A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_60970d1313928379ce94f454ed09330de40446407c14f794"
+  },
+  {
+   "nativeId": "herbe_haute_b_ville",
+   "kind": "model3d",
+   "name": "Hautes herbes de la ville B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_3d72ed17d99724dafbeff1fe1f030c95bee4b4d71102fd74"
+  },
+  {
+   "nativeId": "herbe_haute_c_ville",
+   "kind": "model3d",
+   "name": "Hautes herbes de la ville C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_ee3b0888bb227713035cbd70603068edd37679f1e37d9403"
+  },
+  {
+   "nativeId": "herbe_haute_d_ville",
+   "kind": "model3d",
+   "name": "Hautes herbes de la ville D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_edfd921c25264f4613db30735e81ada1ce9f19d4b70ce885"
+  },
+  {
+   "nativeId": "herbe_haute_e_ville",
+   "kind": "model3d",
+   "name": "Hautes herbes de la ville E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_b7f83653585b934c756893e997fe46714b41674c5a8bd65d"
+  },
+  {
+   "nativeId": "herbe_haute_a_automne",
+   "kind": "model3d",
+   "name": "Hautes herbes d’automne A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_31f0f6424e5e16d4052eac429726378992da0654042e8a03"
+  },
+  {
+   "nativeId": "herbe_haute_b_automne",
+   "kind": "model3d",
+   "name": "Hautes herbes d’automne B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_17a124dc4cd285178b7ef6142d8871150ec4d60cf3985774"
+  },
+  {
+   "nativeId": "herbe_haute_c_automne",
+   "kind": "model3d",
+   "name": "Hautes herbes d’automne C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_56eeb9de36a9b2a33f5d41010ba36c86e7755f2fe003c9c5"
+  },
+  {
+   "nativeId": "herbe_haute_d_automne",
+   "kind": "model3d",
+   "name": "Hautes herbes d’automne D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_c5afbf5e8a6ca0af83300602919340e8d057fceb26558fca"
+  },
+  {
+   "nativeId": "herbe_haute_e_automne",
+   "kind": "model3d",
+   "name": "Hautes herbes d’automne E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 176 triangles.",
+   "id": "rp_7be1c82c2af0e1235e341dc41bbe67c10c002a6f8d651ac9"
+  },
+  {
+   "nativeId": "herbe_basse_a",
+   "kind": "model3d",
+   "name": "Herbe basse A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_f9a2075489133f406f9ac1f3b44213474e3340b5f415a272"
+  },
+  {
+   "nativeId": "herbe_basse_b",
+   "kind": "model3d",
+   "name": "Herbe basse B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_8e219fa04508c27d20c7c3df4177ede3ef6501ffb5960fe1"
+  },
+  {
+   "nativeId": "herbe_basse_c",
+   "kind": "model3d",
+   "name": "Herbe basse C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 144 triangles.",
+   "id": "rp_ae7212465eb9b2b65253aeccc35f0e7c406705413c00559c"
+  },
+  {
+   "nativeId": "herbe_basse_d",
+   "kind": "model3d",
+   "name": "Herbe basse D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_ab26bc0d58f4938212fe93ad3606074e3235e28201d1cd8a"
+  },
+  {
+   "nativeId": "herbe_basse_a_cote",
+   "kind": "model3d",
+   "name": "Herbe basse de la côte A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_30c4c26a6a33ea1c5d03a79d91d0de9fbb68c73f3e3236e5"
+  },
+  {
+   "nativeId": "herbe_basse_b_cote",
+   "kind": "model3d",
+   "name": "Herbe basse de la côte B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_9f8ba51337772db84427f2e1623d9eb2ad9f4749eeb8b48a"
+  },
+  {
+   "nativeId": "herbe_basse_c_cote",
+   "kind": "model3d",
+   "name": "Herbe basse de la côte C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 144 triangles.",
+   "id": "rp_e4dac16b260fb0499d203d13e675f8cd69f42a9c44416712"
+  },
+  {
+   "nativeId": "herbe_basse_d_cote",
+   "kind": "model3d",
+   "name": "Herbe basse de la côte D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_6ce6ed22de4c8136df3493dbb22ad5994edea1bd1dc93825"
+  },
+  {
+   "nativeId": "herbe_basse_a_ville",
+   "kind": "model3d",
+   "name": "Herbe basse de la ville A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_805cb1ac2d722c4b0a5cfea8fb372fba67da85859657576a"
+  },
+  {
+   "nativeId": "herbe_basse_b_ville",
+   "kind": "model3d",
+   "name": "Herbe basse de la ville B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_56b80bcf08437263fb94f2dee582e51db53c28c09c74e8fe"
+  },
+  {
+   "nativeId": "herbe_basse_c_ville",
+   "kind": "model3d",
+   "name": "Herbe basse de la ville C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 144 triangles.",
+   "id": "rp_6c9bb6e8c38d8cd7310244f7240c9f658eddf8c8b3fc686b"
+  },
+  {
+   "nativeId": "herbe_basse_d_ville",
+   "kind": "model3d",
+   "name": "Herbe basse de la ville D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_a8b5b88eabfa53acf279e2e611af835c94d124e10023a61f"
+  },
+  {
+   "nativeId": "herbe_basse_a_automne",
+   "kind": "model3d",
+   "name": "Herbe basse d’automne A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_5c7a1f21644475b6a7af251fd296631dc7e0e2229e126355"
+  },
+  {
+   "nativeId": "herbe_basse_b_automne",
+   "kind": "model3d",
+   "name": "Herbe basse d’automne B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_7bf3e2b1db990784fcf2e9e93db81cffc8b3e3f1e7e2b4e4"
+  },
+  {
+   "nativeId": "herbe_basse_c_automne",
+   "kind": "model3d",
+   "name": "Herbe basse d’automne C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 144 triangles.",
+   "id": "rp_71a32ebe5e60828212604b1f38db185131fdf2b31a945723"
+  },
+  {
+   "nativeId": "herbe_basse_d_automne",
+   "kind": "model3d",
+   "name": "Herbe basse d’automne D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D animé, 96 triangles.",
+   "id": "rp_391099e8e106201f58615aeadc1becbeb9bf20bc3480fa83"
+  },
+  {
+   "nativeId": "falaise_rempart_haute_rentrant",
+   "kind": "model3d",
+   "name": "Mur de briques haut – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_e38b4738f74d93466ff2349542550e31e7c433c25f00dca0"
+  },
+  {
+   "nativeId": "falaise_rempart_haute_saillant",
+   "kind": "model3d",
+   "name": "Mur de briques haut – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 53 triangles.",
+   "id": "rp_1c4a2a4f1d1bcdb6821dcb629ceda5b016648cd343f57d00"
+  },
+  {
+   "nativeId": "falaise_rempart_haute_a",
+   "kind": "model3d",
+   "name": "Mur de briques haut – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_914ed4b1555851a2e3c952073151cae5ebe01dd6f88f5a1f"
+  },
+  {
+   "nativeId": "falaise_rempart_haute_b",
+   "kind": "model3d",
+   "name": "Mur de briques haut – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_587fe4a125647ffd50699a4f63c2d6b612debd2d01ede4c5"
+  },
+  {
+   "nativeId": "falaise_rempart_rentrant",
+   "kind": "model3d",
+   "name": "Mur de briques – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_893e844286583b11b3be4690c073ee17e539ade3f6a165b5"
+  },
+  {
+   "nativeId": "falaise_rempart_saillant",
+   "kind": "model3d",
+   "name": "Mur de briques – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 53 triangles.",
+   "id": "rp_41cea14457bf7570fddc58578c4418f04e35a62bc3e945c0"
+  },
+  {
+   "nativeId": "falaise_rempart_a",
+   "kind": "model3d",
+   "name": "Mur de briques – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_37e4ae02cf790f87b240487ef49cc5a0a778b849c031361a"
+  },
+  {
+   "nativeId": "falaise_rempart_b",
+   "kind": "model3d",
+   "name": "Mur de briques – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_d3e6237be07b160eb9720b3cd4ade16a2c07820d380e7bde"
+  },
+  {
+   "nativeId": "falaise_quai_haute_rentrant",
+   "kind": "model3d",
+   "name": "Mur de quai haut – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_65cffd23e1fd132ae394fad7b44522ba751a973a7ff956d7"
+  },
+  {
+   "nativeId": "falaise_quai_haute_saillant",
+   "kind": "model3d",
+   "name": "Mur de quai haut – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 53 triangles.",
+   "id": "rp_1fda82b6bd3b4ade05a77ca406122b86f7bdc036d77e9dd8"
+  },
+  {
+   "nativeId": "falaise_quai_haute_a",
+   "kind": "model3d",
+   "name": "Mur de quai haut – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_7dea1f89c4502c5d288748f5d6a561219cbde62f256a90d0"
+  },
+  {
+   "nativeId": "falaise_quai_haute_b",
+   "kind": "model3d",
+   "name": "Mur de quai haut – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_cf6ab1be2b32fdd19cb37b7a7e694ccd717ae16788720be8"
+  },
+  {
+   "nativeId": "falaise_quai_rentrant",
+   "kind": "model3d",
+   "name": "Mur de quai – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_c471574178aac612e7428be7170fed66fee0a1145cd7bcbe"
+  },
+  {
+   "nativeId": "falaise_quai_saillant",
+   "kind": "model3d",
+   "name": "Mur de quai – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 53 triangles.",
+   "id": "rp_b686efa64305e9925a22bad5678e91bf7b606d53dc2db278"
+  },
+  {
+   "nativeId": "falaise_quai_a",
+   "kind": "model3d",
+   "name": "Mur de quai – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_0b2004155b5707cade29d2e9f835c20b6800c65f003b911a"
+  },
+  {
+   "nativeId": "falaise_quai_b",
+   "kind": "model3d",
+   "name": "Mur de quai – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 32 triangles.",
+   "id": "rp_2916e591fed6a79727bcf2a81be6e8191a50d008579b65d3"
+  },
+  {
+   "nativeId": "neige_bord_01",
+   "kind": "model3d",
+   "name": "Neige – bord 01",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_ca3b324e12cfa4eea324d1bb4f186d81c23196358f3c5a7d"
+  },
+  {
+   "nativeId": "neige_bord_02",
+   "kind": "model3d",
+   "name": "Neige – bord 02",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_3b11c21fec3e747a99d37ee0d29e61bf49fd4e54e7ac2509"
+  },
+  {
+   "nativeId": "neige_bord_03",
+   "kind": "model3d",
+   "name": "Neige – bord 03",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_97bf46123c21e3c6f359c5f60eb5006f022ceca72d1362fb"
+  },
+  {
+   "nativeId": "neige_bord_03_b",
+   "kind": "model3d",
+   "name": "Neige – bord 03 B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_4edc28d1b3c5db8a6f59c0a792a3bb2cef5dc88444cd3863"
+  },
+  {
+   "nativeId": "neige_bord_03_c",
+   "kind": "model3d",
+   "name": "Neige – bord 03 C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_05da1d01fe5af6a3e37ee56ad3aa775853402815fde35cb0"
+  },
+  {
+   "nativeId": "neige_bord_04",
+   "kind": "model3d",
+   "name": "Neige – bord 04",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_4ba47c663a4588025568441c414dd356a997368fe63affec"
+  },
+  {
+   "nativeId": "neige_bord_05",
+   "kind": "model3d",
+   "name": "Neige – bord 05",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_84bdefed3581b961b38b4081d36441cbfce93fbe462c40de"
+  },
+  {
+   "nativeId": "neige_bord_06",
+   "kind": "model3d",
+   "name": "Neige – bord 06",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_f25d95ad994079033bfadaf69bd42190ea71a2e8c0408ea3"
+  },
+  {
+   "nativeId": "neige_bord_06_b",
+   "kind": "model3d",
+   "name": "Neige – bord 06 B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_1aa49cd90103251a746215ee8e946d235000ee77e30049e9"
+  },
+  {
+   "nativeId": "neige_bord_06_c",
+   "kind": "model3d",
+   "name": "Neige – bord 06 C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_6ec796bdcdea97442a21e8cd85488cb8194a07c032d91f8b"
+  },
+  {
+   "nativeId": "neige_bord_07",
+   "kind": "model3d",
+   "name": "Neige – bord 07",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_337d025b2f666dd4d9a70f64b3254a4a6274480cb2f8e22d"
+  },
+  {
+   "nativeId": "neige_bord_08",
+   "kind": "model3d",
+   "name": "Neige – bord 08",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_244221b9374160d56f5859e1f05447ea9e29333d769d5193"
+  },
+  {
+   "nativeId": "neige_bord_09",
+   "kind": "model3d",
+   "name": "Neige – bord 09",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_c4873f2ea0aca491f18301b9e13d135d0897cb19767e2a86"
+  },
+  {
+   "nativeId": "neige_bord_09_b",
+   "kind": "model3d",
+   "name": "Neige – bord 09 B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_831468ea25e8cb6d97937d9dd78ec2d0cf011cbf04cd5c75"
+  },
+  {
+   "nativeId": "neige_bord_09_c",
+   "kind": "model3d",
+   "name": "Neige – bord 09 C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_d13d1ccf2ccd1a422af1d16b59a48ab2c8180b00799db3a9"
+  },
+  {
+   "nativeId": "neige_bord_10",
+   "kind": "model3d",
+   "name": "Neige – bord 10",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_36874738ea425d8180e31c9c7dc76de31d481398f98e4616"
+  },
+  {
+   "nativeId": "neige_bord_11",
+   "kind": "model3d",
+   "name": "Neige – bord 11",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_24575e550cc6ef648a2d4bdec611a2378ebb94247c2eff57"
+  },
+  {
+   "nativeId": "neige_bord_12",
+   "kind": "model3d",
+   "name": "Neige – bord 12",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_a9890a4877f1c9110758c8f0108552ebe1c9ba9a4e40f2c5"
+  },
+  {
+   "nativeId": "neige_bord_12_b",
+   "kind": "model3d",
+   "name": "Neige – bord 12 B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_5abb2dd6c962fa83845c4f75ae07f08ad9ff28123ca41d8d"
+  },
+  {
+   "nativeId": "neige_bord_12_c",
+   "kind": "model3d",
+   "name": "Neige – bord 12 C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_857d1963da986dddbbd95278ad1e24074c5ddc7c7f00fe46"
+  },
+  {
+   "nativeId": "neige_bord_13",
+   "kind": "model3d",
+   "name": "Neige – bord 13",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_0ee201f3c322adc983d1d10cc3bfefa54f818dbc3d7a1244"
+  },
+  {
+   "nativeId": "neige_bord_14",
+   "kind": "model3d",
+   "name": "Neige – bord 14",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_444bb0fecd4d86a85b452cf3454ed65e9b7771a1a333e396"
+  },
+  {
+   "nativeId": "neige_pleine_a",
+   "kind": "model3d",
+   "name": "Neige – pleine A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_d8e3a50e452c1450f8878fafef158e9c2c68455a7c6dfd82"
+  },
+  {
+   "nativeId": "neige_pleine_b",
+   "kind": "model3d",
+   "name": "Neige – pleine B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_71748da9f4ec4fcfc499f9961c689788b1b48f056bda65fe"
+  },
+  {
+   "nativeId": "neige_pleine_c",
+   "kind": "model3d",
+   "name": "Neige – pleine C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_4d239d4ccd46f72383c00fb81d17811ad80cfd2e2b493ada"
+  },
+  {
+   "nativeId": "neige_pleine_d",
+   "kind": "model3d",
+   "name": "Neige – pleine D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 2 triangles.",
+   "id": "rp_b3519b22db593f9403133a6573ff4c719a77921baa706cc8"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_rentrant",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 72 triangles.",
+   "id": "rp_dad1104e84e64835f67726a00751c00ef0d7edd8e6bb0589"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_saillant",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 123 triangles.",
+   "id": "rp_c1772409de862ecab8649f79771e9ae7c97521ef73439dd7"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_a",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_0c5935ae49b71337aa9afd555d060e421427b362562c4adc"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_b",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_b47862ee827dd6220f36e061a240786aacef13363cda0192"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_c",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 129 triangles.",
+   "id": "rp_d7c52a8eeb6e0d175a3632fa1ca6a3e7a69139f3d244bd09"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_d",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_af31b99f247196a2d4a8746fea1a6cb9fc5b34ccec77d9c3"
+  },
+  {
+   "nativeId": "falaise_grotte_haute_e",
+   "kind": "model3d",
+   "name": "Paroi de grotte haute – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 108 triangles.",
+   "id": "rp_a978122bdad3c2f71da42932a8d1617aa1dd2b059cb97149"
+  },
+  {
+   "nativeId": "falaise_grotte_rentrant",
+   "kind": "model3d",
+   "name": "Paroi de grotte – angle rentrant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 56 triangles.",
+   "id": "rp_3084e08833d8f18d5ef44f82e15531ae71fdc58e22dc934f"
+  },
+  {
+   "nativeId": "falaise_grotte_saillant",
+   "kind": "model3d",
+   "name": "Paroi de grotte – angle saillant",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 95 triangles.",
+   "id": "rp_ce6834d9a8a0367a3f8b8f95a5740aad20130a2d2222e883"
+  },
+  {
+   "nativeId": "falaise_grotte_a",
+   "kind": "model3d",
+   "name": "Paroi de grotte – morceau A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_520eb17dfff60e9227598d27cfe28ae7126c21f9b2a1da07"
+  },
+  {
+   "nativeId": "falaise_grotte_b",
+   "kind": "model3d",
+   "name": "Paroi de grotte – morceau B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_df9b89f6e54aaec11e8ec6b3015ef5a7b08e4024e019debc"
+  },
+  {
+   "nativeId": "falaise_grotte_c",
+   "kind": "model3d",
+   "name": "Paroi de grotte – morceau C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 109 triangles.",
+   "id": "rp_d287d7df92978f0ebd2399dcc72d556990f7c51cec35c8b6"
+  },
+  {
+   "nativeId": "falaise_grotte_d",
+   "kind": "model3d",
+   "name": "Paroi de grotte – morceau D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_479810d0f5df53a469abd25c4f5bb9bb201988c3c34059f6"
+  },
+  {
+   "nativeId": "falaise_grotte_e",
+   "kind": "model3d",
+   "name": "Paroi de grotte – morceau E",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 84 triangles.",
+   "id": "rp_d6ed6e7758a13d5721d09c9c28bb485ec520f9cb4a5b9a8f"
+  },
+  {
+   "nativeId": "ponton_bout_e",
+   "kind": "model3d",
+   "name": "Ponton – bout vers est",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 394 triangles.",
+   "id": "rp_9cd3bfc6bf3e01cdf34b459fc4c34b01e4251d37a49925e3"
+  },
+  {
+   "nativeId": "ponton_bout_n",
+   "kind": "model3d",
+   "name": "Ponton – bout vers nord",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 394 triangles.",
+   "id": "rp_9245cdb0f9f6f0b62e09e0a9965ec09feb3e60900485b3e6"
+  },
+  {
+   "nativeId": "ponton_bout_o",
+   "kind": "model3d",
+   "name": "Ponton – bout vers ouest",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 394 triangles.",
+   "id": "rp_a0d1d8d008d16764d24c7caad454e2b40df1226fb28caa85"
+  },
+  {
+   "nativeId": "ponton_bout_s",
+   "kind": "model3d",
+   "name": "Ponton – bout vers sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 394 triangles.",
+   "id": "rp_ac3f627bd52315eb9cdb94b8aed58d1ea23f492c30a1994c"
+  },
+  {
+   "nativeId": "ponton_coin_en",
+   "kind": "model3d",
+   "name": "Ponton – coin est et nord",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 354 triangles.",
+   "id": "rp_7e3358921b9ca1265c7aed74ff35d61ab37f629645490d76"
+  },
+  {
+   "nativeId": "ponton_coin_es",
+   "kind": "model3d",
+   "name": "Ponton – coin est et sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 354 triangles.",
+   "id": "rp_310e7f38a047fdbebaf2760a634ae4448c6278e74f2b578d"
+  },
+  {
+   "nativeId": "ponton_coin_no",
+   "kind": "model3d",
+   "name": "Ponton – coin nord et ouest",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 666 triangles.",
+   "id": "rp_a76446aaa21399ebb145341ba1de27e5647a417f0cb80c9c"
+  },
+  {
+   "nativeId": "ponton_coin_os",
+   "kind": "model3d",
+   "name": "Ponton – coin ouest et sud",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 354 triangles.",
+   "id": "rp_2fccacfdf876968c9fae61e7fe11a70403d9e43a85a46231"
+  },
+  {
+   "nativeId": "ponton_eo_a",
+   "kind": "model3d",
+   "name": "Ponton – est-ouest A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 386 triangles.",
+   "id": "rp_7446b8c6f166ccff7eb44a04dec96ecef3be22bd64abe29b"
+  },
+  {
+   "nativeId": "ponton_eo_b",
+   "kind": "model3d",
+   "name": "Ponton – est-ouest B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 346 triangles.",
+   "id": "rp_e5cce82f7c4637b98dae95a3236433a8cc52bf28c7a1de43"
+  },
+  {
+   "nativeId": "ponton_eo_c",
+   "kind": "model3d",
+   "name": "Ponton – est-ouest C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 386 triangles.",
+   "id": "rp_1630404ba33b18b5ff1e613e3d0967a5261f864363204f6a"
+  },
+  {
+   "nativeId": "ponton_eo_d",
+   "kind": "model3d",
+   "name": "Ponton – est-ouest D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 346 triangles.",
+   "id": "rp_95bf94517929556ffae24fb3214fd69a7f02dc2886ec4dc6"
+  },
+  {
+   "nativeId": "ponton_ns_a",
+   "kind": "model3d",
+   "name": "Ponton – nord-sud A",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 386 triangles.",
+   "id": "rp_1fab201433bbde3427bd59cfe8d719aa31bdd11b1f201d2e"
+  },
+  {
+   "nativeId": "ponton_ns_b",
+   "kind": "model3d",
+   "name": "Ponton – nord-sud B",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 346 triangles.",
+   "id": "rp_07905f2340351bc3df9dad31342cb0675ba63f8f2c5bcd14"
+  },
+  {
+   "nativeId": "ponton_ns_c",
+   "kind": "model3d",
+   "name": "Ponton – nord-sud C",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 386 triangles.",
+   "id": "rp_700d3bca6420926a5b3dd5ef8ed5ee6d9694d721c543a231"
+  },
+  {
+   "nativeId": "ponton_ns_d",
+   "kind": "model3d",
+   "name": "Ponton – nord-sud D",
+   "familyPath": [
+    "Pièces des pinceaux"
+   ],
+   "context": "unspecified",
+   "role": "component",
+   "description": "Modèle 3D, 346 triangles.",
+   "id": "rp_c4d64abee1d4ea384ba5eda2ab85c556046aa8d95df3812a"
+  },
+  {
+   "nativeId": "bonhomme_neige",
+   "kind": "model3d",
+   "name": "Bonhomme de neige",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 597 triangles.",
+   "id": "rp_0aaf3c41fcbe5a453f7c21f4e76698fe07552789d75bb314"
+  },
+  {
+   "nativeId": "cailloux",
+   "kind": "model3d",
+   "name": "Cailloux",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 224 triangles.",
+   "id": "rp_b1bf8f4de8f23fa899161b41330438990c87cb007e5e9b8d"
+  },
+  {
+   "nativeId": "cailloux_enneiges",
+   "kind": "model3d",
+   "name": "Cailloux enneigés",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1316 triangles.",
+   "id": "rp_e74b9265eadb8f64553dd3333a8256f2629521b092357172"
+  },
+  {
+   "nativeId": "rocher_grand",
+   "kind": "model3d",
+   "name": "Grand rocher",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 126 triangles.",
+   "id": "rp_bad445ecad58e7262869b7e2aa9de979a75d5d37fbcb1eea"
+  },
+  {
+   "nativeId": "rocher_grand_enneige",
+   "kind": "model3d",
+   "name": "Grand rocher enneigé",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 1478 triangles.",
+   "id": "rp_0cc3076964d59fa244c390ea85abb2354f36f84e7b1a13ad"
+  },
+  {
+   "nativeId": "neige_miettes",
+   "kind": "model3d",
+   "name": "Neige – miettes",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_747c1079f7b4dc99f637de56262fdb5db4854f0c3460019f"
+  },
+  {
+   "nativeId": "neige_plaque_ronde",
+   "kind": "model3d",
+   "name": "Neige – petite plaque",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_c6ad2c81d654e7c2b6e2b00c5ec64432a96a7dba78dacfae"
+  },
+  {
+   "nativeId": "neige_plaque_longue",
+   "kind": "model3d",
+   "name": "Neige – plaque longue",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 8 triangles.",
+   "id": "rp_bf2d670ca4d7935d886a100fc0b674349a073d5fa23f33e6"
+  },
+  {
+   "nativeId": "rocher_moyen",
+   "kind": "model3d",
+   "name": "Rocher",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 98 triangles.",
+   "id": "rp_93e6a0aca06d4c51c2fbb292c87a04f1314891ede924de91"
+  },
+  {
+   "nativeId": "rocher_cote",
+   "kind": "model3d",
+   "name": "Rocher de la côte",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 86 triangles.",
+   "id": "rp_3bdc99e9b7e68a2578c30e2326dcdbf7190adc864a2e96b1"
+  },
+  {
+   "nativeId": "rocher_moyen_enneige",
+   "kind": "model3d",
+   "name": "Rocher enneigé",
+   "familyPath": [
+    "Rochers et neige"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Modèle 3D, 946 triangles.",
+   "id": "rp_7544d8693e787300bf7aca0ae6a51bfc025fb0be432c960b"
+  },
+  {
+   "nativeId": "gravats-grotte",
+   "kind": "smartTilePreset",
+   "name": "Gravats de grotte",
+   "familyPath": [
+    "Sols de grotte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_3928090041164006690635730ca460fcf6f7ad92793583f3"
+  },
+  {
+   "nativeId": "sol-caverne",
+   "kind": "smartTilePreset",
+   "name": "Sol de caverne",
+   "familyPath": [
+    "Sols de grotte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_c712dfde348ea5ee6614fa886d3febbfb6abf756e27f068b"
+  },
+  {
+   "nativeId": "sol-grotte",
+   "kind": "smartTilePreset",
+   "name": "Sol de grotte",
+   "familyPath": [
+    "Sols de grotte"
+   ],
+   "context": "exterior",
+   "role": "standard",
+   "description": "Pinceau de sol : les bords se raccordent tout seuls.",
+   "id": "rp_5c2a9481f9d2617ccffd649e4708d229a21184468ad81e90"
+  }
+ ]
+}
