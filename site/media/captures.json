@@ -1,33 +1,33 @@
 [
   {
     "file": "aow-lycee.webp",
-    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "98423b1d9431c8275d01d367ed06213ca837d356da84b7099539d23a93968114"
+    "sha256": "4d478449bfe6fb9411d83fc4f0d42525913d1f3d0585a43edc8f9b0ff0dd23fa"
   },
   {
     "file": "aow-place.webp",
-    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "bb267495675fb3d2a6712206956644212e5fbcc9ff2c164caf997268772f8a07"
+    "sha256": "99e9071f55ebc1d5265ca686279d5886adb8f7a6259037d1165d4bfefe80dc9b"
   },
   {
     "file": "aow-quartier.webp",
-    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "0c9ca0aba47247309121e7435716560638f25c3b0a8e26c61a1d03dc4660306c"
+    "sha256": "b186b00d2c2a86d8e135814ecdbcdfd12b373a754ab15437c9030b556e8fb472"
   },
   {
     "file": "aow-rue.webp",
-    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "5d27bfcef75778b3ba4899eabaa5fdfdfe3eb355587b4280fde98d62cee31066"
+    "sha256": "f3dc68c4aef6a976d751cb37476968788e6a88abe08b2b80d6da03ab827a2265"
   },
   {
     "file": "aow-tatami.webp",
-    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
     "context": "Prologue du jeu, sans retouche.",
-    "sha256": "5a759677c397527ac05c099c769ff0eb49b2113fe430633a6c21610a48435da6"
+    "sha256": "cd7ee6d217dbdac427a70ce041f62c21c48887d2175be02024b0f6817e0fcea3"
   },
   {
     "file": "contrees-ferme.webp",
@@ -97,9 +97,9 @@
   },
   {
     "file": "partage.jpg",
-    "source": "An Other World, image du moteur Avelune, 24 décembre 2026",
+    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
     "context": "Recadrage de l’image d’accueil pour les partages.",
-    "sha256": "5dccbc8ee5348dc01a898b1b3121911e76cdb73b87f06d53aee596aa31acb9ae"
+    "sha256": "24d857807c00894970b12fc9d61219215eebe2baa5ce3841e59b0e108740776d"
   },
   {
     "file": "relais-balise.webp",
