@@ -19,6 +19,7 @@
   <link rel="preload" href="site/media/aow-quartier.webp" as="image">
   <link rel="stylesheet" href="site/dark.css">
   <link rel="stylesheet" href="site/landing.css">
+  <link rel="stylesheet" href="site/demos.css">
   <script type="module" src="site/landing.js"></script>
 </head>
 <body class="landing-page">
@@ -113,6 +114,7 @@
         </div>
       </div>
       <p class="small" data-i18n="try.note">Démo simplifiée, qui tourne dans votre navigateur avec de vrais décors du paquet Contrées d’Avelune. Le Studio, lui, va beaucoup plus loin.</p>
+      <p class="then"><span data-i18n="try.then">Une fois la carte prête :</span> <a href="#scene" data-i18n="try.toScene">écrivez son histoire</a> <a href="#cinematique" data-i18n="try.toFilm">tournez une cinématique</a></p>
     </section>
 
     <section class="intro" id="jeux" aria-labelledby="jeux-titre">
@@ -216,24 +218,48 @@
           <p data-i18n="f.story.text">Une scène est un graphe : on relie dialogues, choix, déplacements et combats. La trame range le tout en chapitres et alimente le journal du joueur.</p>
           <ul><li data-i18n="f.story.1">Dialogues à choix, en plusieurs langues</li><li data-i18n="f.story.2">Cinématiques et quêtes annexes</li><li data-i18n="f.story.3">Un monde qui se souvient des décisions</li></ul>
         </div>
-        <div class="story-demo">
-          <div class="story-screen" data-look="wood">
-            <img src="site/media/relais-pont.webp" data-alt="alt.combat" alt="Un combat au tour par tour de profil, sur un pont de pierre." width="603" height="520" loading="lazy">
-            <div class="story-bars" hidden>
-              <label><span data-i18n="story.foes">Sentinelles</span><meter data-bar="foes" min="0" max="1" low="0.35" optimum="1" value="1"></meter></label>
-              <label><span data-i18n="story.party">Soline et Nils</span><meter data-bar="party" min="0" max="1" low="0.35" optimum="1" value="1"></meter></label>
-            </div>
-            <span class="story-damage" aria-hidden="true"></span>
-            <div class="story-box"><strong class="story-speaker" hidden></strong><p class="story-words" aria-live="polite">Deux sentinelles gardent le pont. À vous de décider de la suite.</p><div class="story-actions"></div></div>
+        <div class="scene-demo demo" id="scene">
+          <div class="demo-bar">
+            <strong data-i18n="scene.title">Éditeur de scènes</strong>
+            <button type="button" data-scene="example" data-i18n="scene.example">La poule en colère</button>
+            <button type="button" data-scene="blank" data-i18n="scene.blank">Page blanche</button>
+            <button type="button" data-scene="undo" disabled data-i18n="scene.undo">Annuler</button>
+            <button type="button" class="go" data-scene="play" disabled>Jouer la scène</button>
           </div>
-          <div class="story-side">
-            <div class="story-graph" tabindex="0" role="group" data-label="story.graph" aria-label="Graphe de la scène"><svg viewBox="0 0 1220 350" aria-hidden="true"></svg></div>
-            <div class="story-foot">
-              <div role="group" aria-labelledby="story-style"><span id="story-style" data-i18n="story.style">Style des dialogues</span><button type="button" data-style="wood" aria-pressed="true" data-i18n="style.wood">Bois doré</button><button type="button" data-style="night" aria-pressed="false" data-i18n="style.night">Minuit</button><button type="button" data-style="paper" aria-pressed="false" data-i18n="style.paper">Parchemin</button></div>
-              <p><span data-i18n="story.note">Le graphe est celui de la démo Le Relais des brumes. Répliques et combat sont simplifiés pour cette page.</span></p>
-              <figure><button type="button" data-zoom><img src="site/media/studio-histoire.webp" data-alt="alt.studio-histoire" alt="Le graphe d’une scène dans le Studio." width="1790" height="800" loading="lazy"></button><figcaption data-i18n="story.real">Voir ce graphe dans le Studio</figcaption></figure>
-            </div>
+          <div class="graph" tabindex="0" role="group" data-label="scene.canvas" aria-label="Graphe de la scène. Chaque étape s’atteint avec la touche Tab. Les flèches la déplacent, Suppr l’efface.">
+            <div class="graph-plane"><svg aria-hidden="true"></svg></div>
+            <p class="graph-notice" role="status" hidden></p>
+            <div class="graph-zoom"><button type="button" data-zoom-by="out" data-label="scene.zoomOut" aria-label="Réduire">−</button><button type="button" data-zoom-by="fit" data-i18n="scene.fit">Tout afficher</button><button type="button" data-zoom-by="in" data-label="scene.zoomIn" aria-label="Agrandir">+</button></div>
           </div>
+          <div class="demo-view" data-look="wood"></div>
+          <div class="demo-inspector"></div>
+          <div class="demo-foot">
+            <div><h4 data-i18n="scene.checks">Vérification</h4><div class="scene-checks"></div></div>
+            <div><h4 data-i18n="scene.facts">Ce que le jeu retient</h4><div class="scene-facts" role="status"></div></div>
+            <div role="group" aria-labelledby="story-style"><h4 id="story-style" data-i18n="story.style">Style des dialogues</h4><button type="button" data-look-name="wood" aria-pressed="true" data-i18n="style.wood">Bois doré</button><button type="button" data-look-name="night" aria-pressed="false" data-i18n="style.night">Minuit</button><button type="button" data-look-name="paper" aria-pressed="false" data-i18n="style.paper">Parchemin</button></div>
+            <figure><button type="button" data-zoom><img src="site/media/studio-histoire.webp" data-alt="alt.studio-histoire" alt="Le graphe d’une scène dans le Studio." width="1790" height="800" loading="lazy"></button><figcaption data-i18n="story.real">Voir l’éditeur de scènes dans le Studio</figcaption></figure>
+          </div>
+          <p class="demo-note" data-i18n="scene.note">La scène se joue dans la clairière que vous avez peinte plus haut. Le vrai éditeur a bien d’autres étapes : boutiques, créatures, badges, voyages…</p>
+        </div>
+      </article>
+      <article class="story">
+        <div>
+          <h3 data-i18n="f.film.title">Réalisez les cinématiques</h3>
+          <p data-i18n="f.film.text">Caméra, personnages, dialogues, lumière : chaque action est un bloc sur une ligne de temps. On le déplace, on l’étire, on lance la lecture.</p>
+          <ul><li data-i18n="f.film.1">Mouvements de caméra et gros plans</li><li data-i18n="f.film.2">Des acteurs qui marchent, sautent et réagissent</li><li data-i18n="f.film.3">Fondus, secousses et lumière qui change en pleine scène</li></ul>
+        </div>
+        <div class="film-demo demo" id="cinematique">
+          <div class="demo-bar">
+            <strong data-i18n="film.title">Studio de cinématique</strong>
+            <div role="group" data-label="film.presets" aria-label="Déjà prêtes"><button type="button" data-preset="arrival" aria-pressed="false" data-i18n="preset.arrival">Arrivée au village</button><button type="button" data-preset="news" aria-pressed="false" data-i18n="preset.news">Mauvaise nouvelle</button><button type="button" data-preset="quake" aria-pressed="false" data-i18n="preset.quake">Tremblement de terre</button></div>
+            <button type="button" data-film="clear" data-i18n="film.clear">Tout vider</button>
+            <button type="button" data-film="undo" disabled data-i18n="scene.undo">Annuler</button>
+          </div>
+          <div class="demo-view"></div>
+          <div class="demo-inspector"></div>
+          <div class="film-transport"><button type="button" data-film="rewind" data-label="film.rewind" aria-label="Revenir au début"><i></i></button><button type="button" class="go" data-film="play" disabled>Lecture</button><span class="film-clock"></span><p data-i18n="film.hint">Glissez un bloc pour changer son tour, tirez son bord droit pour l’étirer. La suite s’adapte toute seule.</p></div>
+          <div class="film-time"><ul class="film-lanes" aria-hidden="true"></ul><div class="film-scroll"><div class="film-track" role="group" data-label="film.track" aria-label="Ligne de temps"></div></div></div>
+          <div class="film-palette" role="group" data-label="film.add" aria-label="Ajouter une étape"></div>
         </div>
       </article>
       <article data-explore>

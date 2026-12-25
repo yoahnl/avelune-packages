@@ -3,6 +3,7 @@ import { createGround, GRASS, PATH, WATER } from './try-ground.js';
 import { COLUMNS, DECOR, ELDER, FIRST_ROAD, POND, ROWS, STARTING_DECOR } from './try-map.js';
 import { loadGround, loadModels } from './try-models.js';
 import { createWalk, isWalkKey } from './try-walk.js';
+import { createStage } from './try-stage.js';
 import { createWorld, MARGIN } from './try-world.js';
 
 const stage = document.querySelector('.try-stage');
@@ -140,7 +141,7 @@ async function begin() {
   };
 
   canvas.addEventListener('pointerdown', event => {
-    if (event.button) return;
+    if (event.button || lent()) return;
     canvas.focus({ preventScroll: true, focusVisible: false });
     finishRoad();
     if (walk.walking) {
@@ -160,7 +161,7 @@ async function begin() {
     showCursor();
   });
   canvas.addEventListener('pointermove', event => {
-    if (walk.walking || (event.pointerType === 'touch' && !painting)) return;
+    if (lent() || walk.walking || (event.pointerType === 'touch' && !painting)) return;
     const next = cellFrom(event);
     if (!next) return;
     cell = next;
@@ -187,6 +188,7 @@ async function begin() {
   canvas.addEventListener('pointerleave', () => { if (!painting) world.point(null); });
 
   canvas.addEventListener('keydown', event => {
+    if (lent()) return;
     if (walk.walking) {
       if (isWalkKey(event.code)) { walk.press(event.code); event.preventDefault(); }
       if (['Space', 'Enter', 'KeyE'].includes(event.code) && walk.near && dialogue.hidden) { openDialogue(); event.preventDefault(); }
@@ -237,7 +239,7 @@ async function begin() {
   function frameView() {
     const narrow = canvas.clientWidth < 640;
     if (walk.walking) Object.assign(world.view, { width: narrow ? 8.5 : 14, pitch: 42 });
-    else Object.assign(world.view, { x: narrow ? 11 : COLUMNS / 2, y: 0, z: ROWS / 2 + (narrow ? 0.2 : 0.4), width: narrow ? 12.5 : 22.5, pitch: 50 });
+    else Object.assign(world.view, { yaw: 0, x: narrow ? 11 : COLUMNS / 2, y: 0, z: ROWS / 2 + (narrow ? 0.2 : 0.4), width: narrow ? 12.5 : 22.5, pitch: 50 });
   }
 
   function toggleTest() {
@@ -296,11 +298,39 @@ async function begin() {
     if (!dialogue.hidden) showLine(spoken.key, spoken.choices);
   });
 
-  new ResizeObserver(() => { world.resize(); frameView(); }).observe(canvas.parentElement);
-  world.resize();
-  frameView();
-  if (state.calm) { world.jump(); finishRoad(); }
-  world.paint();
+  let settled = false;
+  const own = {
+    resize: frameView,
+    enter() {
+      canvas.tabIndex = 0;
+      canvas.setAttribute('role', 'application');
+      frameView();
+      if (settled || state.calm) world.jump();
+      settled = true;
+    },
+    leave() {
+      if (walk.walking) toggleTest();
+      finishRoad();
+      painting = null;
+      world.point(null);
+      canvas.tabIndex = -1;
+      canvas.setAttribute('role', 'presentation');
+    },
+    update(step, time) {
+      arrival += step;
+      if (automatic && arrival > 1.1) {
+        const count = Math.min(FIRST_ROAD.length, Math.floor((arrival - 1.1) * 17));
+        let changed = false;
+        for (const [x, z] of FIRST_ROAD.slice(0, count)) changed = ground.set(x, z, PATH) || changed;
+        if (changed) world.paint();
+        if (count === FIRST_ROAD.length) automatic = false;
+      }
+      state.hour += (state.goalHour - state.hour) * (state.calm ? 1 : 1 - Math.exp(-step * 5));
+      walk.update(step, time);
+      talkButton.hidden = !walk.near || !dialogue.hidden;
+      return state;
+    }
+  };
 
   let last = 0;
   let running = false;
@@ -310,18 +340,7 @@ async function begin() {
     const time = now / 1000;
     const step = Math.min(0.05, last ? time - last : 0.016);
     last = time;
-    arrival += step;
-    if (automatic && arrival > 1.1) {
-      const count = Math.min(FIRST_ROAD.length, Math.floor((arrival - 1.1) * 17));
-      let changed = false;
-      for (const [x, z] of FIRST_ROAD.slice(0, count)) changed = ground.set(x, z, PATH) || changed;
-      if (changed) world.paint();
-      if (count === FIRST_ROAD.length) automatic = false;
-    }
-    state.hour += (state.goalHour - state.hour) * (state.calm ? 1 : 1 - Math.exp(-step * 5));
-    walk.update(step, time);
-    talkButton.hidden = !walk.near || !dialogue.hidden;
-    world.render(step, time, state);
+    world.render(step, time, theatre.driver.update(step, time));
     requestAnimationFrame(loop);
   }
   function run(visible) {
@@ -330,13 +349,21 @@ async function begin() {
     last = 0;
     if (visible) requestAnimationFrame(loop);
   }
-  new IntersectionObserver(([entry]) => run(entry.isIntersecting), { rootMargin: '80px' }).observe(stage);
+  const theatre = createStage({ canvas, world, start: () => run(true), stop: () => run(false) });
+  const lent = () => theatre.driver !== own;
+  const home = theatre.add(canvas.parentElement, own);
+  if (state.calm) finishRoad();
+  world.paint();
+  theatre.show(home);
   world.render(0.016, 0, state);
   stage.classList.add('ready');
   say('try.hintPaint');
+  const solid = (x, z) => !ground.inside(x, z) || ground.get(x, z) === WATER || Boolean(itemAt(x, z)?.actor.decor.solid);
+  return { world, theatre, walk, placed, solid, blocked, calm: () => state.calm };
 }
 
-begin().catch(error => {
+export const clearing = begin();
+clearing.catch(error => {
   console.error(error);
   stage.classList.add('failed');
   say('try.failed');

@@ -119,6 +119,7 @@ export function createWalk({ world, blocked, animals }) {
       held.clear();
       route = [];
     },
+    get elder() { return elder; },
     get near() { return near; },
     get walking() { return Boolean(hero); },
     update(step, time) {

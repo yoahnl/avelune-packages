@@ -1,7 +1,8 @@
 import english from './landing-en.js';
 import './motion.js';
 import './explore.js';
-import './story-demo.js';
+import { openFilm } from './film-demo.js';
+import { openScene } from './scene-demo.js';
 
 const all = selector => [...document.querySelectorAll(selector)];
 const texts = all('[data-i18n]').map(element => [element, element.dataset.i18n, element.textContent]);
@@ -60,13 +61,16 @@ for (const button of all('[data-zoom]')) {
 viewer.querySelector('button').addEventListener('click', () => viewer.close());
 viewer.addEventListener('click', event => { if (event.target === viewer) viewer.close(); });
 
-const stage = document.querySelector('.try-stage');
-const approach = new IntersectionObserver(([entry]) => {
-  if (!entry.isIntersecting) return;
-  approach.disconnect();
-  import('./try.js');
-}, { rootMargin: '700px' });
-approach.observe(stage);
+const openers = { 'try-stage': () => import('./try.js'), 'scene-demo': openScene, 'film-demo': openFilm };
+for (const [name, open] of Object.entries(openers)) {
+  const element = document.querySelector(`.${name}`);
+  const approach = new IntersectionObserver(([entry]) => {
+    if (!entry.isIntersecting) return;
+    approach.disconnect();
+    open().catch(() => element.classList.add('failed'));
+  }, { rootMargin: '700px' });
+  approach.observe(element);
+}
 
 const platform = navigator.userAgent;
 const system = /iPhone|iPad|Android/.test(platform) ? null : /Mac/.test(platform) ? 'mac' : /Windows/.test(platform) ? 'windows' : /Linux/.test(platform) ? 'linux' : null;

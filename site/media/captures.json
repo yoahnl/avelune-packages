@@ -114,12 +114,6 @@
     "sha256": "527ac84de09352c9bcb7024f9bb7ca528ffb066e5e2e0085124ff507b5113f9e"
   },
   {
-    "file": "relais-pont.webp",
-    "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
-    "context": "Recadrage de relais-combat.webp, sans les menus.",
-    "sha256": "02c3ccc1fa841aebaf0b083009b591f4bca6c44186e381b9ed52d86f018870a7"
-  },
-  {
     "file": "relais-rencontre.webp",
     "source": "Le Relais des brumes 0.1.2, parcours de test du Player",
     "context": "Démo jouée de bout en bout, sans retouche.",

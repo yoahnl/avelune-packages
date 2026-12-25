@@ -4,7 +4,7 @@ const header = document.querySelector('.top');
 const hero = document.querySelector('.hero');
 new IntersectionObserver(([entry]) => header.classList.toggle('afloat', !entry.isIntersecting), { rootMargin: '-90px 0px 0px' }).observe(hero);
 
-const revealed = document.querySelectorAll('.try-head, .intro, .game-text, .mosaic figure, .screens figure, .pair > div, .features article > div, .lens, .story-demo, .more dl > div, .library > div:first-child, .pieces img, .systems a');
+const revealed = document.querySelectorAll('.try-head, .intro, .game-text, .mosaic figure, .screens figure, .pair > div, .features article > div, .lens, .demo, .more dl > div, .library > div:first-child, .pieces img, .systems a');
 if (!calm.matches && 'IntersectionObserver' in window) {
   const watcher = new IntersectionObserver(entries => {
     const arriving = entries.filter(entry => entry.isIntersecting);

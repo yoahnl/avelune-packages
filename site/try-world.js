@@ -126,9 +126,11 @@ export function createWorld(canvas, ground) {
     if (shown) shown.root.visible = allowed;
   }
 
-  const view = { x: COLUMNS / 2, y: 0, z: ROWS / 2 + 0.4, width: 23, pitch: 50 };
+  const view = { x: COLUMNS / 2, y: 0, z: ROWS / 2 + 0.4, width: 23, pitch: 50, yaw: 0 };
   const eye = { ...view, width: 15, pitch: 20 };
   const aim = new Vector3();
+  const stand = new Vector3();
+  const effects = { shake: 0, clearing: false };
 
   function frameCamera(step) {
     const ease = step === Infinity ? 1 : 1 - Math.exp(-step * 3.4);
@@ -136,10 +138,28 @@ export function createWorld(canvas, ground) {
     const half = Math.tan((camera.fov * Math.PI) / 360) * camera.aspect;
     const distance = eye.width / 2 / half;
     const pitch = (eye.pitch * Math.PI) / 180;
+    const reach = Math.cos(pitch) * distance;
     aim.set(eye.x, eye.y, eye.z);
-    camera.position.set(eye.x, eye.y + Math.sin(pitch) * distance, eye.z + Math.cos(pitch) * distance);
+    camera.position.set(eye.x + Math.sin(eye.yaw) * reach, eye.y + Math.sin(pitch) * distance, eye.z + Math.cos(eye.yaw) * reach);
     camera.lookAt(aim);
     return distance;
+  }
+
+  function clearSight() {
+    const dx = aim.x - camera.position.x;
+    const dz = aim.z - camera.position.z;
+    const reach = Math.hypot(dx, dz);
+    for (const actor of actors) {
+      if (actor.lead) continue;
+      const { decor } = actor;
+      const x = actor.root.position.x - camera.position.x;
+      const z = actor.root.position.z - camera.position.z;
+      const ahead = (x * dx + z * dz) / reach;
+      const aside = Math.abs(x * dz - z * dx) / reach;
+      const size = Math.max(decor.wide, decor.deep) / 2;
+      const height = camera.position.y + (aim.y - camera.position.y) * (ahead / reach);
+      actor.root.visible = !actor.away && !(effects.clearing && ahead < reach - 0.8 - size * 0.6 && aside < size + 1.6 + (eye.width / 2) * Math.max(0, ahead / reach) && height < size + 4.2);
+    }
   }
 
   const ray = new Raycaster();
@@ -174,6 +194,8 @@ export function createWorld(canvas, ground) {
     });
   }
 
+  function redraw() { renderer.render(scene, camera); }
+
   let frame = 0;
   let clock = 0;
   function render(step, time, state) {
@@ -185,6 +207,11 @@ export function createWorld(canvas, ground) {
       pond.texture.needsUpdate = true;
     }
     const distance = frameCamera(step);
+    clearSight();
+    if (effects.shake && !state.calm) {
+      stand.set(Math.sin(time * 71), Math.sin(time * 89 + 1), Math.sin(time * 63 + 2)).multiplyScalar(effects.shake * eye.width * 0.007);
+      camera.position.add(stand);
+    }
     const direction = paintSky({ sun, hemisphere, scene }, state.hour, state.weather, distance);
     sun.position.set(...direction).multiplyScalar(38).add(sun.target.position);
     for (const actor of settling) {
@@ -193,14 +220,14 @@ export function createWorld(canvas, ground) {
       actor.root.scale.setScalar(1 + Math.sin(t * Math.PI * 2.4) * 0.16 * (1 - t));
       if (t === 1) { actor.root.scale.setScalar(1); settling.delete(actor); }
     }
-    for (const actor of actors) actor.mixer?.update(state.calm && !actor.moving ? 0 : step);
+    for (const actor of actors) if (!actor.held) actor.mixer?.update(state.calm && !actor.moving ? 0 : step);
     shine(darkness(state.hour), state.calm ? 0 : time);
     weather.update(state.calm ? 'none' : state.weather, step, time, aim);
-    renderer.render(scene, camera);
+    redraw();
   }
 
   return {
-    view, spawn, remove, drop, point, pickGround, resize, render, camera,
+    view, effects, redraw, spawn, remove, drop, point, pickGround, resize, render, camera,
     jump: () => frameCamera(Infinity),
     paint() { ground.draw(); land.texture.needsUpdate = pond.texture.needsUpdate = true; }
   };
