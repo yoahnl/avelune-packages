@@ -1,6 +1,7 @@
 import { cp, mkdir, rm, readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join, relative } from 'node:path';
+import { versionSite } from './version-site.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const output = join(root, 'dist');
@@ -21,4 +22,5 @@ for (const entry of ['index.html', 'ressources.html', 'site', 'packages', 'catal
     return !/\.(aveluneassets|zip)$/.test(source) && !source.endsWith('.DS_Store') && !source.endsWith('.receipt.json');
   } });
 }
-console.log('Site statique préparé dans dist/. Aucun cache, source de travail ou package binaire inclus.');
+const version = await versionSite(output, ['index.html', 'ressources.html']);
+console.log('Site statique préparé dans dist/. Aucun cache, source de travail ou package binaire inclus. Version du code : ' + version + '.');

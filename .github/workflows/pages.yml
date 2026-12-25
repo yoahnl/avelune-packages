@@ -8,6 +8,7 @@ on:
       - site/**
       - scripts/build-site.mjs
       - scripts/check-site.mjs
+      - scripts/version-site.mjs
       - packages/**
       - catalogue.json
       - package.json
