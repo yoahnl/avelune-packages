@@ -1,0 +1,45 @@
+services:
+  site:
+    build:
+      context: .
+      args:
+        SITE_ORIGIN: "${SITE_ORIGIN:-https://avelune.yoahn.me}"
+      dockerfile_inline: |
+        FROM node:24-alpine AS build
+        WORKDIR /app
+        COPY package.json catalogue.json index.html ressources.html ./
+        COPY scripts/ scripts/
+        COPY site/ site/
+        COPY packages/ packages/
+        RUN node scripts/check-site.mjs && node scripts/build-site.mjs
+        ARG SITE_ORIGIN
+        RUN node --input-type=module <<'JS'
+        import { readFile, writeFile } from 'node:fs/promises';
+        const origin = new URL(process.env.SITE_ORIGIN);
+        if (origin.protocol !== 'https:') throw new Error('SITE_ORIGIN doit utiliser HTTPS');
+        for (const page of ['dist/index.html', 'dist/ressources.html']) {
+          const content = await readFile(page, 'utf8');
+          await writeFile(page, content.replaceAll('https://yoahnl.github.io/avelune-packages/', origin.origin + '/'));
+        }
+        JS
+        FROM caddy:2-alpine
+        COPY --from=build /app/dist/ /srv/
+        COPY <<'CADDY' /etc/caddy/Caddyfile
+        :8080 {
+          root * /srv
+          encode zstd gzip
+          header X-Content-Type-Options nosniff
+          @insecure header_regexp CF-Visitor `"http"`
+          redir @insecure https://{host}{uri} 308
+          file_server
+        }
+        CADDY
+        EXPOSE 8080
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "wget", "-q", "--spider", "http://127.0.0.1:8080/"]
+      interval: 15s
+      start_period: 12s
+      start_interval: 2s
+      timeout: 5s
+      retries: 3
