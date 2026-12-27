@@ -3,7 +3,7 @@ import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const output = fileURLToPath(new URL('../dist/', import.meta.url));
-const origin = 'https://avelune.yoahn.me/';
+const origin = 'https://avelune-studio.app/';
 const files = await readdir(output, { recursive: true });
 
 for (const file of files.filter(name => name.endsWith('.html'))) {

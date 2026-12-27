@@ -3,7 +3,7 @@ services:
     build:
       context: .
       args:
-        SITE_ORIGIN: "${SITE_ORIGIN:-https://avelune.yoahn.me}"
+        SITE_ORIGIN: "${SITE_ORIGIN:-https://avelune-studio.app}"
       dockerfile_inline: |
         FROM node:24-alpine AS build
         WORKDIR /app
@@ -29,8 +29,10 @@ services:
           root * /srv
           encode zstd gzip
           header X-Content-Type-Options nosniff
+          @aliases host avelune.yoahn.me www.avelune-studio.app
+          redir @aliases https://avelune-studio.app{uri} 308
           @insecure header_regexp CF-Visitor `"http"`
-          redir @insecure https://{host}{uri} 308
+          redir @insecure https://avelune-studio.app{uri} 308
           file_server
         }
         CADDY
