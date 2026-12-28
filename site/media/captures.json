@@ -1,35 +1,5 @@
 [
   {
-    "file": "aow-lycee.webp",
-    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
-    "context": "Prologue du jeu, sans retouche.",
-    "sha256": "4d478449bfe6fb9411d83fc4f0d42525913d1f3d0585a43edc8f9b0ff0dd23fa"
-  },
-  {
-    "file": "aow-place.webp",
-    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
-    "context": "Prologue du jeu, sans retouche.",
-    "sha256": "99e9071f55ebc1d5265ca686279d5886adb8f7a6259037d1165d4bfefe80dc9b"
-  },
-  {
-    "file": "aow-quartier.webp",
-    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
-    "context": "Prologue du jeu, sans retouche.",
-    "sha256": "b186b00d2c2a86d8e135814ecdbcdfd12b373a754ab15437c9030b556e8fb472"
-  },
-  {
-    "file": "aow-rue.webp",
-    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
-    "context": "Prologue du jeu, sans retouche.",
-    "sha256": "f3dc68c4aef6a976d751cb37476968788e6a88abe08b2b80d6da03ab827a2265"
-  },
-  {
-    "file": "aow-tatami.webp",
-    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
-    "context": "Prologue du jeu, sans retouche.",
-    "sha256": "cd7ee6d217dbdac427a70ce041f62c21c48887d2175be02024b0f6817e0fcea3"
-  },
-  {
     "file": "contrees-ferme.webp",
     "source": "Contrées d’Avelune, image du moteur Avelune, 24 décembre 2026",
     "context": "Monde de démonstration, sans retouche.",
@@ -96,10 +66,58 @@
     "sha256": "964eafd3827fa3695fecd5ab9a5ea87405f274ec081cf55fd3cfc964083b349b"
   },
   {
+    "file": "mada-accueil.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Essai de rendu avec une version expérimentale du moteur Avelune, pas encore disponible dans le Studio ; sans retouche.",
+    "sha256": "d431eb510bca4afd17d021e6acb9dda3b9a41be9761e80a056876e217d4bf58a"
+  },
+  {
+    "file": "mada-boissons.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Carte d’Aobane en cours de création, sans retouche.",
+    "sha256": "37f6700e82148a36efc529974d01e8712f22731c1ecd8573a635eceaffa11dc3"
+  },
+  {
+    "file": "mada-canal.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Carte d’Aobane en cours de création, sans retouche.",
+    "sha256": "7eb925681c529f260bd20a565c3518594d62edc80e24f5ef079bf3c3f5d30241"
+  },
+  {
+    "file": "mada-galerie.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Carte d’Aobane en cours de création, sans retouche.",
+    "sha256": "7b910a0bcd752000b8fb8f3c6836bea65e6d2d1b09bf61240dba29be649ab27d"
+  },
+  {
+    "file": "mada-gare.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Essai de rendu avec une version expérimentale du moteur Avelune, pas encore disponible dans le Studio ; sans retouche.",
+    "sha256": "4aadc76aa418f8ad0dd35f576e6874097f014d15d027551dded526fb4833b083"
+  },
+  {
+    "file": "mada-portrait.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Essai de rendu avec une version expérimentale du moteur Avelune, pas encore disponible dans le Studio ; sans retouche.",
+    "sha256": "176933397618310a85f7691c219f0cb4269b9af99b143d73d6ced076f90748f2"
+  },
+  {
+    "file": "mada-rue.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Carte d’Aobane en cours de création, sans retouche.",
+    "sha256": "53b1b8b3b4cb6f39836a8faa53a456219c29318901196d7e57f392ae3d165a48"
+  },
+  {
+    "file": "mada-superette.webp",
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Carte d’Aobane en cours de création, sans retouche.",
+    "sha256": "0f6a35b308e7c94976ff1c9ddc741fa3714abb946996c6aaf1308fde2a5d8eb0"
+  },
+  {
     "file": "partage.jpg",
-    "source": "An Other World 0.1.17, image du moteur Avelune, 25 décembre 2026",
-    "context": "Recadrage de l’image d’accueil pour les partages.",
-    "sha256": "24d857807c00894970b12fc9d61219215eebe2baa5ce3841e59b0e108740776d"
+    "source": "Mada, Kikoeru?, image du moteur Avelune, 28 décembre 2026",
+    "context": "Recadrage de la galerie d’Aobane pour les partages.",
+    "sha256": "f8ad415394d462d8320409373ce19e6b1e7f94483dfd3fad7635399eb56de943"
   },
   {
     "file": "relais-balise.webp",
@@ -127,9 +145,9 @@
   },
   {
     "file": "studio-carte.webp",
-    "source": "Avelune Studio 0.3.48, capture de la fenêtre réelle, 24 décembre 2026",
-    "context": "Projet An Other World.",
-    "sha256": "22c10fd66463dcfd40f3a9950c624ba797fea693ccd95eae82435df151c759cb"
+    "source": "Avelune Studio 0.3.50 en préparation, capture de la fenêtre réelle, 28 décembre 2026",
+    "context": "Projet Mada, Kikoeru?, carte « Rue d’Aobane ».",
+    "sha256": "e6bee63658427bd41323e901a4224e6c857dc9d3180545c9e5a86d5206c73c69"
   },
   {
     "file": "studio-combat.webp",

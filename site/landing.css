@@ -138,9 +138,10 @@ html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adju
 .forest { background: #14332b; }
 .teal { background: var(--teal); }
 .game-text { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 14px 64px; margin-bottom: clamp(28px, 3vw, 44px); }
-.game-text h3 { grid-row: span 3; }
+.game-text h3 { grid-row: span 4; }
 .game-text p { max-width: 58ch; }
 .kind { font-size: 15px; color: var(--lantern); }
+.trial { font-size: 15px; color: #c9d5e5; }
 .mosaic { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 26px 18px; }
 .mosaic figure:first-child { grid-column: 1 / -1; }
 .mosaic figure { grid-column: span 2; }
@@ -281,9 +282,9 @@ footer .logo { width: 150px; }
   .languages { margin-left: -14px; }
   .hero > img { width: 100%; object-position: 79% 0; height: 460px; }
   .hero::before { background: linear-gradient(#081522c0, #08152200 110px), linear-gradient(#08152200 270px, #081522 440px); }
-  .hero .credit { display: none; }
+  .hero .credit { right: auto; bottom: 18px; left: var(--gutter); font-size: 13px; }
   .hero { min-height: 0; }
-  .hero-text { padding-top: 372px; padding-bottom: 48px; }
+  .hero-text { padding-top: 372px; padding-bottom: 60px; }
   .game-text { grid-template-columns: minmax(0, 1fr); }
   .game-text h3 { grid-row: auto; }
   .mosaic figure, .forest .mosaic figure, .forest .mosaic figure:first-child { grid-column: 1 / -1; }
